@@ -132,11 +132,12 @@ export async function updateSeoSettings(formData: FormData) {
 export async function toggleMaintenanceMode(formData: FormData) {
   const { supabase, user } = await requireAdmin();
   const enabled = text(formData, "enabled") === "true";
+  const maintenanceMessage = optionalText(formData, "maintenance_message")?.slice(0, 280) ?? null;
   const { error } = await supabase
     .from("site_settings")
     .update({
       maintenance_mode: enabled,
-      maintenance_message: optionalText(formData, "maintenance_message"),
+      maintenance_message: maintenanceMessage,
       updated_at: new Date().toISOString(),
       updated_by: user.id,
     })
@@ -145,8 +146,9 @@ export async function toggleMaintenanceMode(formData: FormData) {
   if (error) redirect("/admin/status?erro=nao-salvo");
   await registerActivity(supabase, user.id, enabled ? "enable" : "disable", "maintenance_mode", "1");
   revalidatePath("/admin/status");
+  revalidatePath("/manutencao");
   revalidatePath("/", "layout");
-  redirect("/admin/status?salvo=1");
+  redirect(`/admin/status?salvo=${enabled ? "ativada" : "desativada"}`);
 }
 
 export async function createBanner(formData: FormData) {
