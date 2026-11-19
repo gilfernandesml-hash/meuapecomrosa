@@ -1,5 +1,5 @@
 import { Building2, Home, MessageSquare, Star } from "lucide-react";
-import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { requireAdminCapability } from "@/lib/auth/admin";
 
 const statusLabels: Record<string, string> = {
   available: "Disponível",
@@ -9,30 +9,34 @@ const statusLabels: Record<string, string> = {
   inactive: "Inativo",
 };
 
-export default async function AdminPage() {
-  const supabase = await createSupabaseServerClient();
-  const [totalResult, availableResult, mcmvResult, leadsResult, recentResult] = await Promise.all([
+export default async function AdminPage({ searchParams }: { searchParams: Promise<{ acesso?: string }> }) {
+  const feedback = await searchParams;
+  const { supabase, role } = await requireAdminCapability("view_dashboard");
+  const [totalResult, availableResult, mcmvResult, fourthResult, recentResult] = await Promise.all([
     supabase.from("properties").select("id", { count: "exact", head: true }),
     supabase.from("properties").select("id", { count: "exact", head: true }).eq("status", "available"),
     supabase.from("properties").select("id", { count: "exact", head: true }).eq("is_mcmv", true),
-    supabase.from("leads").select("id", { count: "exact", head: true }).eq("status", "new"),
+    role === "admin"
+      ? supabase.from("leads").select("id", { count: "exact", head: true }).eq("status", "new")
+      : supabase.from("properties").select("id", { count: "exact", head: true }).eq("status", "draft"),
     supabase.from("properties").select("id,name,status,updated_at").order("updated_at", { ascending: false }).limit(5),
   ]);
 
-  const queryError = [totalResult, availableResult, mcmvResult, leadsResult, recentResult].find((result) => result.error)?.error;
+  const queryError = [totalResult, availableResult, mcmvResult, fourthResult, recentResult].find((result) => result.error)?.error;
   const stats = [
     ["Total de imóveis", totalResult.count ?? 0, Building2],
     ["Disponíveis", availableResult.count ?? 0, Home],
     ["MCMV", mcmvResult.count ?? 0, Star],
-    ["Leads novos", leadsResult.count ?? 0, MessageSquare],
+    [role === "admin" ? "Leads novos" : "Rascunhos", fourthResult.count ?? 0, role === "admin" ? MessageSquare : Building2],
   ] as const;
 
   return <>
     <div>
       <p className="eyebrow">Painel administrativo</p>
       <h1 className="display mt-2 text-5xl font-bold text-petroleo">Visão geral</h1>
-      <p className="mt-2 text-sm text-grafite/60">Acompanhe imóveis e atendimentos em um só lugar.</p>
+      <p className="mt-2 text-sm text-grafite/60">{role === "admin" ? "Acompanhe imóveis e atendimentos em um só lugar." : "Visualize, cadastre e edite os imóveis do catálogo."}</p>
     </div>
+    {feedback.acesso === "limitado" ? <p className="mt-6 rounded-2xl bg-amber-50 p-4 text-sm font-semibold text-amber-900">Seu perfil possui acesso somente ao catálogo de imóveis.</p> : null}
     {queryError ? <p className="mt-6 rounded-2xl bg-red-50 p-4 text-sm text-red-800">Não foi possível atualizar os dados: {queryError.message}</p> : null}
     <section className="mt-9 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
       {stats.map(([label, value, Icon]) => <div key={label} className="card p-6">
@@ -55,7 +59,7 @@ export default async function AdminPage() {
         <h2 className="font-serif text-2xl font-bold text-petroleo">Situação do catálogo</h2>
         <ul className="mt-5 grid gap-3 text-sm">
           <li>✓ Supabase conectado</li>
-          <li>✓ Usuária administradora ativa</li>
+          <li>✓ Perfil {role === "admin" ? "administrador" : "editor básico"} ativo</li>
           <li>✓ Catálogo Minha Casa Minha Vida sincronizado</li>
         </ul>
       </div>

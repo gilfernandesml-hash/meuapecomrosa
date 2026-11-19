@@ -3,6 +3,7 @@
 import { revalidatePath, updateTag } from "next/cache";
 import { redirect } from "next/navigation";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { requireAdminCapability } from "@/lib/auth/admin";
 
 function text(formData: FormData, name: string) {
   return String(formData.get(name) ?? "").trim();
@@ -20,27 +21,6 @@ function slugify(value: string) {
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "")
     .slice(0, 90);
-}
-
-async function requireAdmin() {
-  const supabase = await createSupabaseServerClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-
-  if (!user) redirect("/admin/login");
-
-  const { data: profile } = await supabase
-    .from("profiles")
-    .select("role,active")
-    .eq("id", user.id)
-    .maybeSingle();
-
-  if (!profile?.active || !["admin", "editor"].includes(profile.role)) {
-    redirect("/admin/login");
-  }
-
-  return { supabase, user };
 }
 
 async function registerActivity(
@@ -69,7 +49,7 @@ async function availableSlug(
 }
 
 export async function updateSiteSettings(formData: FormData) {
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminCapability("manage_site");
   const siteName = text(formData, "site_name");
   const email = text(formData, "email");
   if (!siteName || !email) redirect("/admin/configuracoes?erro=dados-obrigatorios");
@@ -108,7 +88,7 @@ export async function updateSiteSettings(formData: FormData) {
 }
 
 export async function updateSeoSettings(formData: FormData) {
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminCapability("manage_site");
   const { error } = await supabase
     .from("site_settings")
     .update({
@@ -130,7 +110,7 @@ export async function updateSeoSettings(formData: FormData) {
 }
 
 export async function toggleMaintenanceMode(formData: FormData) {
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminCapability("manage_site");
   const enabled = text(formData, "enabled") === "true";
   const maintenanceMessage = optionalText(formData, "maintenance_message")?.slice(0, 280) ?? null;
   const { error } = await supabase
@@ -152,7 +132,7 @@ export async function toggleMaintenanceMode(formData: FormData) {
 }
 
 export async function createBanner(formData: FormData) {
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminCapability("manage_site");
   const title = text(formData, "title");
   if (!title) redirect("/admin/banners?erro=titulo-obrigatorio");
   const storagePath = text(formData, "banner_storage_path");
@@ -184,7 +164,7 @@ export async function createBanner(formData: FormData) {
 }
 
 export async function toggleBanner(formData: FormData) {
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminCapability("manage_site");
   const id = text(formData, "id");
   if (!id) redirect("/admin/banners?erro=item-invalido");
   const active = text(formData, "active") === "true";
@@ -197,7 +177,7 @@ export async function toggleBanner(formData: FormData) {
 }
 
 export async function createNeighborhood(formData: FormData) {
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminCapability("manage_site");
   const name = text(formData, "name");
   if (!name) redirect("/admin/bairros?erro=nome-obrigatorio");
   const slug = await availableSlug(supabase, "neighborhoods", text(formData, "slug") || name);
@@ -223,7 +203,7 @@ export async function createNeighborhood(formData: FormData) {
 }
 
 export async function toggleNeighborhood(formData: FormData) {
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminCapability("manage_site");
   const id = text(formData, "id");
   if (!id) redirect("/admin/bairros?erro=item-invalido");
   const published = text(formData, "published") === "true";
@@ -235,7 +215,7 @@ export async function toggleNeighborhood(formData: FormData) {
 }
 
 export async function createBlogPost(formData: FormData) {
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminCapability("manage_site");
   const title = text(formData, "title");
   if (!title) redirect("/admin/blog?erro=titulo-obrigatorio");
   const slug = await availableSlug(supabase, "blog_posts", text(formData, "slug") || title);
@@ -264,7 +244,7 @@ export async function createBlogPost(formData: FormData) {
 }
 
 export async function toggleBlogPost(formData: FormData) {
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminCapability("manage_site");
   const id = text(formData, "id");
   if (!id) redirect("/admin/blog?erro=item-invalido");
   const published = text(formData, "published") === "true";

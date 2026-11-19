@@ -3,6 +3,7 @@
 import { revalidatePath, updateTag } from "next/cache";
 import { redirect } from "next/navigation";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { requireAdminCapability } from "@/lib/auth/admin";
 
 function text(formData: FormData, name: string) {
   return String(formData.get(name) ?? "").trim();
@@ -34,15 +35,6 @@ function slugify(value: string) {
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "")
     .slice(0, 100);
-}
-
-async function requireAdmin() {
-  const supabase = await createSupabaseServerClient();
-  const { data: { user } } = await supabase.auth.getUser();
-  if (!user) redirect("/admin/login");
-  const { data: profile } = await supabase.from("profiles").select("role,active").eq("id", user.id).maybeSingle();
-  if (!profile?.active || !["admin", "editor"].includes(profile.role)) redirect("/admin/login");
-  return { supabase, user };
 }
 
 async function propertySlug(
@@ -212,7 +204,7 @@ export async function createProperty(formData: FormData) {
   const values = propertyValues(formData);
   if (!values.name) redirect("/admin/imoveis/novo?erro=nome-obrigatorio");
 
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminCapability("manage_properties");
   const slug = slugify(text(formData, "slug") || values.name) || `imovel-${Date.now().toString(36)}`;
   const { data: existing, error: existingError } = await supabase
     .from("properties")
@@ -249,7 +241,7 @@ export async function updatePropertyClassifications(formData: FormData) {
   const propertyId = String(formData.get("property_id") ?? "");
   if (!propertyId) redirect("/admin/imoveis?erro=imovel-invalido");
 
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminCapability("manage_properties");
 
   const { data: property } = await supabase.from("properties").select("slug").eq("id", propertyId).maybeSingle();
   const { error } = await supabase
@@ -279,7 +271,7 @@ export async function updateProperty(formData: FormData) {
   const values = propertyValues(formData);
   if (!propertyId || !values.name) redirect("/admin/imoveis?erro=imovel-invalido");
 
-  const { supabase, user } = await requireAdmin();
+  const { supabase, user } = await requireAdminCapability("manage_properties");
   const slug = await propertySlug(supabase, text(formData, "slug") || values.name, propertyId);
 
   const { data, error } = await supabase

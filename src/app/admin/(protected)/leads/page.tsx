@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { redirect } from "next/navigation";
-import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { requireAdminCapability } from "@/lib/auth/admin";
 import { bedroomLabels } from "@/lib/leads/domain";
 
 const statuses: Record<string, string> = { new: "Novo", contacted: "Contatado", qualified: "Qualificado", visit: "Visita", proposal: "Proposta", financing: "Financiamento", sale: "Venda", lost: "Perdido" };
@@ -8,11 +7,7 @@ const money = (v: number | null) => v == null ? "—" : Number(v).toLocaleString
 const yesNo = (v: boolean | null) => v == null ? "—" : v ? "Sim" : "Não";
 
 export default async function LeadsPage({ searchParams }: { searchParams: Promise<{ pagina?: string }> }) {
-  const client = await createSupabaseServerClient();
-  const { data: { user } } = await client.auth.getUser();
-  if (!user) redirect("/admin/login");
-  const { data: profile } = await client.from("profiles").select("role,active").eq("id", user.id).maybeSingle();
-  if (!profile?.active || !["admin", "editor"].includes(profile.role)) redirect("/admin/login");
+  const { supabase: client } = await requireAdminCapability("manage_site");
   const params = await searchParams;
   const page = Math.max(1, Math.min(100_000, Math.floor(Number(params.pagina) || 1)));
   const { data, error, count } = await client.from("leads")

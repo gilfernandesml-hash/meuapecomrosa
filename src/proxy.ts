@@ -1,5 +1,6 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { canAccessAdminPath, isAdminRole } from "@/lib/auth/permissions";
 
 export async function proxy(request: NextRequest) {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL; const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
@@ -15,11 +16,14 @@ export async function proxy(request: NextRequest) {
   const { data: { user } } = await supabase.auth.getUser();
   if (path.startsWith("/admin") && path !== "/admin/login") {
     let authorized = false;
+    let role: unknown = null;
     if (user) {
       const { data: profile } = await supabase.from("profiles").select("role, active").eq("id", user.id).maybeSingle();
-      authorized = Boolean(profile?.active && ["admin", "editor"].includes(profile.role));
+      role = profile?.role;
+      authorized = Boolean(profile?.active && isAdminRole(role));
     }
     if (!authorized) { const target = request.nextUrl.clone(); target.pathname = "/admin/login"; return NextResponse.redirect(target); }
+    if (!canAccessAdminPath(role, path)) { const target = request.nextUrl.clone(); target.pathname = "/admin"; target.search = "?acesso=limitado"; return NextResponse.redirect(target); }
   }
   if (!path.startsWith("/admin") && !path.startsWith("/api") && path !== "/manutencao") {
     const { data } = await supabase.from("site_settings").select("maintenance_mode").eq("id", 1).maybeSingle();

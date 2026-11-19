@@ -121,6 +121,30 @@ test("RLS/grants bloqueiam anon e RPCs públicos, preservando leitura administra
     assert.ok((await tx.query("select id from leads")).rows.length>0);
   });
 });
+test("editor gerencia imóveis sem ler leads, administrar o site ou excluir imóveis", async () => {
+  const editor = randomUUID();
+  const admin = randomUUID();
+  const property = randomUUID();
+  await db.query("insert into auth.users(id) values($1),($2)", [editor, admin]);
+  await db.query("insert into profiles(id,full_name,email,role) values($1,'Editora teste','editor@example.test','editor'),($2,'Admin isolado','admin-isolado@example.test','admin')", [editor, admin]);
+  await db.query("insert into properties(id,code,name,slug,status) values($1,'EDITOR','Imóvel da editora',$2,'draft')", [property, property]);
+
+  await db.transaction(async tx => {
+    await tx.query("select set_config('request.jwt.claim.sub',$1,true)", [editor]);
+    await tx.exec("set local role authenticated");
+    assert.equal((await tx.query<{ allowed: boolean }>("select public.is_admin() as allowed")).rows[0].allowed, false);
+    assert.equal((await tx.query<{ allowed: boolean }>("select public.can_manage_properties() as allowed")).rows[0].allowed, true);
+    assert.equal((await tx.query("select id from profiles")).rows.length, 1);
+    assert.equal((await tx.query("select id from leads")).rows.length, 0);
+    await tx.query("update properties set name='Imóvel editado' where id=$1", [property]);
+    await tx.query("delete from properties where id=$1", [property]);
+    await tx.query("insert into admin_activity_logs(user_id,action,entity_type,entity_id) values($1,'update','property',$2)", [editor, property]);
+    await tx.exec("update site_settings set site_name='Alteração proibida' where id=1");
+  });
+
+  assert.equal((await db.query<{ name: string }>("select name from properties where id=$1", [property])).rows[0].name, "Imóvel editado");
+  assert.notEqual((await db.query<{ site_name: string }>("select site_name from site_settings where id=1")).rows[0].site_name, "Alteração proibida");
+});
 test("schema de eventos bloqueia dados pessoais e conversões forjadas", () => {
   const event={ event_id:randomUUID(),event_name:"page_view",tracking_token:"test",page_path:"/",metadata:{view_id:randomUUID()} };
   assert.equal(eventSchema.safeParse(event).success,true);
