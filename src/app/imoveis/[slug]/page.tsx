@@ -212,7 +212,7 @@ export default async function PropertyPage({ params }: PageProps<"/imoveis/[slug
                 <div className="card flex items-center gap-4 p-5"><Building2 className="text-rose" /><div><dt className="text-xs font-bold uppercase tracking-wider text-grafite/50">Incorporadora</dt><dd className="mt-1 font-bold text-petroleo">{item.developer || "Plano & Plano"}</dd></div></div>
                 <div className="card flex items-center gap-4 p-5"><Warehouse className="text-rose" /><div><dt className="text-xs font-bold uppercase tracking-wider text-grafite/50">Finalidade</dt><dd className="mt-1 font-bold text-petroleo">{item.finality ?? "Residencial"}</dd></div></div>
                 <div className="card flex items-center gap-4 p-5"><CalendarDays className="text-rose" /><div><dt className="text-xs font-bold uppercase tracking-wider text-grafite/50">Previsão informada</dt><dd className="mt-1 font-bold text-petroleo">{item.opening_date ?? "Sob consulta"}</dd></div></div>
-                <div className="card flex items-center gap-4 p-5"><MapPin className="text-rose" /><div><dt className="text-xs font-bold uppercase tracking-wider text-grafite/50">Região</dt><dd className="mt-1 font-bold text-petroleo">{item.neighborhood}, Zona Sul</dd></div></div>
+                <div className="card flex items-center gap-4 p-5"><MapPin className="text-rose" /><div><dt className="text-xs font-bold uppercase tracking-wider text-grafite/50">Região</dt><dd className="mt-1 font-bold text-petroleo">{item.neighborhood}, {item.region ?? "Zona Sul"}</dd></div></div>
               </dl>
             </section>
 
@@ -233,7 +233,7 @@ export default async function PropertyPage({ params }: PageProps<"/imoveis/[slug
             {mapUrl ? (
               <section className="mt-10 border-t border-petroleo/10 pt-9">
                 <p className="eyebrow">Localização</p>
-                <h2 className="display mt-2 text-3xl font-bold text-petroleo">{item.neighborhood}, Zona Sul de São Paulo</h2>
+                <h2 className="display mt-2 text-3xl font-bold text-petroleo">{item.neighborhood}, {item.region ?? "Zona Sul"} de São Paulo</h2>
                 <p className="mt-3 text-sm leading-6 text-grafite/65">O mapa usa as coordenadas informadas pela Órulo. O número do endereço fica reservado para o atendimento com Rosa.</p>
                 <div className="mt-5 overflow-hidden rounded-3xl border border-petroleo/10 bg-white shadow-sm">
                   <iframe src={mapUrl} title={`Mapa de localização de ${item.name}`} className="h-[390px] w-full" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />

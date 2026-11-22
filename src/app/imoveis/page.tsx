@@ -12,7 +12,7 @@ export async function generateMetadata({ searchParams }: PageProps<"/imoveis">) 
   const query = await searchParams;
   const filters = ["local", "preco", "dormitorios", "fase", "classificacao", "mcmv", "ordem"];
   const filtered = filters.some((key) => Boolean(query[key]));
-  return pageMetadata({ title: "Imóveis na Zona Sul de São Paulo", description: "Compare fotos, plantas e valores iniciais de apartamentos e lançamentos na Zona Sul. Filtre por bairro e converse com Rosa Oliveira.", path: "/imoveis", index: !filtered });
+  return pageMetadata({ title: "Imóveis nas Zonas Sul e Oeste de São Paulo", description: "Compare fotos, plantas e valores iniciais de apartamentos e lançamentos nas Zonas Sul e Oeste. Filtre por bairro e converse com Rosa Oliveira.", path: "/imoveis", index: !filtered });
 }
 
 export default async function PropertiesPage({ searchParams }: PageProps<"/imoveis">) {
@@ -48,12 +48,12 @@ export default async function PropertiesPage({ searchParams }: PageProps<"/imove
 
   return (
     <PublicShell>
-      <StructuredData data={collectionSchema("Imóveis na Zona Sul de São Paulo", "/imoveis", filtered.map((item) => ({ name: item.name, path: `/imoveis/${item.slug}` })))} />
+      <StructuredData data={collectionSchema("Imóveis nas Zonas Sul e Oeste de São Paulo", "/imoveis", filtered.map((item) => ({ name: item.name, path: `/imoveis/${item.slug}` })))} />
       <section className="bg-petroleo py-16 text-white">
         <div className="container-site">
           <p className="eyebrow">Catálogo</p>
-          <h1 className="display mt-3 text-5xl font-bold sm:text-6xl">Imóveis na Zona Sul de São Paulo</h1>
-          <p className="mt-4 max-w-2xl text-white/65">Oportunidades na Zona Sul selecionadas para diferentes momentos e possibilidades.</p>
+          <h1 className="display mt-3 text-5xl font-bold sm:text-6xl">Imóveis nas Zonas Sul e Oeste de São Paulo</h1>
+          <p className="mt-4 max-w-2xl text-white/65">Oportunidades selecionadas nas Zonas Sul e Oeste para diferentes momentos e possibilidades.</p>
         </div>
       </section>
       <section className="section">

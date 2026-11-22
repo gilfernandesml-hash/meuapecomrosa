@@ -105,7 +105,7 @@ export default async function Home() {
   return (
     <PublicShell>
       <StructuredData data={collectionSchema(
-        "Apartamentos para o primeiro imóvel na Zona Sul de São Paulo",
+        "Apartamentos para o primeiro imóvel em São Paulo",
         "/",
         residentialProperties.slice(0, 24).map((property) => ({ name: property.name, path: `/imoveis/${property.slug}` })),
       )} />
@@ -528,7 +528,7 @@ export default async function Home() {
               </p>
 
               <h2 className="subtitle mt-3 text-4xl text-petroleo sm:text-5xl">
-                Mais opções residenciais na Zona Sul.
+                Mais opções residenciais em São Paulo.
               </h2>
 
             </div>

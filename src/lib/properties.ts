@@ -1,4 +1,5 @@
-import catalog from "@/data/orulo-plano-plano-zona-sul.json";
+import southCatalog from "@/data/orulo-plano-plano-zona-sul.json";
+import essenciaClubCatalog from "@/data/orulo-essencia-club.json";
 
 export type PropertyVideo = { url: string; source: string; description: string };
 export type PropertyMedia = { url: string; description: string };
@@ -10,6 +11,7 @@ export type PropertyTypology = {
 export type Property = {
   id?: string;
   slug: string; code: string; external_id: string; name: string; neighborhood: string; city: string; state: string;
+  region?: string;
   zipcode: string; address: string; public_address: string; phase: string; source_status: string;
   short_description?: string; seo_title?: string; seo_description?: string; keywords?: string[];
   latitude?: number | null; longitude?: number | null; launch_date?: string | null; opening_date?: string | null;
@@ -50,8 +52,10 @@ export function housingClassificationFromQuery(value: string) {
   return housingClassifications.find((classification) => classification.value === value)?.label;
 }
 
-export const catalogUpdatedAt = catalog.generated_at;
-export const properties = catalog.properties as Property[];
+const catalogs = [southCatalog, essenciaClubCatalog];
+
+export const catalogUpdatedAt = catalogs.map((catalog) => catalog.generated_at).sort().at(-1) ?? southCatalog.generated_at;
+export const properties = catalogs.flatMap((catalog) => catalog.properties) as Property[];
 export const money = (value: number) => new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 }).format(value);
 
 export function startingPriceLabel(property: Pick<Property, "price" | "price_label">) {
