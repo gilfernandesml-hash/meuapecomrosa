@@ -3,7 +3,9 @@
 import { revalidatePath, updateTag } from "next/cache";
 import { redirect } from "next/navigation";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { createSupabaseServiceClient } from "@/lib/supabase/service";
 import { requireAdminCapability } from "@/lib/auth/admin";
+import { isMissingDatabaseCapability } from "@/lib/leads/http";
 
 function text(formData: FormData, name: string) {
   return String(formData.get(name) ?? "").trim();
@@ -11,6 +13,13 @@ function text(formData: FormData, name: string) {
 
 function optionalText(formData: FormData, name: string) {
   return text(formData, name) || null;
+}
+
+function leadsPath(page: number, feedback: "excluido" | "erro") {
+  const params = new URLSearchParams();
+  if (page > 1) params.set("pagina", String(page));
+  params.set(feedback, "1");
+  return `/admin/leads?${params.toString()}`;
 }
 
 function slugify(value: string) {
@@ -46,6 +55,53 @@ async function availableSlug(
   const base = slugify(requested) || `item-${Date.now().toString(36)}`;
   const { data } = await supabase.from(table).select("slug").eq("slug", base).maybeSingle();
   return data ? `${base}-${Date.now().toString(36).slice(-5)}` : base;
+}
+
+export async function deleteLead(formData: FormData) {
+  const { supabase, user } = await requireAdminCapability("manage_site");
+  const id = text(formData, "id");
+  const page = Math.max(1, Math.min(100_000, Math.floor(Number(text(formData, "page"))) || 1));
+
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(id)) {
+    redirect(leadsPath(page, "erro"));
+  }
+
+  const { data: lead, error: lookupError } = await supabase
+    .from("leads")
+    .select("id")
+    .eq("id", id)
+    .maybeSingle();
+
+  if (lookupError || !lead) redirect(leadsPath(page, "erro"));
+
+  const rpcDeletion = await supabase.rpc("delete_admin_lead", { p_lead_id: id });
+
+  if (rpcDeletion.error && !isMissingDatabaseCapability(rpcDeletion.error)) {
+    redirect(leadsPath(page, "erro"));
+  }
+
+  if (rpcDeletion.error) {
+    const service = createSupabaseServiceClient();
+    let deletion = await service.from("leads").delete().eq("id", id).select("id").maybeSingle();
+
+    if (deletion.error?.code === "23503") {
+      const { error: interactionsError } = await service
+        .from("lead_interactions")
+        .delete()
+        .eq("lead_id", id);
+
+      if (interactionsError) redirect(leadsPath(page, "erro"));
+      deletion = await service.from("leads").delete().eq("id", id).select("id").maybeSingle();
+    }
+
+    if (deletion.error || !deletion.data) redirect(leadsPath(page, "erro"));
+  } else if (rpcDeletion.data !== true) {
+    redirect(leadsPath(page, "erro"));
+  }
+
+  await registerActivity(supabase, user.id, "delete", "lead", id);
+  revalidatePath("/admin/leads");
+  redirect(leadsPath(page, "excluido"));
 }
 
 export async function updateSiteSettings(formData: FormData) {

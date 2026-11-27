@@ -76,6 +76,31 @@ test("criação transacional gera lead e conversões uma vez; retry é idempoten
   const events = await db.query<{ event_name:string }>("select event_name from analytics_events where lead_id=$1",[first.id]);
   assert.deepEqual(events.rows.map(x=>x.event_name).sort(),["contact_form_completed","lead_created"]);
 });
+test("somente administrador exclui lead e o histórico dependente de forma transacional", async () => {
+  const s = await session();
+  const lead = await capture("71987654321",s);
+  const editor = randomUUID(), admin = randomUUID();
+  await db.query("insert into auth.users(id) values($1),($2)", [editor, admin]);
+  await db.query("insert into profiles(id,full_name,email,role) values($1,'Editora exclusão','editor-delete@example.test','editor'),($2,'Admin exclusão','admin-delete@example.test','admin')", [editor, admin]);
+
+  await assert.rejects(db.transaction(async tx => {
+    await tx.query("select set_config('request.jwt.claim.sub',$1,true)", [editor]);
+    await tx.exec("set local role authenticated");
+    await tx.query("select public.delete_admin_lead($1)", [lead.id]);
+  }), /not authorized/);
+
+  await db.transaction(async tx => {
+    await tx.query("select set_config('request.jwt.claim.sub',$1,true)", [admin]);
+    await tx.exec("set local role authenticated");
+    const result = await tx.query<{ deleted: boolean }>("select public.delete_admin_lead($1) as deleted", [lead.id]);
+    assert.equal(result.rows[0].deleted, true);
+  });
+
+  assert.equal((await db.query("select id from leads where id=$1", [lead.id])).rows.length, 0);
+  assert.equal((await db.query("select id from lead_interactions where lead_id=$1", [lead.id])).rows.length, 0);
+  assert.equal((await db.query("select id from analytics_events where lead_id=$1", [lead.id])).rows.length, 0);
+  assert.equal((await db.query("select session_id from visitor_sessions where lead_id=$1", [lead.id])).rows.length, 0);
+});
 test("mesmo telefone enriquece, preserva contato/status/notas e guarda histórico", async () => {
   const s = await session();
   const first = await capture("11976543210",s,{ income_amount:4000,email:"first@example.test",attribution:{utm_source:"first"} });
