@@ -1,0 +1,3991 @@
+{
+  "completed_at": "2026-11-27T19:37:45.400Z",
+  "target_ref": "wjhgkqczmqvwodjdsutq",
+  "plan_path": "C:\\Projeto\\Meuapecomrosa\\reports\\vila11-import-plan-2026-11-27_19-37-26-846.json",
+  "backup_path": "C:\\Projeto\\Meuapecomrosa\\reports\\vila11-production-backup-preimport-2026-11-27_19-37-27-593.json",
+  "totals": {
+    "properties": 12,
+    "photos": 310,
+    "floorplans": 177,
+    "features": 126,
+    "typologies": 24
+  },
+  "inserted": [
+    {
+      "id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+      "code": "RMA-000112",
+      "name": "Vila 11 Vila Mariana — studios e apartamentos para alugar",
+      "slug": "vila-11-vila-mariana-studios-e-apartamentos-para-alugar",
+      "photos": 26,
+      "floorplans": 18,
+      "features": 10,
+      "typologies": 2
+    },
+    {
+      "id": "85500485-4181-439c-a605-e23d88609483",
+      "code": "RMA-000113",
+      "name": "Vila 11 Vila Madalena — studios e apartamentos para alugar",
+      "slug": "vila-11-vila-madalena-studios-e-apartamentos-para-alugar",
+      "photos": 22,
+      "floorplans": 13,
+      "features": 10,
+      "typologies": 2
+    },
+    {
+      "id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+      "code": "RMA-000114",
+      "name": "Vila 11 Pinheiros — studios e apartamentos para alugar",
+      "slug": "vila-11-pinheiros-studios-e-apartamentos-para-alugar",
+      "photos": 22,
+      "floorplans": 11,
+      "features": 10,
+      "typologies": 2
+    },
+    {
+      "id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+      "code": "RMA-000115",
+      "name": "Vila 11 Paraíso Paulista — studios e apartamentos para alugar",
+      "slug": "vila-11-paraiso-paulista-studios-e-apartamentos-para-alugar",
+      "photos": 30,
+      "floorplans": 24,
+      "features": 10,
+      "typologies": 2
+    },
+    {
+      "id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+      "code": "RMA-000116",
+      "name": "Vila 11 Paraíso — studios e apartamentos para alugar",
+      "slug": "vila-11-paraiso-studios-e-apartamentos-para-alugar",
+      "photos": 25,
+      "floorplans": 6,
+      "features": 10,
+      "typologies": 2
+    },
+    {
+      "id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+      "code": "RMA-000117",
+      "name": "Vila 11 Mourato Coelho — apartamentos para alugar",
+      "slug": "vila-11-mourato-coelho-apartamentos-para-alugar",
+      "photos": 22,
+      "floorplans": 13,
+      "features": 12,
+      "typologies": 2
+    },
+    {
+      "id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+      "code": "RMA-000118",
+      "name": "Vila 11 Melo Alves — apartamentos para alugar",
+      "slug": "vila-11-melo-alves-apartamentos-para-alugar",
+      "photos": 26,
+      "floorplans": 15,
+      "features": 12,
+      "typologies": 2
+    },
+    {
+      "id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+      "code": "RMA-000119",
+      "name": "Vila 11 Itaim — studios e apartamentos para alugar",
+      "slug": "vila-11-itaim-studios-e-apartamentos-para-alugar",
+      "photos": 37,
+      "floorplans": 12,
+      "features": 10,
+      "typologies": 2
+    },
+    {
+      "id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+      "code": "RMA-000120",
+      "name": "Vila 11 Capote Valente — studios e apartamentos para alugar",
+      "slug": "vila-11-capote-valente-studios-e-apartamentos-para-alugar",
+      "photos": 25,
+      "floorplans": 10,
+      "features": 10,
+      "typologies": 2
+    },
+    {
+      "id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+      "code": "RMA-000121",
+      "name": "Vila 11 Brooklin — studios e apartamentos para alugar",
+      "slug": "vila-11-brooklin-studios-e-apartamentos-para-alugar",
+      "photos": 31,
+      "floorplans": 23,
+      "features": 10,
+      "typologies": 2
+    },
+    {
+      "id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+      "code": "RMA-000122",
+      "name": "Vila 11 Bela Vista — studios e apartamentos para alugar",
+      "slug": "vila-11-bela-vista-studios-e-apartamentos-para-alugar",
+      "photos": 24,
+      "floorplans": 14,
+      "features": 10,
+      "typologies": 2
+    },
+    {
+      "id": "e3014592-779a-470a-935c-34756af43e79",
+      "code": "RMA-000123",
+      "name": "Vila 11 Alameda Itu — studios e apartamentos para alugar",
+      "slug": "vila-11-alameda-itu-studios-e-apartamentos-para-alugar",
+      "photos": 20,
+      "floorplans": 18,
+      "features": 12,
+      "typologies": 2
+    }
+  ],
+  "verification": {
+    "properties": [
+      {
+        "id": "e3014592-779a-470a-935c-34756af43e79",
+        "code": "RMA-000123",
+        "name": "Vila 11 Alameda Itu — studios e apartamentos para alugar",
+        "slug": "vila-11-alameda-itu-studios-e-apartamentos-para-alugar",
+        "neighborhood": "Jardim Paulista",
+        "price": 6110,
+        "price_label": "A partir de R$ 6.110/mês",
+        "purpose": "rent",
+        "status": "available",
+        "source": "vila11",
+        "source_id": "vila-11-alameda-itu",
+        "indexable": true
+      },
+      {
+        "id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "code": "RMA-000122",
+        "name": "Vila 11 Bela Vista — studios e apartamentos para alugar",
+        "slug": "vila-11-bela-vista-studios-e-apartamentos-para-alugar",
+        "neighborhood": "Bela Vista",
+        "price": 3920,
+        "price_label": "A partir de R$ 3.920/mês",
+        "purpose": "rent",
+        "status": "available",
+        "source": "vila11",
+        "source_id": "vila-11-bela-vista",
+        "indexable": true
+      },
+      {
+        "id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "code": "RMA-000121",
+        "name": "Vila 11 Brooklin — studios e apartamentos para alugar",
+        "slug": "vila-11-brooklin-studios-e-apartamentos-para-alugar",
+        "neighborhood": "Brooklin",
+        "price": 5060,
+        "price_label": "A partir de R$ 5.060/mês",
+        "purpose": "rent",
+        "status": "available",
+        "source": "vila11",
+        "source_id": "vila-11-brooklin",
+        "indexable": true
+      },
+      {
+        "id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "code": "RMA-000120",
+        "name": "Vila 11 Capote Valente — studios e apartamentos para alugar",
+        "slug": "vila-11-capote-valente-studios-e-apartamentos-para-alugar",
+        "neighborhood": "Pinheiros",
+        "price": 4760,
+        "price_label": "A partir de R$ 4.760/mês",
+        "purpose": "rent",
+        "status": "available",
+        "source": "vila11",
+        "source_id": "vila-11-capote-valente",
+        "indexable": true
+      },
+      {
+        "id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "code": "RMA-000119",
+        "name": "Vila 11 Itaim — studios e apartamentos para alugar",
+        "slug": "vila-11-itaim-studios-e-apartamentos-para-alugar",
+        "neighborhood": "Itaim Bibi",
+        "price": 6960,
+        "price_label": "A partir de R$ 6.960/mês",
+        "purpose": "rent",
+        "status": "available",
+        "source": "vila11",
+        "source_id": "vila-11-itaim",
+        "indexable": true
+      },
+      {
+        "id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "code": "RMA-000118",
+        "name": "Vila 11 Melo Alves — apartamentos para alugar",
+        "slug": "vila-11-melo-alves-apartamentos-para-alugar",
+        "neighborhood": "Jardim Paulista",
+        "price": 5840,
+        "price_label": "A partir de R$ 5.840/mês",
+        "purpose": "rent",
+        "status": "available",
+        "source": "vila11",
+        "source_id": "vila-11-melo-alves",
+        "indexable": true
+      },
+      {
+        "id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "code": "RMA-000117",
+        "name": "Vila 11 Mourato Coelho — apartamentos para alugar",
+        "slug": "vila-11-mourato-coelho-apartamentos-para-alugar",
+        "neighborhood": "Pinheiros",
+        "price": 5580,
+        "price_label": "A partir de R$ 5.580/mês",
+        "purpose": "rent",
+        "status": "available",
+        "source": "vila11",
+        "source_id": "vila-11-mourato-coelho",
+        "indexable": true
+      },
+      {
+        "id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "code": "RMA-000116",
+        "name": "Vila 11 Paraíso — studios e apartamentos para alugar",
+        "slug": "vila-11-paraiso-studios-e-apartamentos-para-alugar",
+        "neighborhood": "Paraíso",
+        "price": 4530,
+        "price_label": "A partir de R$ 4.530/mês",
+        "purpose": "rent",
+        "status": "available",
+        "source": "vila11",
+        "source_id": "vila-11-paraiso",
+        "indexable": true
+      },
+      {
+        "id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "code": "RMA-000115",
+        "name": "Vila 11 Paraíso Paulista — studios e apartamentos para alugar",
+        "slug": "vila-11-paraiso-paulista-studios-e-apartamentos-para-alugar",
+        "neighborhood": "Paraíso",
+        "price": 5320,
+        "price_label": "A partir de R$ 5.320/mês",
+        "purpose": "rent",
+        "status": "available",
+        "source": "vila11",
+        "source_id": "vila-11-paraiso-paulista",
+        "indexable": true
+      },
+      {
+        "id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "code": "RMA-000114",
+        "name": "Vila 11 Pinheiros — studios e apartamentos para alugar",
+        "slug": "vila-11-pinheiros-studios-e-apartamentos-para-alugar",
+        "neighborhood": "Pinheiros",
+        "price": 5170,
+        "price_label": "A partir de R$ 5.170/mês",
+        "purpose": "rent",
+        "status": "available",
+        "source": "vila11",
+        "source_id": "vila-11-pinheiros",
+        "indexable": true
+      },
+      {
+        "id": "85500485-4181-439c-a605-e23d88609483",
+        "code": "RMA-000113",
+        "name": "Vila 11 Vila Madalena — studios e apartamentos para alugar",
+        "slug": "vila-11-vila-madalena-studios-e-apartamentos-para-alugar",
+        "neighborhood": "Vila Madalena",
+        "price": 4280,
+        "price_label": "A partir de R$ 4.280/mês",
+        "purpose": "rent",
+        "status": "available",
+        "source": "vila11",
+        "source_id": "vila-11-vila-madalena",
+        "indexable": true
+      },
+      {
+        "id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "code": "RMA-000112",
+        "name": "Vila 11 Vila Mariana — studios e apartamentos para alugar",
+        "slug": "vila-11-vila-mariana-studios-e-apartamentos-para-alugar",
+        "neighborhood": "Vila Mariana",
+        "price": 4290,
+        "price_label": "A partir de R$ 4.290/mês",
+        "purpose": "rent",
+        "status": "available",
+        "source": "vila11",
+        "source_id": "vila-11-vila-mariana",
+        "indexable": true
+      }
+    ],
+    "images": [
+      {
+        "id": "f793f1ef-0c2d-44b4-b484-155385e0cf46",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/04-vila11-melo-alves-galeria-04.webp"
+      },
+      {
+        "id": "ee2f4111-80f0-4a70-bdbd-c1d58e1f0be6",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/05-vila11-melo-alves-galeria-05.webp"
+      },
+      {
+        "id": "eb5c9609-b2d0-49d9-82d3-d37a9659afc0",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/06-vila11-melo-alves-galeria-06.webp"
+      },
+      {
+        "id": "2c51dfed-ea34-4de5-82ee-165ac45095ea",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/07-vila11-melo-alves-galeria-07.webp"
+      },
+      {
+        "id": "86ded51e-d77c-4f53-8cd1-2f1a0c95640b",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/08-vila11-melo-alves-galeria-08.webp"
+      },
+      {
+        "id": "937d3e2b-c623-4743-8b55-5ae502ca41d9",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/09-vila11-melo-alves-galeria-09.webp"
+      },
+      {
+        "id": "3aa33363-2849-449b-a0c2-b06d04cc318d",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/10-vila11-melo-alves-galeria-10.webp"
+      },
+      {
+        "id": "6cb88f81-6a8e-418c-a239-01b7609b3fd7",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/11-vila11-melo-alves-galeria-11.webp"
+      },
+      {
+        "id": "213cc477-ae08-493f-982d-3d88b7819965",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/12-vila11-melo-alves-galeria-12.webp"
+      },
+      {
+        "id": "dbff2721-6acd-4cb8-a582-2ae6cc6b9c35",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/13-vila11-melo-alves-galeria-13.webp"
+      },
+      {
+        "id": "eec77f68-d44c-4b4c-956d-4e63d417b7c3",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/14-vila11-melo-alves-galeria-14.webp"
+      },
+      {
+        "id": "9a2b6d55-812b-4599-8d2f-f7a33baffedc",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/15-vila11-melo-alves-galeria-15.webp"
+      },
+      {
+        "id": "e80b52c4-5286-4f3f-9f23-158c7fef6f3e",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/16-vila11-melo-alves-galeria-16.webp"
+      },
+      {
+        "id": "b2bfc088-9f4d-4725-b585-f728b15a1c2b",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/17-vila11-melo-alves-galeria-17.webp"
+      },
+      {
+        "id": "62a3e0c7-9887-446e-8f01-8048226aaf54",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/18-vila11-melo-alves-galeria-18.webp"
+      },
+      {
+        "id": "e329878b-023b-4317-a1b1-3354ea93816a",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/19-vila11-melo-alves-galeria-19.webp"
+      },
+      {
+        "id": "db7cdd82-27e8-4241-84f4-f931465bbd90",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/20-vila11-melo-alves-galeria-20.webp"
+      },
+      {
+        "id": "4d0c2d52-262d-4af7-896d-02ee76985ac0",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/21-vila11-melo-alves-galeria-21.webp"
+      },
+      {
+        "id": "21c3c273-d72c-439e-9fc3-dbbedd34deb5",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/22-vila11-melo-alves-galeria-22.webp"
+      },
+      {
+        "id": "e11a23ef-f858-42e2-95eb-fe09d2f726fa",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/23-vila11-melo-alves-galeria-23.webp"
+      },
+      {
+        "id": "0a1c6931-8e62-49d4-b4ff-957d78b1249d",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/04-vila11-brooklin-galeria-04.webp"
+      },
+      {
+        "id": "ed7e4d92-11f9-44bb-b8bb-281b0b856393",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/05-vila11-brooklin-galeria-05.webp"
+      },
+      {
+        "id": "20768395-2088-4702-b3e7-2deb8987f81a",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/06-vila11-itaim-galeria-06.webp"
+      },
+      {
+        "id": "8a86bd9a-9daa-4565-94a1-c1c75187b2ce",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/07-vila11-itaim-galeria-07.webp"
+      },
+      {
+        "id": "a526cf7a-8eca-476c-a2b9-1ad2cb6eeac6",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/08-vila11-itaim-galeria-08.webp"
+      },
+      {
+        "id": "0fad3b4a-b8cb-4173-b898-202bf4e19062",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/09-vila11-itaim-galeria-09.webp"
+      },
+      {
+        "id": "850c00bb-0128-4124-b4c9-956af793d945",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/10-vila11-itaim-galeria-10.webp"
+      },
+      {
+        "id": "4c52e8b5-2fb7-40d6-a0e6-1139cfdeb39d",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/11-vila11-itaim-galeria-11.webp"
+      },
+      {
+        "id": "d9a192dc-3441-4401-a40c-e7863ab5ddef",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/12-vila11-itaim-galeria-12.webp"
+      },
+      {
+        "id": "0f5adabc-3c40-45f0-ac27-6f99a46e0906",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/13-vila11-itaim-galeria-13.webp"
+      },
+      {
+        "id": "1de1ad9c-0a1f-4986-94e3-a1e4657fcb18",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/14-vila11-itaim-galeria-14.webp"
+      },
+      {
+        "id": "911029cc-4992-44ce-9e98-ea0cd7c091a5",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/15-vila11-itaim-galeria-15.webp"
+      },
+      {
+        "id": "645cbe4e-6cc6-4262-9e3c-1b54a4f33ca3",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/16-vila11-itaim-galeria-16.webp"
+      },
+      {
+        "id": "becddae5-ad8d-4e77-a882-7a73a59b0208",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/17-vila11-itaim-galeria-17.webp"
+      },
+      {
+        "id": "7f905898-15a3-4d40-877d-8693f2e624b4",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/18-vila11-itaim-galeria-18.webp"
+      },
+      {
+        "id": "b4f1378f-74e0-4f74-989e-691533c92edb",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/19-vila11-itaim-galeria-19.webp"
+      },
+      {
+        "id": "584efaae-34e6-4751-94e0-16e3e8e93b30",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/20-vila11-itaim-galeria-20.webp"
+      },
+      {
+        "id": "b2f47472-6c8a-444b-9e72-9976b6fbebe5",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/21-vila11-itaim-galeria-21.webp"
+      },
+      {
+        "id": "a71052a5-2460-46e5-a9ab-1caddfd284b7",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/23-vila11-itaim-galeria-23.webp"
+      },
+      {
+        "id": "15a3bf69-2474-4eb6-99e7-b0dcb17a3706",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/24-vila11-itaim-galeria-24.webp"
+      },
+      {
+        "id": "d1f3df2b-34d0-4fb2-8fb4-5796b591c9a0",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/25-vila11-itaim-galeria-25.webp"
+      },
+      {
+        "id": "328ac03b-066f-44ba-9d07-46f1aae68c8a",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/26-vila11-itaim-galeria-26.webp"
+      },
+      {
+        "id": "50a39d74-0f7b-432a-bbd6-03bce24ef8dc",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/27-vila11-itaim-galeria-27.webp"
+      },
+      {
+        "id": "808513ea-56fe-492b-9e47-bf0883e7e35e",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/28-vila11-itaim-galeria-28.webp"
+      },
+      {
+        "id": "882d26b2-8f8e-418e-87dc-d2dc3b75eca5",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/29-vila11-itaim-galeria-29.webp"
+      },
+      {
+        "id": "af2bc7bb-9529-4d34-93b2-f448265638fc",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/30-vila11-itaim-galeria-30.webp"
+      },
+      {
+        "id": "73fda05f-58e7-4dc9-a259-2adfb3897df4",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/06-vila11-brooklin-galeria-06.webp"
+      },
+      {
+        "id": "8f6f0e2b-3df4-4197-b70d-965ac9beb711",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/07-vila11-brooklin-galeria-07.webp"
+      },
+      {
+        "id": "48b3662f-5815-4f20-8a29-2964b8b1c905",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/08-vila11-brooklin-galeria-08.webp"
+      },
+      {
+        "id": "18ab424e-b999-4c76-8b03-beb428bdaf8e",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/09-vila11-brooklin-galeria-09.webp"
+      },
+      {
+        "id": "71eb6d42-07cf-4bbe-b530-13a3e0f2e1ae",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/10-vila11-brooklin-galeria-10.webp"
+      },
+      {
+        "id": "991b10f2-189d-4957-beac-47f01468a18c",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/11-vila11-brooklin-galeria-11.webp"
+      },
+      {
+        "id": "31da4404-e2ad-4d5f-8708-3e71aecc9047",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/12-vila11-brooklin-galeria-12.webp"
+      },
+      {
+        "id": "8a63bdc1-3938-4863-9356-891cd2c7799a",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/13-vila11-brooklin-galeria-13.webp"
+      },
+      {
+        "id": "7786bd2c-8240-4902-8bf4-ec231f04497f",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/14-vila11-brooklin-galeria-14.webp"
+      },
+      {
+        "id": "65cb39e3-5633-40ed-9ee1-c5827ed8d3fa",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/15-vila11-brooklin-galeria-15.webp"
+      },
+      {
+        "id": "56c326e7-5d87-499d-a87c-512d42f07507",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/16-vila11-brooklin-galeria-16.webp"
+      },
+      {
+        "id": "5fbc8bf3-b666-45fb-9b9a-0a96ae78cae0",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": true,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/capa.webp"
+      },
+      {
+        "id": "d38f6386-7acc-4719-a8a6-f3939326eb83",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/hero/vila11-vila-mariana-hero-desktop.webp"
+      },
+      {
+        "id": "d80f31e8-0127-4840-8004-966e602f4b5f",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/hero/vila11-vila-mariana-hero-mobile.webp"
+      },
+      {
+        "id": "fc29a2c8-ab1d-4d62-b556-4f51860bbc09",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/01-vila11-vila-mariana-galeria-01.webp"
+      },
+      {
+        "id": "70ba65b1-7eb8-4bff-b68f-302f6ba25663",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/02-vila11-vila-mariana-galeria-02.webp"
+      },
+      {
+        "id": "24bd050b-ee03-4199-857e-44f0bd6daec6",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/03-vila11-vila-mariana-galeria-03.webp"
+      },
+      {
+        "id": "afa07f6b-fb77-4588-b8d6-c4d688b4274c",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/04-vila11-vila-mariana-galeria-04.webp"
+      },
+      {
+        "id": "87d31325-c20e-4230-8ba8-40f7e2c96b62",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/05-vila11-vila-mariana-galeria-05.webp"
+      },
+      {
+        "id": "17b340bf-c0d1-4442-8201-86bdd64b27d0",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/06-vila11-vila-mariana-galeria-06.webp"
+      },
+      {
+        "id": "0fdfc883-2867-426e-bca3-fd4201668911",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/07-vila11-vila-mariana-galeria-07.webp"
+      },
+      {
+        "id": "6ddddb40-ea70-4139-878f-545e2b0453f6",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/08-vila11-vila-mariana-galeria-08.webp"
+      },
+      {
+        "id": "e7e2a33a-bae6-4b10-bdb6-45d0cc6dc1f1",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/09-vila11-vila-mariana-galeria-09.webp"
+      },
+      {
+        "id": "995fab48-5fd5-4411-818c-ad32b1a94ef5",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/10-vila11-vila-mariana-galeria-10.webp"
+      },
+      {
+        "id": "4eb0d63d-7300-4c7a-9157-df7af40945fc",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/11-vila11-vila-mariana-galeria-11.webp"
+      },
+      {
+        "id": "dc0dad69-9b12-44ac-88f9-7f9bc18df251",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/12-vila11-vila-mariana-galeria-12.webp"
+      },
+      {
+        "id": "29f7d146-c963-4c90-80eb-b12d66497b7e",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/13-vila11-vila-mariana-galeria-13.webp"
+      },
+      {
+        "id": "8c84a424-9686-42b2-8ce3-0135b5e82351",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/14-vila11-vila-mariana-galeria-14.webp"
+      },
+      {
+        "id": "0d0474a2-c705-48f9-baa7-110372ddf7e9",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/15-vila11-vila-mariana-galeria-15.webp"
+      },
+      {
+        "id": "a440c44f-a006-435d-8c39-68546f91fb00",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/16-vila11-vila-mariana-galeria-16.webp"
+      },
+      {
+        "id": "74201a38-14ef-436e-aada-645e99035ed5",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/17-vila11-vila-mariana-galeria-17.webp"
+      },
+      {
+        "id": "d0350ea4-e00e-4863-9dd3-91922c4567ec",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/18-vila11-vila-mariana-galeria-18.webp"
+      },
+      {
+        "id": "53eadd35-81e5-406e-97a1-4bb80d7c1f64",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/19-vila11-vila-mariana-galeria-19.webp"
+      },
+      {
+        "id": "97596e0f-1691-4ccc-b277-8058a22e9416",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/20-vila11-vila-mariana-galeria-20.webp"
+      },
+      {
+        "id": "1860b3a9-b5d6-4500-b245-195298ae95a0",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/21-vila11-vila-mariana-galeria-21.webp"
+      },
+      {
+        "id": "4ffd0074-b7e9-49d3-91f3-887af3834a56",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/22-vila11-vila-mariana-galeria-22.webp"
+      },
+      {
+        "id": "7452afe1-9210-4d65-a32c-06cfa3619cab",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/galeria/23-vila11-vila-mariana-galeria-23.webp"
+      },
+      {
+        "id": "ac6a024e-423f-4e70-9579-c5011ec22d55",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": true,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/capa.webp"
+      },
+      {
+        "id": "957129aa-6d74-4cd0-a102-b9af1515b3bd",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/hero/vila11-mourato-coelho-hero-desktop.webp"
+      },
+      {
+        "id": "e71288f4-cf18-4099-b95c-bda3b19f9d1d",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/hero/vila11-mourato-coelho-hero-mobile.webp"
+      },
+      {
+        "id": "31d0ecec-3a4d-4480-b079-90b0ab0c4151",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/01-vila11-mourato-coelho-galeria-01.webp"
+      },
+      {
+        "id": "7b06f4a8-18b5-472f-9f19-ba20ba0899c3",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": true,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/capa.webp"
+      },
+      {
+        "id": "0d044c3b-a00f-4bad-9f33-936ac92b4bb0",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/hero/vila11-vila-madalena-hero-desktop.webp"
+      },
+      {
+        "id": "68e1b9e3-ca9e-4f40-a666-e7176a907134",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/hero/vila11-vila-madalena-hero-mobile.webp"
+      },
+      {
+        "id": "9130bc39-5027-4902-9de9-4c1c23a27311",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/01-vila11-vila-madalena-galeria-01.webp"
+      },
+      {
+        "id": "8e4aedc8-7458-429a-a37a-424d491223a3",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/02-vila11-vila-madalena-galeria-02.webp"
+      },
+      {
+        "id": "ab513aa1-ef9a-435f-9f22-e1a452028b39",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/03-vila11-vila-madalena-galeria-03.webp"
+      },
+      {
+        "id": "c78b8007-7ef2-4a91-9347-04ad7d0e0c2c",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/04-vila11-vila-madalena-galeria-04.webp"
+      },
+      {
+        "id": "7b498472-a88d-4f0d-9e35-3e490dcb7d2c",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/05-vila11-vila-madalena-galeria-05.webp"
+      },
+      {
+        "id": "729c305c-a3e3-4333-a149-7b5d05e0b5dd",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/06-vila11-vila-madalena-galeria-06.webp"
+      },
+      {
+        "id": "781c5365-38dc-4951-a86e-bd406cf26545",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/07-vila11-vila-madalena-galeria-07.webp"
+      },
+      {
+        "id": "6eb864a6-d899-4ead-bb44-266581becf5f",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/08-vila11-vila-madalena-galeria-08.webp"
+      },
+      {
+        "id": "83dba5f6-4b50-482a-9e58-b335148876df",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/09-vila11-vila-madalena-galeria-09.webp"
+      },
+      {
+        "id": "bf504dec-6efe-47f4-bf5d-5a54dc4ec3e6",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/10-vila11-vila-madalena-galeria-10.webp"
+      },
+      {
+        "id": "537f835a-ab33-436f-9db6-e9ccc3a3276f",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/11-vila11-vila-madalena-galeria-11.webp"
+      },
+      {
+        "id": "7486c440-d1f0-4ce7-bfb9-0f6b248b6044",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/12-vila11-vila-madalena-galeria-12.webp"
+      },
+      {
+        "id": "13d10a66-b951-4245-8ecd-22b50788d586",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/13-vila11-vila-madalena-galeria-13.webp"
+      },
+      {
+        "id": "a334ea5c-8323-4d36-9498-ca45d804369c",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/14-vila11-vila-madalena-galeria-14.webp"
+      },
+      {
+        "id": "a1311347-b946-4d13-b18c-9d1df39c7eb1",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/15-vila11-vila-madalena-galeria-15.webp"
+      },
+      {
+        "id": "db0dde45-3f1d-4179-a0a6-c5197713e293",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/16-vila11-vila-madalena-galeria-16.webp"
+      },
+      {
+        "id": "1ceebf4b-e4fa-4f94-81f8-6ba1ec13cfb8",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/17-vila11-vila-madalena-galeria-17.webp"
+      },
+      {
+        "id": "8629876c-19ce-4c8a-a7f5-5237941bb6e0",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/18-vila11-vila-madalena-galeria-18.webp"
+      },
+      {
+        "id": "cda38cb9-9452-4ca1-9bff-1e9e1dc00584",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/galeria/19-vila11-vila-madalena-galeria-19.webp"
+      },
+      {
+        "id": "e1b683a5-2865-4fc3-a0a6-422f1d48ffb7",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": true,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/capa.webp"
+      },
+      {
+        "id": "f6e96ca9-1ab6-4c08-889e-4b16b9ce5153",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/hero/vila11-melo-alves-hero-desktop.webp"
+      },
+      {
+        "id": "1ac6b8e1-4e2a-4176-8eed-30543f36412b",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/hero/vila11-melo-alves-hero-mobile.webp"
+      },
+      {
+        "id": "5e116423-d3ba-4f1f-9ad2-8a82cc25b300",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/01-vila11-melo-alves-galeria-01.webp"
+      },
+      {
+        "id": "2f38a79f-67f6-4049-8110-fb53a6879ed5",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/02-vila11-melo-alves-galeria-02.webp"
+      },
+      {
+        "id": "31c4c350-beac-49ab-8284-ace18e07cd4b",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/galeria/03-vila11-melo-alves-galeria-03.webp"
+      },
+      {
+        "id": "113462ff-fa78-42af-ac71-d2dad2ff71ef",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": true,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/capa.webp"
+      },
+      {
+        "id": "6c159290-b138-408d-a5be-f685252e6550",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": true,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/capa.webp"
+      },
+      {
+        "id": "343f54ba-cc50-4bf3-9307-c041585a2ea2",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/hero/vila11-pinheiros-hero-desktop.webp"
+      },
+      {
+        "id": "ad19521c-54d4-406e-841c-60b4b6fa8357",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/hero/vila11-pinheiros-hero-mobile.webp"
+      },
+      {
+        "id": "ceec444d-4704-4ac1-82c8-ee9a772b411f",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/01-vila11-pinheiros-galeria-01.webp"
+      },
+      {
+        "id": "e446edd2-8d34-42f5-a5e7-85d998d05755",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/02-vila11-pinheiros-galeria-02.webp"
+      },
+      {
+        "id": "61729423-8359-42e9-9724-b10322349f39",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/03-vila11-pinheiros-galeria-03.webp"
+      },
+      {
+        "id": "69795475-dc95-422e-a50e-729d65167f57",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/04-vila11-pinheiros-galeria-04.webp"
+      },
+      {
+        "id": "6236671f-b318-4680-b943-663ce5ecff98",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": true,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/capa.webp"
+      },
+      {
+        "id": "d8ef53c5-2c2e-4274-9f96-b78827c0dbe0",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/05-vila11-pinheiros-galeria-05.webp"
+      },
+      {
+        "id": "cc467627-8347-4fc6-a3b0-705cbd3ee75b",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/06-vila11-pinheiros-galeria-06.webp"
+      },
+      {
+        "id": "f1c1e17e-1989-43dc-bb3b-75381590a508",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/07-vila11-pinheiros-galeria-07.webp"
+      },
+      {
+        "id": "baa60d41-46ea-4d3f-a8d9-8261024c06fb",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/08-vila11-pinheiros-galeria-08.webp"
+      },
+      {
+        "id": "9f0f851e-17b6-487a-8b0c-4b6a044de051",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/09-vila11-pinheiros-galeria-09.webp"
+      },
+      {
+        "id": "dfa06510-21e7-49e0-8bfd-ac0b77989267",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/10-vila11-pinheiros-galeria-10.webp"
+      },
+      {
+        "id": "a1e3eeca-ae43-4a9a-9644-cff5fab95eb7",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/11-vila11-pinheiros-galeria-11.webp"
+      },
+      {
+        "id": "cdd47a17-aec6-4dc7-8c2d-17d0157f0466",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/12-vila11-pinheiros-galeria-12.webp"
+      },
+      {
+        "id": "34ca30a8-be87-466a-8b56-2668f0826f65",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/13-vila11-pinheiros-galeria-13.webp"
+      },
+      {
+        "id": "3fe9b076-32b2-4ea9-81c0-8bdee01aa231",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/14-vila11-pinheiros-galeria-14.webp"
+      },
+      {
+        "id": "92d56767-7a91-4fbf-9d30-0d8501a45ec7",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/15-vila11-pinheiros-galeria-15.webp"
+      },
+      {
+        "id": "c76a7aa7-4978-4458-b98a-a2d0d93ff6b0",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/16-vila11-pinheiros-galeria-16.webp"
+      },
+      {
+        "id": "0ea23b88-85bc-41c0-90d6-a3459c07814f",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/17-vila11-pinheiros-galeria-17.webp"
+      },
+      {
+        "id": "5c2a7275-ca31-4c0d-9a6d-bc5ad5727d18",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/18-vila11-pinheiros-galeria-18.webp"
+      },
+      {
+        "id": "c0088e72-7fc3-4a4a-9231-f8ab5f2bce40",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/galeria/19-vila11-pinheiros-galeria-19.webp"
+      },
+      {
+        "id": "5dd8734d-5037-49c6-944f-ddb75dc43a94",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": true,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/capa.webp"
+      },
+      {
+        "id": "97d507b3-d513-4999-815f-b7303f70c844",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/22-vila11-itaim-galeria-22.webp"
+      },
+      {
+        "id": "c0a10780-3980-432c-b8f7-98a4142ae953",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/hero/vila11-itaim-hero-01-desktop.webp"
+      },
+      {
+        "id": "54f362db-f2fb-41a7-b237-5f12f19fd741",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/hero/vila11-itaim-hero-01-mobile.webp"
+      },
+      {
+        "id": "ceee7ee3-f0e6-4033-aa6d-bb9709e88d16",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/hero/vila11-itaim-hero-02-desktop.webp"
+      },
+      {
+        "id": "c7fd3976-3e3f-4f38-9388-0e35536bcd55",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/hero/vila11-itaim-hero-02-mobile.webp"
+      },
+      {
+        "id": "5447ff93-99a2-43f5-98a8-10083cca2494",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/hero/vila11-itaim-hero-03-desktop.webp"
+      },
+      {
+        "id": "8129e65c-8f47-45c9-91fc-27a6b8b8e20b",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/hero/vila11-itaim-hero-03-mobile.webp"
+      },
+      {
+        "id": "302e546f-eefd-4054-9045-b54ed087d4b8",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/01-vila11-itaim-galeria-01.webp"
+      },
+      {
+        "id": "f16e2e31-c74d-44fc-98b8-92a8c9b7d490",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/02-vila11-itaim-galeria-02.webp"
+      },
+      {
+        "id": "7466accc-a108-4d2e-855d-c68c210137d2",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/03-vila11-itaim-galeria-03.webp"
+      },
+      {
+        "id": "943691b8-1d2a-4e01-a5ea-f53261388bb3",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/04-vila11-itaim-galeria-04.webp"
+      },
+      {
+        "id": "0a354626-38d0-40c2-a391-293e71375a6a",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/galeria/05-vila11-itaim-galeria-05.webp"
+      },
+      {
+        "id": "6a80396e-6041-4093-a5fc-c057668d6bac",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": true,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/capa.webp"
+      },
+      {
+        "id": "6b3aaa24-c1d9-427c-af19-ebe44064f837",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/hero/vila11-paraiso-paulista-hero-desktop.webp"
+      },
+      {
+        "id": "c015d8c9-1ddc-49fb-9764-754f57ec43bd",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/hero/vila11-paraiso-paulista-hero-mobile.webp"
+      },
+      {
+        "id": "bc5b9c08-4477-4c34-a9e7-2a7938700163",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/01-vila11-paraiso-paulista-galeria-01.webp"
+      },
+      {
+        "id": "2e24dec0-97d5-4719-a71f-f3a91aa75b97",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/02-vila11-paraiso-paulista-galeria-02.webp"
+      },
+      {
+        "id": "e7a6d8f4-916f-4825-ae34-f16886fddda6",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/03-vila11-paraiso-paulista-galeria-03.webp"
+      },
+      {
+        "id": "b1e26635-d68a-4d35-9673-7df8ae1a8a9b",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/04-vila11-paraiso-paulista-galeria-04.webp"
+      },
+      {
+        "id": "ab4238da-0493-4cf4-9c51-2c1b444d96fa",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/05-vila11-paraiso-paulista-galeria-05.webp"
+      },
+      {
+        "id": "a141f2d7-d4a7-41ad-8c7b-a46d09d78c6d",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/06-vila11-paraiso-paulista-galeria-06.webp"
+      },
+      {
+        "id": "ee642551-d816-47eb-b9e1-e9d6c666849a",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/07-vila11-paraiso-paulista-galeria-07.webp"
+      },
+      {
+        "id": "80896612-f9cf-44ef-a510-01b0ec828cb4",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/08-vila11-paraiso-paulista-galeria-08.webp"
+      },
+      {
+        "id": "8396d596-4bd6-4589-9343-7f4fc0fa12e7",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/09-vila11-paraiso-paulista-galeria-09.webp"
+      },
+      {
+        "id": "093a004e-2374-4ab2-8f98-504e1afec200",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/10-vila11-paraiso-paulista-galeria-10.webp"
+      },
+      {
+        "id": "474be93f-51a3-4242-b8a5-dd468144dbec",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/11-vila11-paraiso-paulista-galeria-11.webp"
+      },
+      {
+        "id": "7c4fe807-27fe-4d69-993a-7efd947b0cee",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/12-vila11-paraiso-paulista-galeria-12.webp"
+      },
+      {
+        "id": "16428c66-1fd0-49ee-8f12-5faab530cb34",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/13-vila11-paraiso-paulista-galeria-13.webp"
+      },
+      {
+        "id": "e81105d8-cfc8-4236-8ca6-51ef4aff2c3c",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/14-vila11-paraiso-paulista-galeria-14.webp"
+      },
+      {
+        "id": "33af1bd0-e799-4278-a39a-674d1616df11",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/15-vila11-paraiso-paulista-galeria-15.webp"
+      },
+      {
+        "id": "64bf5928-aa9e-4b47-8d64-6a9c8f3631d8",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/16-vila11-paraiso-paulista-galeria-16.webp"
+      },
+      {
+        "id": "48e00d69-b606-4128-ad75-8c7a39dc9531",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/17-vila11-paraiso-paulista-galeria-17.webp"
+      },
+      {
+        "id": "00460e68-4d4f-4fb7-952a-5de4d6559c54",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/18-vila11-paraiso-paulista-galeria-18.webp"
+      },
+      {
+        "id": "0f4cfc70-91e4-424a-9e50-f8133fb0e158",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/19-vila11-paraiso-paulista-galeria-19.webp"
+      },
+      {
+        "id": "726589b8-e818-4b21-81ec-037519a798dc",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/20-vila11-paraiso-paulista-galeria-20.webp"
+      },
+      {
+        "id": "7db5e0c9-2a4a-40a9-8b11-7edc2e0d7828",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/21-vila11-paraiso-paulista-galeria-21.webp"
+      },
+      {
+        "id": "c1455672-2a62-4268-a28c-989588572be9",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/22-vila11-paraiso-paulista-galeria-22.webp"
+      },
+      {
+        "id": "57b4bbdd-bf15-4350-977a-f58465f1433b",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/23-vila11-paraiso-paulista-galeria-23.webp"
+      },
+      {
+        "id": "0ad77590-c111-4104-a71b-b21855f63f17",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/24-vila11-paraiso-paulista-galeria-24.webp"
+      },
+      {
+        "id": "5a603a3c-cd28-4aa8-96e6-283474f73690",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/25-vila11-paraiso-paulista-galeria-25.webp"
+      },
+      {
+        "id": "27b87f43-5a7c-4f26-8de5-c95ef628e18d",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/26-vila11-paraiso-paulista-galeria-26.webp"
+      },
+      {
+        "id": "565513cc-e4af-4f02-9b18-2ed3f801999d",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/galeria/27-vila11-paraiso-paulista-galeria-27.webp"
+      },
+      {
+        "id": "6869e4ed-4512-4ee5-841c-c579139d2c55",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": true,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/capa.webp"
+      },
+      {
+        "id": "9064c22a-4454-4c21-9343-cb8fcf89aa52",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/hero/vila11-capote-valente-hero-desktop.webp"
+      },
+      {
+        "id": "532206f9-c819-4264-a624-fbab910d5742",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/hero/vila11-capote-valente-hero-mobile.webp"
+      },
+      {
+        "id": "5cb1c1fb-1646-484e-a8d1-e76c9775b2dc",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/01-vila11-capote-valente-galeria-01.webp"
+      },
+      {
+        "id": "5e09c225-2c0d-40e8-8af9-3e79cb362e08",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/02-vila11-capote-valente-galeria-02.webp"
+      },
+      {
+        "id": "f74ea307-9886-4bdb-be9f-fba17d83af56",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/03-vila11-capote-valente-galeria-03.webp"
+      },
+      {
+        "id": "2eda171a-4ec6-4d67-b561-dbf7e7bd5ab2",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/04-vila11-capote-valente-galeria-04.webp"
+      },
+      {
+        "id": "8f8ab12c-d2ad-455c-bb85-b92476a23188",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/05-vila11-capote-valente-galeria-05.webp"
+      },
+      {
+        "id": "b0fbcb19-6e06-4c9a-8120-5ba3c5f9a1f5",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/06-vila11-capote-valente-galeria-06.webp"
+      },
+      {
+        "id": "729d3bf6-5061-45f8-869b-59d26ccddd8f",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/07-vila11-capote-valente-galeria-07.webp"
+      },
+      {
+        "id": "500d731a-93e2-469d-bc0c-dbd1a3ee568c",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/08-vila11-capote-valente-galeria-08.webp"
+      },
+      {
+        "id": "25ceb700-a529-4e76-ba60-60b30e65c1c7",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/09-vila11-capote-valente-galeria-09.webp"
+      },
+      {
+        "id": "0a9ab7a6-955b-4974-9612-31398339737b",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/10-vila11-capote-valente-galeria-10.webp"
+      },
+      {
+        "id": "c50fce61-fbc9-4397-8830-2ba09ca44f1d",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/11-vila11-capote-valente-galeria-11.webp"
+      },
+      {
+        "id": "bcb54f0d-d24c-4a27-b9f8-064861019325",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/12-vila11-capote-valente-galeria-12.webp"
+      },
+      {
+        "id": "109fe519-69cc-47b7-b32a-dd23f2e734c4",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/13-vila11-capote-valente-galeria-13.webp"
+      },
+      {
+        "id": "50c31f7e-c6e0-4b96-bf40-a48ca88c2eb3",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/14-vila11-capote-valente-galeria-14.webp"
+      },
+      {
+        "id": "0ec5ba0f-a6d8-4629-aedf-6457ad3e8055",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/15-vila11-capote-valente-galeria-15.webp"
+      },
+      {
+        "id": "18ad4f7e-bc58-4f5b-af2b-bc47938adac3",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": true,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/capa.webp"
+      },
+      {
+        "id": "061803d6-62da-44a3-8184-4ac67056bf8a",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/hero/vila11-paraiso-afonso-de-freitas-hero-desktop.webp"
+      },
+      {
+        "id": "e3ea695f-6842-4ad1-93aa-5e9ac9a20a74",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/hero/vila11-paraiso-afonso-de-freitas-hero-mobile.webp"
+      },
+      {
+        "id": "29b12ea7-414c-426b-8cbd-6ca21143feca",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/01-vila11-paraiso-afonso-de-freitas-galeria-01.webp"
+      },
+      {
+        "id": "c5f88e14-ddaf-4e37-890b-9fb334827c2d",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/02-vila11-paraiso-afonso-de-freitas-galeria-02.webp"
+      },
+      {
+        "id": "f8b88c60-a940-4ec7-b112-6ee7d72e8643",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/03-vila11-paraiso-afonso-de-freitas-galeria-03.webp"
+      },
+      {
+        "id": "f1863809-1be0-4524-9a80-c483381eb3eb",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/04-vila11-paraiso-afonso-de-freitas-galeria-04.webp"
+      },
+      {
+        "id": "f1503af8-b9fd-406c-9144-c162208627e7",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/05-vila11-paraiso-afonso-de-freitas-galeria-05.webp"
+      },
+      {
+        "id": "d25a7822-f770-40d5-97ea-43780091b6ef",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/06-vila11-paraiso-afonso-de-freitas-galeria-06.webp"
+      },
+      {
+        "id": "2df69049-c175-40d8-84ae-478061fb583d",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/07-vila11-paraiso-afonso-de-freitas-galeria-07.webp"
+      },
+      {
+        "id": "0b14ff44-0929-4303-8298-db4b3ed13ad6",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/08-vila11-paraiso-afonso-de-freitas-galeria-08.webp"
+      },
+      {
+        "id": "888ce12a-17dc-4ae1-8856-60e72ed06ad1",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/09-vila11-paraiso-afonso-de-freitas-galeria-09.webp"
+      },
+      {
+        "id": "f5a39bb9-48b9-44e8-b410-3339026ee6ea",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/10-vila11-paraiso-afonso-de-freitas-galeria-10.webp"
+      },
+      {
+        "id": "390d5d0e-ae9c-4c56-a180-b06483f937f0",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/11-vila11-paraiso-afonso-de-freitas-galeria-11.webp"
+      },
+      {
+        "id": "15b24158-8e4b-4398-b394-45b457de999f",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/12-vila11-paraiso-afonso-de-freitas-galeria-12.webp"
+      },
+      {
+        "id": "e18d5e8d-81f0-4ea3-9a8a-2084def4c042",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/13-vila11-paraiso-afonso-de-freitas-galeria-13.webp"
+      },
+      {
+        "id": "64f4267f-31b3-427c-94dc-2f03680ead71",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/14-vila11-paraiso-afonso-de-freitas-galeria-14.webp"
+      },
+      {
+        "id": "22ab85e4-8802-4928-8a8b-6e079f61bd45",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/15-vila11-paraiso-afonso-de-freitas-galeria-15.webp"
+      },
+      {
+        "id": "39eda204-3183-4bf5-a04b-c0a867c1f28f",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/16-vila11-paraiso-afonso-de-freitas-galeria-16.webp"
+      },
+      {
+        "id": "5f0e790f-d1d4-4729-ac66-13a9e571c9ed",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/17-vila11-paraiso-afonso-de-freitas-galeria-17.webp"
+      },
+      {
+        "id": "8782958c-8a3e-4e66-b54f-7ef90b881248",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/18-vila11-paraiso-afonso-de-freitas-galeria-18.webp"
+      },
+      {
+        "id": "872433cd-4880-44d8-bab5-46c36aae7c34",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/19-vila11-paraiso-afonso-de-freitas-galeria-19.webp"
+      },
+      {
+        "id": "99b4b093-dd0c-424b-b8ad-a40bc45ad11b",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/20-vila11-paraiso-afonso-de-freitas-galeria-20.webp"
+      },
+      {
+        "id": "d45ef226-dfde-40c0-9f52-9943c7a3f7bf",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/21-vila11-paraiso-afonso-de-freitas-galeria-21.webp"
+      },
+      {
+        "id": "650b3d4d-4b05-4974-90e9-1958efcc1c63",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/galeria/22-vila11-paraiso-afonso-de-freitas-galeria-22.webp"
+      },
+      {
+        "id": "714cb119-4775-4547-a820-b5de78095b67",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/16-vila11-capote-valente-galeria-16.webp"
+      },
+      {
+        "id": "ab8357dd-8378-44ae-b2e3-7ac5e908817f",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/17-vila11-capote-valente-galeria-17.webp"
+      },
+      {
+        "id": "bcf1ad20-778d-4cc0-83ef-cc728fbe9d22",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/18-vila11-capote-valente-galeria-18.webp"
+      },
+      {
+        "id": "6440a9bc-73a2-4142-a208-8e499092d095",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/19-vila11-capote-valente-galeria-19.webp"
+      },
+      {
+        "id": "8091aef8-cd77-4c99-8f89-d63af42a6779",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/20-vila11-capote-valente-galeria-20.webp"
+      },
+      {
+        "id": "03468718-ab1c-4083-80f1-807d5dc66a8e",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/21-vila11-capote-valente-galeria-21.webp"
+      },
+      {
+        "id": "3a6564b8-dbc7-4ad5-98b3-9c40f92fb842",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/galeria/22-vila11-capote-valente-galeria-22.webp"
+      },
+      {
+        "id": "90497966-a679-490b-8053-72d843c3cb43",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": true,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/capa.webp"
+      },
+      {
+        "id": "7dfda572-c99a-495a-83a7-14b0d9ba343c",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/hero/vila11-brooklin-hero-01-desktop.webp"
+      },
+      {
+        "id": "de0d095e-4568-4c3a-b237-a543fd52d905",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/hero/vila11-brooklin-hero-01-mobile.webp"
+      },
+      {
+        "id": "ff21a7d9-2a1b-4e2b-9f71-93369eb20be4",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/02-vila11-mourato-coelho-galeria-02.webp"
+      },
+      {
+        "id": "c7ea5387-505d-469f-a59c-b01971cbd53f",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/03-vila11-mourato-coelho-galeria-03.webp"
+      },
+      {
+        "id": "e6306df4-ca55-4c56-afe2-18f994229191",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/04-vila11-mourato-coelho-galeria-04.webp"
+      },
+      {
+        "id": "d64a6048-8995-4503-b9dc-7f3ade467cb8",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/05-vila11-mourato-coelho-galeria-05.webp"
+      },
+      {
+        "id": "c1397d7f-69f6-43af-86c2-a59cf14e35be",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/06-vila11-mourato-coelho-galeria-06.webp"
+      },
+      {
+        "id": "a0f2a419-e00a-4fd7-b7a2-201643430324",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/07-vila11-mourato-coelho-galeria-07.webp"
+      },
+      {
+        "id": "69f2ec54-761c-499d-bde2-069a64dc3602",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/08-vila11-mourato-coelho-galeria-08.webp"
+      },
+      {
+        "id": "268e475c-33f9-4446-84b6-9d96b26e9b2f",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/09-vila11-mourato-coelho-galeria-09.webp"
+      },
+      {
+        "id": "e211433b-c8ef-4579-9194-d426e7585d6d",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/10-vila11-mourato-coelho-galeria-10.webp"
+      },
+      {
+        "id": "305bf5bb-f1b8-4e80-9fc7-bd5cfe453040",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/11-vila11-mourato-coelho-galeria-11.webp"
+      },
+      {
+        "id": "5d28c8bb-1ca9-4feb-a131-23020e54e197",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/12-vila11-mourato-coelho-galeria-12.webp"
+      },
+      {
+        "id": "db2edd7e-e84f-4a76-a6f4-41822a08e022",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/13-vila11-mourato-coelho-galeria-13.webp"
+      },
+      {
+        "id": "16b0ebdd-98ef-4d2c-9ab4-7855ed3a73b0",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/14-vila11-mourato-coelho-galeria-14.webp"
+      },
+      {
+        "id": "4385f734-cc05-418d-8204-816b13cee5a7",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/15-vila11-mourato-coelho-galeria-15.webp"
+      },
+      {
+        "id": "2c1d6bd8-27fa-40ec-bf71-d1a583f0a267",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/16-vila11-mourato-coelho-galeria-16.webp"
+      },
+      {
+        "id": "532b922a-b3bd-465a-9b8c-b96547f386f1",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/17-vila11-mourato-coelho-galeria-17.webp"
+      },
+      {
+        "id": "323922a7-5e66-4f9e-892e-22bf01eead9a",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/18-vila11-mourato-coelho-galeria-18.webp"
+      },
+      {
+        "id": "62096613-0c6e-42de-98a3-ae50f475e393",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/galeria/19-vila11-mourato-coelho-galeria-19.webp"
+      },
+      {
+        "id": "9efcf604-f4e6-4010-a262-9cfa9dca4aee",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/hero/vila11-brooklin-hero-02-desktop.webp"
+      },
+      {
+        "id": "27ce26a4-b0c5-43aa-812d-7434327b0582",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/hero/vila11-brooklin-hero-02-mobile.webp"
+      },
+      {
+        "id": "87767138-0e14-4b27-bd8b-70370cef748b",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/hero/vila11-brooklin-hero-03-desktop.webp"
+      },
+      {
+        "id": "2baca37b-d408-49bc-93d7-e58f4f1407e3",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/hero/vila11-brooklin-hero-03-mobile.webp"
+      },
+      {
+        "id": "174dbc21-d734-4d0c-bed1-c247ac562482",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/01-vila11-brooklin-galeria-01.webp"
+      },
+      {
+        "id": "0fb3786e-0ef5-43c1-9b1a-3471920eaeb4",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/02-vila11-brooklin-galeria-02.webp"
+      },
+      {
+        "id": "8aa78d74-fffe-404e-8a5b-0f131ddf39c0",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/03-vila11-brooklin-galeria-03.webp"
+      },
+      {
+        "id": "18c0810e-eb62-47f0-b076-f6cdd2f4fc4e",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/17-vila11-brooklin-galeria-17.webp"
+      },
+      {
+        "id": "87083421-2310-4e61-b8a9-3f86887625d5",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/18-vila11-brooklin-galeria-18.webp"
+      },
+      {
+        "id": "0099ab09-6c30-4450-aac4-1cba05109efa",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/19-vila11-brooklin-galeria-19.webp"
+      },
+      {
+        "id": "7db82cb1-3889-43c8-868b-a60f47f08121",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/20-vila11-brooklin-galeria-20.webp"
+      },
+      {
+        "id": "17651d75-18b0-4037-afa1-94881084dedb",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/21-vila11-brooklin-galeria-21.webp"
+      },
+      {
+        "id": "dc840c3c-cd6e-4f34-9f1a-0aafd9b56952",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/22-vila11-brooklin-galeria-22.webp"
+      },
+      {
+        "id": "22eda84d-50dd-4d97-afdc-703becadd6f9",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/23-vila11-brooklin-galeria-23.webp"
+      },
+      {
+        "id": "b2116acf-735b-4b6f-965b-affdbe25b582",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/galeria/24-vila11-brooklin-galeria-24.webp"
+      },
+      {
+        "id": "dc7c1de7-013d-416f-9054-5fc2fa58c36e",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/hero/vila11-bela-vista-hero-desktop.webp"
+      },
+      {
+        "id": "3ad750b5-82c4-4987-befa-b03ade303528",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/hero/vila11-bela-vista-hero-mobile.webp"
+      },
+      {
+        "id": "cd332e5d-a2eb-4fb6-a416-8b8f9f0b07a5",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/01-vila11-bela-vista-galeria-01.webp"
+      },
+      {
+        "id": "5210bf8e-d387-464b-8e4e-900d59ba971f",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/02-vila11-bela-vista-galeria-02.webp"
+      },
+      {
+        "id": "9fdc473d-7789-41ae-8775-7cd51b6a9f6a",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/03-vila11-bela-vista-galeria-03.webp"
+      },
+      {
+        "id": "3b71e152-71cf-4bfc-97fa-59cf4a69bb1c",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/04-vila11-bela-vista-galeria-04.webp"
+      },
+      {
+        "id": "ddd6cdec-3da0-4a62-868a-df73bd9f2f96",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/05-vila11-bela-vista-galeria-05.webp"
+      },
+      {
+        "id": "0a41ad85-a83d-4de8-89f7-9b475f519a38",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/06-vila11-bela-vista-galeria-06.webp"
+      },
+      {
+        "id": "d5c2cc18-235d-4245-b2c7-322a300466ec",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/07-vila11-bela-vista-galeria-07.webp"
+      },
+      {
+        "id": "08731899-ca41-43cf-af63-969e07379aa5",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/08-vila11-bela-vista-galeria-08.webp"
+      },
+      {
+        "id": "8e3613f3-60ce-4a73-b882-1c832b3d6f1c",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/09-vila11-bela-vista-galeria-09.webp"
+      },
+      {
+        "id": "02e43a27-e54a-45b7-8969-b9033fcd491b",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/10-vila11-bela-vista-galeria-10.webp"
+      },
+      {
+        "id": "79c71f11-6668-457c-ab96-2b751fa3766b",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/11-vila11-bela-vista-galeria-11.webp"
+      },
+      {
+        "id": "88ec5222-6c6e-4f57-92ff-1150c4dcb83b",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/12-vila11-bela-vista-galeria-12.webp"
+      },
+      {
+        "id": "d0556bdb-3ed0-4a96-badc-6e016b889556",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/13-vila11-bela-vista-galeria-13.webp"
+      },
+      {
+        "id": "0bcfbca1-f6f9-4477-8d8d-5c595fa116df",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/14-vila11-bela-vista-galeria-14.webp"
+      },
+      {
+        "id": "86d2ac7c-e981-45f4-a068-712a626aac52",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/15-vila11-bela-vista-galeria-15.webp"
+      },
+      {
+        "id": "89715ae7-14ff-4791-b21d-19403058ecd9",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/16-vila11-bela-vista-galeria-16.webp"
+      },
+      {
+        "id": "53a9d6fa-dcbd-49a9-a91a-57b3464f5eaf",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/17-vila11-bela-vista-galeria-17.webp"
+      },
+      {
+        "id": "bb26e65d-b9e8-4f93-afc8-8659e7f02ea9",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/18-vila11-bela-vista-galeria-18.webp"
+      },
+      {
+        "id": "2f7ba5fb-12d6-468e-9856-ba1b15169890",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/19-vila11-bela-vista-galeria-19.webp"
+      },
+      {
+        "id": "8f808e75-af8b-4d99-a211-83dafd883626",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/20-vila11-bela-vista-galeria-20.webp"
+      },
+      {
+        "id": "ee6328f4-8479-48ca-b32b-4a64e9cb7227",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/galeria/21-vila11-bela-vista-galeria-21.webp"
+      },
+      {
+        "id": "d2c9f286-00b0-4a8a-963b-5012184f58bc",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/hero/vila11-alameda-itu-hero-desktop.webp"
+      },
+      {
+        "id": "04016618-413c-411b-aed3-ee8e4e77ebbc",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/hero/vila11-alameda-itu-hero-mobile.webp"
+      },
+      {
+        "id": "a88fbaf9-4c00-40cb-88dc-1933aef81d62",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/01-vila11-alameda-itu-galeria-01.webp"
+      },
+      {
+        "id": "c45a3bd4-a16a-4675-a945-2df5fba7adec",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/02-vila11-alameda-itu-galeria-02.webp"
+      },
+      {
+        "id": "8b653e45-7e0f-4c58-9b72-81f4c59df79f",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/03-vila11-alameda-itu-galeria-03.webp"
+      },
+      {
+        "id": "4539d2a1-e2d7-4944-819a-47632ca58346",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/04-vila11-alameda-itu-galeria-04.webp"
+      },
+      {
+        "id": "592425de-5521-4c37-a2e0-15a2a6a8a6c2",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/05-vila11-alameda-itu-galeria-05.webp"
+      },
+      {
+        "id": "0317c5e7-3cc3-421a-9f70-fef09133609f",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/06-vila11-alameda-itu-galeria-06.webp"
+      },
+      {
+        "id": "ad5bff37-f042-489d-ba7c-d013d8512270",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/07-vila11-alameda-itu-galeria-07.webp"
+      },
+      {
+        "id": "9cc4a6c3-d32c-46ef-84f0-0cb9288d2d59",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/08-vila11-alameda-itu-galeria-08.webp"
+      },
+      {
+        "id": "0dd9266b-8714-4cfd-8cd1-d3852df22435",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/09-vila11-alameda-itu-galeria-09.webp"
+      },
+      {
+        "id": "c48541cc-6e22-42c0-807c-6a53aa5ee304",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/10-vila11-alameda-itu-galeria-10.webp"
+      },
+      {
+        "id": "42914998-9400-4ba1-9845-e0a072a15e96",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/11-vila11-alameda-itu-galeria-11.webp"
+      },
+      {
+        "id": "c7e6c96d-6fdf-4f2e-a1e6-9bca4a50c89a",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/12-vila11-alameda-itu-galeria-12.webp"
+      },
+      {
+        "id": "78e1eb75-32c1-455c-b02c-01e6ff24993f",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/13-vila11-alameda-itu-galeria-13.webp"
+      },
+      {
+        "id": "32794c5f-c1bb-4e1f-a5c1-25038e7c54e2",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/14-vila11-alameda-itu-galeria-14.webp"
+      },
+      {
+        "id": "bf57cd95-fcde-4a15-a041-664b3a18ebea",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/15-vila11-alameda-itu-galeria-15.webp"
+      },
+      {
+        "id": "3a8d75d3-3aca-42f9-8da3-9f9909578ef1",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/16-vila11-alameda-itu-galeria-16.webp"
+      },
+      {
+        "id": "f95788b6-adac-4b93-81cf-5ac9710a6032",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "is_cover": false,
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/galeria/17-vila11-alameda-itu-galeria-17.webp"
+      }
+    ],
+    "floorplans": [
+      {
+        "id": "485289e7-a8e2-4f74-af19-d2fc4b149f0e",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana Studio 2º ao 4º andar (finais 4, 5 e 6 ) Aprox. 34m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/15-planta-vila-mariana-studio-2-ao-4-andar-finais-4-5-e-6-aprox-34m.png"
+      },
+      {
+        "id": "038c6ba5-98f6-4b10-827d-8f75bfc0093c",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana Studio 2º ao 4º andar (final 1) Aprox. 35m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/16-planta-vila-mariana-studio-2-ao-4-andar-final-1-aprox-35m.png"
+      },
+      {
+        "id": "d81ed85e-6877-4853-95cd-181fb9c719ee",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana Studio adaptado 2º andar (finais 7 e 8) Aprox. 43m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/17-planta-vila-mariana-studio-adaptado-2-andar-finais-7-e-8-aprox-43m.png"
+      },
+      {
+        "id": "e5467f11-b4e3-4a64-93d1-ad5c2b32ebae",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Marina Studio (5º) final 3 Aprox. 37m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/18-planta-vila-marina-studio-5-final-3-aprox-37m.png"
+      },
+      {
+        "id": "5b13f935-a5fd-450a-be0b-1cc08ab244e1",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "PAP 2 Dorms",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/02-pap-2-dorms.jpg"
+      },
+      {
+        "id": "dbe668e6-843e-4224-a5f9-3b07c5359310",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "PAP Studio Garden",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/03-pap-studio-garden.jpg"
+      },
+      {
+        "id": "e4f21ffb-1f66-4063-a15d-e2a49a72a2c8",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 1 2D Aprox. 64m² (1º e 2º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/04-planta-final-1-2d-aprox-64m-1-e-2-andar.jpg"
+      },
+      {
+        "id": "6c5008e7-4891-432e-b0f5-1b36c268e86a",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "VMD 1 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/01-vmd-1-dorm.png"
+      },
+      {
+        "id": "c91878f8-bd9c-4a38-838f-12167fd0625b",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "VMD 2 Dorms",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/02-vmd-2-dorms.jpg"
+      },
+      {
+        "id": "c38783d3-6d7a-4c66-853c-efc6fe46180d",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "VMD Studio",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/03-vmd-studio.jpg"
+      },
+      {
+        "id": "bc2ea75a-8677-4c5e-bf1b-fa2cab6b3118",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "planta Vila Madalena 1 dormitório (finais 1 e 5)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/04-planta-vila-madalena-1-dormitorio-finais-1-e-5.jpg"
+      },
+      {
+        "id": "fe9dad3a-7a83-4c56-aa22-564fb01c0aa0",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "planta Vila Madalena 1 dormitório (final 3)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/05-planta-vila-madalena-1-dormitorio-final-3.png"
+      },
+      {
+        "id": "fdf195f3-5888-44b9-a2db-340db3ec5b1a",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "planta Vila Madalena 1 dormitórios garden (405) Aprox. 65m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/06-planta-vila-madalena-1-dormitorios-garden-405-aprox-65m.jpg"
+      },
+      {
+        "id": "d4c52e26-c4ac-434d-abe2-99562fe1c946",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "planta Vila Madalena 2 dormitórios 4 (5º e 6º) Aprox. 67m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/07-planta-vila-madalena-2-dormitorios-4-5-e-6-aprox-67m.jpg"
+      },
+      {
+        "id": "d54c3581-a79f-42cb-87b1-9f62a7117fcf",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "planta Vila Madalena 2 dormitórios 6 (5º ao 10º) Aprox. 48m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/08-planta-vila-madalena-2-dormitorios-6-5-ao-10-aprox-48m.jpg"
+      },
+      {
+        "id": "d54aa3b7-ffaa-4250-83fb-ba35ae2ea750",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "planta Vila Madalena 2 dormitórios 7 (5º ao 10º) Aprox. 56m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/09-planta-vila-madalena-2-dormitorios-7-5-ao-10-aprox-56m.jpg"
+      },
+      {
+        "id": "ca193671-c100-481e-922d-0f7e97d9371b",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "planta Vila Madalena 2 dormitórios garden (406) Aprox. 95m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/10-planta-vila-madalena-2-dormitorios-garden-406-aprox-95m.jpg"
+      },
+      {
+        "id": "0625e34c-a382-4158-a3ff-5d514b8b4718",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "planta Vila Madalena 2 dormitórios garden (407) Aprox. 66m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/11-planta-vila-madalena-2-dormitorios-garden-407-aprox-66m.jpg"
+      },
+      {
+        "id": "784b3d5c-4673-4fd9-8c30-fe811b4e4a11",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "planta Vila Madalena Studio (finais 2, 3, 6 e 7)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/12-planta-vila-madalena-studio-finais-2-3-6-e-7.jpg"
+      },
+      {
+        "id": "5c1a5b4b-3422-4874-96ed-8533679b08ff",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "planta Vila Madalena Studio garden (404) Aprox. 68m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-madalena/plantas/13-planta-vila-madalena-studio-garden-404-aprox-68m.jpg"
+      },
+      {
+        "id": "0c508caf-5c28-45c7-ac92-20757a82a00b",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 1 2D Aprox. 64m² (3º ao 18º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/05-planta-final-1-2d-aprox-64m-3-ao-18-andar.jpg"
+      },
+      {
+        "id": "21e276fe-e01d-4273-af1d-e129a96f46df",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 10 1D Aprox. 41m² (1º e 2º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/06-planta-final-10-1d-aprox-41m-1-e-2-andar.jpg"
+      },
+      {
+        "id": "812621c3-7650-4284-8efc-0eaae5a1e962",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "PIN 1 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/plantas/01-pin-1-dorm.jpg"
+      },
+      {
+        "id": "f1ec24cc-1196-4892-8a5b-5e287c5fe979",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "PIN 2 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/plantas/02-pin-2-dorm.jpg"
+      },
+      {
+        "id": "fa6f483c-4f41-4527-8012-fb3cfcad49a4",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "PIN Studio",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/plantas/03-pin-studio.jpg"
+      },
+      {
+        "id": "43efeb99-f6cd-463b-82d4-119099859ede",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "planta 06 3tiro ST tipologia B (garden) R01",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/plantas/04-planta-06-3tiro-st-tipologia-b-garden-r01.jpg"
+      },
+      {
+        "id": "1211d8ea-3e8a-47c8-86dd-9682f8103637",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "planta 07 3tiro01 ST tipologia A R01",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/plantas/05-planta-07-3tiro01-st-tipologia-a-r01.jpg"
+      },
+      {
+        "id": "fafb3a53-da41-48cf-9f69-83d0d26e4ac2",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "planta 07 3tiro01 ST tipologia A com divisória R01",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/plantas/06-planta-07-3tiro01-st-tipologia-a-com-divisoria-r01.jpg"
+      },
+      {
+        "id": "3b776d6a-be16-43f9-b13f-ba3031e0fbe3",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "planta 08 3tiro 1D tipologia A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/plantas/07-planta-08-3tiro-1d-tipologia-a.jpg"
+      },
+      {
+        "id": "4bac6423-a6a8-4785-bd0e-4a14fa6e6ac5",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "planta 09 3tiro 2D R01",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/plantas/08-planta-09-3tiro-2d-r01.jpg"
+      },
+      {
+        "id": "779130b6-2f95-4a0d-adca-40928a523d0a",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "planta 10 3tiro JUNÇÃO",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/plantas/09-planta-10-3tiro-juncao.jpg"
+      },
+      {
+        "id": "dddb0761-ae80-4377-854c-8eda0c75e9c6",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "planta 11 3tiro 1D tipologia B",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/plantas/10-planta-11-3tiro-1d-tipologia-b.jpg"
+      },
+      {
+        "id": "c0aaf74d-0ec4-4e8b-911a-da1ef8bbcd03",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "planta 12 3tiro ST tipologia C",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-pinheiros/plantas/11-planta-12-3tiro-st-tipologia-c.jpg"
+      },
+      {
+        "id": "1249593d-c44a-4e76-ab51-bab6a8ddd585",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 2 1D Aprox. 37m² (2º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/07-planta-final-2-1d-aprox-37m-2-andar.jpg"
+      },
+      {
+        "id": "dce0f1ab-b0f1-49ae-829c-b326060242c6",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 2 1D Aprox. 37m² (3º ao 18º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/08-planta-final-2-1d-aprox-37m-3-ao-18-andar.jpg"
+      },
+      {
+        "id": "321052f1-73f8-465e-a388-def8916b71e4",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 2 1D Garden Aprox. 37m² + terraço (1º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/09-planta-final-2-1d-garden-aprox-37m-terraco-1-andar.jpg"
+      },
+      {
+        "id": "0205d4a8-c283-477b-b115-f3d25d9a5cd0",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 3 1D Aprox. 37m² (3º ao 18º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/10-planta-final-3-1d-aprox-37m-3-ao-18-andar.jpg"
+      },
+      {
+        "id": "64159041-70b0-4709-add7-9b3ddf87f40b",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "PAR 1 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/plantas/01-par-1-dorm.jpg"
+      },
+      {
+        "id": "c73275d9-bb0e-4716-af03-56faef0d467e",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "VMR 1 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/01-vmr-1-dorm.png"
+      },
+      {
+        "id": "7ca19350-eb8b-4856-bba5-805cd5a3c0b1",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "VMR 2 Dorms",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/02-vmr-2-dorms.png"
+      },
+      {
+        "id": "a0086132-72a5-4980-b7e9-bc0b0468a927",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "VMR Studio",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/03-vmr-studio.png"
+      },
+      {
+        "id": "89118af9-7e18-4d0e-9f44-f2750763bf27",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana 1 dormitório (11º e 12º ) finais 1 e 5 Aprox. 35m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/04-planta-vila-mariana-1-dormitorio-11-e-12-finais-1-e-5-aprox-35m.png"
+      },
+      {
+        "id": "def161bc-caaa-4ad3-82c0-c59655fefbde",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana 1 dormitório (19º ao 23º) finais 1, 3, 4 e 5 Aprox. 38m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/05-planta-vila-mariana-1-dormitorio-19-ao-23-finais-1-3-4-e-5-aprox-38m.png"
+      },
+      {
+        "id": "5a493b1c-9288-443a-bf74-73c69e94376e",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana 1 dormitório (9º e 10º) fnais 1, 3, 4 e 5 Aprox. 35m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/06-planta-vila-mariana-1-dormitorio-9-e-10-fnais-1-3-4-e-5-aprox-35m.png"
+      },
+      {
+        "id": "3c5abb09-259a-468c-9778-6f2bddc81495",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana 1 dormitório 3º e 4º andar (finais 7 e 8) Aprox. 42m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/07-planta-vila-mariana-1-dormitorio-3-e-4-andar-finais-7-e-8-aprox-42m.png"
+      },
+      {
+        "id": "d67a1ea9-6ba1-47f2-abe3-afdf1b390c95",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana 1 dormitório Plus (5º ao 12º) finais 6 e 7 Aprox. 44m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/08-planta-vila-mariana-1-dormitorio-plus-5-ao-12-finais-6-e-7-aprox-44m.png"
+      },
+      {
+        "id": "20d1154f-682d-4407-a3e4-73ee4fb6b949",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana 2 dormitórios (11º e 12º) final 3 Aprox. 67m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/09-planta-vila-mariana-2-dormitorios-11-e-12-final-3-aprox-67m.png"
+      },
+      {
+        "id": "4a2bfc85-84f5-4f37-85ac-d12467962c78",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana 2 dormitórios (5º) final 2 Aprox. 73m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/10-planta-vila-mariana-2-dormitorios-5-final-2-aprox-73m.png"
+      },
+      {
+        "id": "9d970dce-7837-4ccd-9522-9a6535e0e014",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana 2 dormitórios (6º ao 22º)final 2 Aprox. 62m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/11-planta-vila-mariana-2-dormitorios-6-ao-22-final-2-aprox-62m.png"
+      },
+      {
+        "id": "6a6de371-fb62-4f60-8e42-f9e5a44b9cda",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana Studio (5º) finais 1, 4 e 5 Aprox. 35m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/12-planta-vila-mariana-studio-5-finais-1-4-e-5-aprox-35m.png"
+      },
+      {
+        "id": "0a6fd8bf-c8a0-4a9f-9606-4c617875d0b2",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana Studio (6º ao 8º) finais 1, 3, 4 e 5 Aprox. 35m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/13-planta-vila-mariana-studio-6-ao-8-finais-1-3-4-e-5-aprox-35m.png"
+      },
+      {
+        "id": "e8aa703e-a31f-4830-a933-dcc504feb741",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "planta Vila Mariana Studio 2º ao 4º andar (finais 2 e 3) Aprox. 32m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-vila-mariana/plantas/14-planta-vila-mariana-studio-2-ao-4-andar-finais-2-e-3-aprox-32m.png"
+      },
+      {
+        "id": "7f33e3df-3a43-40d8-a9fe-49d313ab841f",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "PAP 1 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/01-pap-1-dorm.jpg"
+      },
+      {
+        "id": "ff3d12b9-f76a-4021-9681-a587220812b8",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 3 Studio Garden Aprox. 37m² + terraço (1º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/11-planta-final-3-studio-garden-aprox-37m-terraco-1-andar.jpg"
+      },
+      {
+        "id": "00c3ec61-0659-4661-a730-4c6c618db17e",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 4 1D Garden Aprox. 42m² + terraço (1º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/12-planta-final-4-1d-garden-aprox-42m-terraco-1-andar.jpg"
+      },
+      {
+        "id": "ff6bcb5c-468e-45a2-a086-18ea3f5e666c",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 4 1D PCD Aprox. 42m² (2º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/13-planta-final-4-1d-pcd-aprox-42m-2-andar.jpg"
+      },
+      {
+        "id": "788cb66e-ff6c-4f76-bcd3-6b0efbd2da67",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 4 1D Plus Aprox. 42m² (3º ao 18º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/14-planta-final-4-1d-plus-aprox-42m-3-ao-18-andar.jpg"
+      },
+      {
+        "id": "250661ef-283a-4f8f-a6a2-db8449fe48a3",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 5 1D Aprox. 45m² (2º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/15-planta-final-5-1d-aprox-45m-2-andar.jpg"
+      },
+      {
+        "id": "63284b30-3df3-4ef7-89d8-e267e6c68618",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 5 1D Garden Aprox. 45m² + terraço (1º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/16-planta-final-5-1d-garden-aprox-45m-terraco-1-andar.jpg"
+      },
+      {
+        "id": "e304baca-9da4-436d-9945-ebeaa1ef019b",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 5 2D Aprox. 49m² (3º ao 18º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/17-planta-final-5-2d-aprox-49m-3-ao-18-andar.jpg"
+      },
+      {
+        "id": "3d2c03d5-4c51-470a-a8ac-d4d3356fb897",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 6 1D Aprox. 39m² (1º e 2º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/18-planta-final-6-1d-aprox-39m-1-e-2-andar.jpg"
+      },
+      {
+        "id": "81dca197-70e7-49e4-b854-cd0ed3fab477",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 6 2D Aprox. 53m² (4º ao 18º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/19-planta-final-6-2d-aprox-53m-4-ao-18-andar.jpg"
+      },
+      {
+        "id": "d68afd8f-c60a-4f2d-ae5f-ad323aecc555",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 6 2D Garden Aprox. 53m² + terraço (3º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/20-planta-final-6-2d-garden-aprox-53m-terraco-3-andar.jpg"
+      },
+      {
+        "id": "622f7cf5-0329-4c35-8c63-16258cb04d0d",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 7 1D Aprox. 34m² (1º e 2º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/21-planta-final-7-1d-aprox-34m-1-e-2-andar.jpg"
+      },
+      {
+        "id": "1347047a-19f3-4093-916e-facbab41230e",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 7 1D Plus Aprox. 44m² (4º ao 18º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/22-planta-final-7-1d-plus-aprox-44m-4-ao-18-andar.jpg"
+      },
+      {
+        "id": "5de21070-13fb-4e40-97a6-5a04f3f9221b",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 7 1D Plus Garden Aprox. 44m² + terraço (3º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/23-planta-final-7-1d-plus-garden-aprox-44m-terraco-3-andar.jpg"
+      },
+      {
+        "id": "1af5e017-117d-4757-9678-2ac9fd99af49",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Planta Final 8 2D Aprox. 74m² (1º e 2º andar)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso-paulista/plantas/24-planta-final-8-2d-aprox-74m-1-e-2-andar.jpg"
+      },
+      {
+        "id": "93c758a1-ca52-410a-be1d-aad060b61dab",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "CAP 1 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/plantas/01-cap-1-dorm.jpg"
+      },
+      {
+        "id": "2795fe5e-1e32-41f9-a288-e18effaa5637",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "CAP 2 Dorms",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/plantas/02-cap-2-dorms.jpg"
+      },
+      {
+        "id": "c2d42086-152e-49e3-a77d-6aa4642598ba",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "CAP Studio",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/plantas/03-cap-studio.jpg"
+      },
+      {
+        "id": "25f47206-21d4-4000-9ebc-1dc1399142e8",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "planta Capote Valente 1 dormitório (final 1) Aprox. 39M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/plantas/04-planta-capote-valente-1-dormitorio-final-1-aprox-39m.jpg"
+      },
+      {
+        "id": "31fc4640-b3cd-40ca-b2ec-4883289d1b1e",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "PAR 2 Dorms",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/plantas/02-par-2-dorms.jpg"
+      },
+      {
+        "id": "efcb4948-4a48-4dd5-947c-c9dcacf643dc",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "planta 1 DORM PLUS",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/plantas/03-planta-1-dorm-plus.jpg"
+      },
+      {
+        "id": "83e63441-f897-472a-a2e5-a27b79f51177",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "planta 1 DORM",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/plantas/04-planta-1-dorm.jpg"
+      },
+      {
+        "id": "ea79583f-22a8-4a74-8f52-f51079c8912b",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "planta 2 DORMS PLUS",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/plantas/05-planta-2-dorms-plus.jpg"
+      },
+      {
+        "id": "f8f621aa-252f-43df-8935-5c05f6c5ada9",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "planta 2 DORMS",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-paraiso/plantas/06-planta-2-dorms.jpg"
+      },
+      {
+        "id": "ddb5e8d6-be70-4318-9038-6e8867f1253f",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "BER 1 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/01-ber-1-dorm.jpg"
+      },
+      {
+        "id": "ea8ce324-c79b-4152-9a0b-5675949eb03e",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "BER 2 Dorms",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/02-ber-2-dorms.jpg"
+      },
+      {
+        "id": "90c89b10-4e80-4297-9681-53fc2e8e9b75",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "BER Studio",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/03-ber-studio.jpg"
+      },
+      {
+        "id": "e1a78c5c-2be6-4308-aff1-4a3a0f36d070",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 01",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/04-planta-ber-final-01.jpg"
+      },
+      {
+        "id": "ae4630cd-12a1-4008-899d-a6a35882d41e",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 02",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/05-planta-ber-final-02.jpg"
+      },
+      {
+        "id": "fa7bed8a-6548-4d2e-81a6-110174666a27",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 03",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/06-planta-ber-final-03.jpg"
+      },
+      {
+        "id": "92a68c8a-9cab-4d92-b5ea-13dc784ae11f",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 04",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/07-planta-ber-final-04.jpg"
+      },
+      {
+        "id": "63560a08-68b4-4900-a9e7-40621a8fd9ed",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 05",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/08-planta-ber-final-05.jpg"
+      },
+      {
+        "id": "5a64534c-cecf-4ace-b5fa-224b53703420",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 06",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/09-planta-ber-final-06.jpg"
+      },
+      {
+        "id": "02e9e63f-8287-4b72-8a08-81e7a944878d",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 07",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/10-planta-ber-final-07.jpg"
+      },
+      {
+        "id": "46576860-f994-4232-b346-2443c6e65a9a",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 08",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/11-planta-ber-final-08.jpg"
+      },
+      {
+        "id": "14f05f41-973b-4aba-9252-14acb12254d2",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 09",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/12-planta-ber-final-09.jpg"
+      },
+      {
+        "id": "3bb15c79-aa95-4142-bc9f-a46e5aecbe6b",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 10",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/13-planta-ber-final-10.jpg"
+      },
+      {
+        "id": "40cff2c5-bcc7-4fae-8762-20b2e8553f8f",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 11",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/14-planta-ber-final-11.jpg"
+      },
+      {
+        "id": "b9fdcf29-27f6-42fc-8ae4-619b28aaa7d1",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 12",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/15-planta-ber-final-12.jpg"
+      },
+      {
+        "id": "5d23c621-1539-4c22-bb6d-a0d51a9032c8",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 13",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/16-planta-ber-final-13.jpg"
+      },
+      {
+        "id": "14b6d7ce-c6a4-4e54-9b50-12f9b0bf561f",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 14",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/17-planta-ber-final-14.jpg"
+      },
+      {
+        "id": "bb036979-c896-48cb-88a0-7392960e98a8",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 15",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/18-planta-ber-final-15.jpg"
+      },
+      {
+        "id": "8c4ffd21-f312-4c63-8fc4-a3c16acd2395",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta BER Final 16",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/19-planta-ber-final-16.jpg"
+      },
+      {
+        "id": "0280d5eb-684f-4256-95e8-097f9262d2f4",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "MOU 1 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/01-mou-1-dorm.jpg"
+      },
+      {
+        "id": "0a8b653b-7ea0-4315-bcba-ce5cccef874a",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "MOU 2 Dorms",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/02-mou-2-dorms.jpg"
+      },
+      {
+        "id": "85ecd41e-e98e-4863-a065-7a910a21301e",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "planta 1 DORM FINAL 1 (45M²)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/03-planta-1-dorm-final-1-45m.jpg"
+      },
+      {
+        "id": "5b241742-e745-4770-acf6-071996b181d7",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "planta 1 DORM FINAL 4 (41M²)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/04-planta-1-dorm-final-4-41m.jpg"
+      },
+      {
+        "id": "d708fc4b-6ecb-469d-a3f9-6907b759d56a",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "planta 1 DORM FINAL 5 (40M²)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/05-planta-1-dorm-final-5-40m.jpg"
+      },
+      {
+        "id": "41333d60-5fc7-46a0-96b9-ae01c91d4277",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "planta 1 dorm garden (201)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/06-planta-1-dorm-garden-201.jpg"
+      },
+      {
+        "id": "316d41ec-e960-4e08-b86a-0bf8e5677682",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "planta 1 dormitório 40m² (final 05)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/07-planta-1-dormitorio-40m-final-05.jpg"
+      },
+      {
+        "id": "9fab7732-d121-49ce-b422-003b07b85255",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "planta 1 dormitório 41m² (final 04)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/08-planta-1-dormitorio-41m-final-04.jpg"
+      },
+      {
+        "id": "ab0c073b-ac3d-4b02-9ba6-71eae9d35ade",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "planta 1 dormitório 45m² (final 01)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/09-planta-1-dormitorio-45m-final-01.jpg"
+      },
+      {
+        "id": "589d7909-e0dd-4c88-8769-18c6b6bc3fde",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "planta 2 DORM FINAL 2 (62M²)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/10-planta-2-dorm-final-2-62m.png"
+      },
+      {
+        "id": "1f7efafe-7b7d-44c6-8fa9-136f11cb9be8",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "planta 2 DORM FINAL 3 (54M²)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/11-planta-2-dorm-final-3-54m.jpg"
+      },
+      {
+        "id": "1d1e4160-ec99-4d69-a5ff-a390c63051e8",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "planta 2 dorm 62m² (final 02)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/12-planta-2-dorm-62m-final-02.jpg"
+      },
+      {
+        "id": "c72b9bff-22fe-4d65-ba44-4a698ae31379",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "planta PCD FINAL 3 (203 e 303)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-mourato-coelho/plantas/13-planta-pcd-final-3-203-e-303.jpg"
+      },
+      {
+        "id": "e2aa4e85-4089-4e77-a2ec-4a2a3fe40db5",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "BEL 1 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/01-bel-1-dorm.png"
+      },
+      {
+        "id": "72a9338b-d877-4eb2-ab17-5fb58e8a242e",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "BEL 2 Dorms",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/02-bel-2-dorms.jpg"
+      },
+      {
+        "id": "f25cb5a1-aed6-40d2-a963-ccf09965183f",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "BEL Studio",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/03-bel-studio.png"
+      },
+      {
+        "id": "923c6c63-488b-435a-b67a-2c0c8d48eee1",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "planta Bela Vista 1 dorm (finais 2 e 3) 3º ao 5º andar",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/04-planta-bela-vista-1-dorm-finais-2-e-3-3-ao-5-andar.jpg"
+      },
+      {
+        "id": "3acc51ed-935e-4c10-964d-ad86fae244bc",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "planta Bela Vista 1 dormitório (finais 1, 4,5, 6, 8 e 9)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/05-planta-bela-vista-1-dormitorio-finais-1-4-5-6-8-e-9.png"
+      },
+      {
+        "id": "7496e5d0-3632-41a1-a42a-7fb735daf52b",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "planta Bela Vista 1 dormitório plus (finais 2 e 3)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/06-planta-bela-vista-1-dormitorio-plus-finais-2-e-3.png"
+      },
+      {
+        "id": "bc620651-cc86-4fc2-886f-8d8ec0d178ac",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "planta Bela Vista 2 domitórios (final 7) Copia",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/07-planta-bela-vista-2-domitorios-final-7-copia.png"
+      },
+      {
+        "id": "336780ab-27f3-4cf3-a47c-769d76e00640",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 07A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/05-planta-07a.webp"
+      },
+      {
+        "id": "cee5aef4-6457-41d8-8ec1-a066d3b6ae60",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "MEL 1 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/01-mel-1-dorm.jpg"
+      },
+      {
+        "id": "572c58c8-50a6-41f2-8bb1-ec60502e0d3c",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "MEL 2 Dorms",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/02-mel-2-dorms.jpg"
+      },
+      {
+        "id": "556f7bd6-3f25-41a0-ac17-5d56c5b5e8a9",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta MELO ALVES 1 DORM (FINAIS 1 E 2) APROX. 40M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/03-planta-melo-alves-1-dorm-finais-1-e-2-aprox-40m.jpg"
+      },
+      {
+        "id": "6a87590e-1031-4cbd-aa0a-f0ae9dd2d47e",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta MELO ALVES 1 DORM (FINAL 5) APROX. 48M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/04-planta-melo-alves-1-dorm-final-5-aprox-48m.jpg"
+      },
+      {
+        "id": "06b39f02-c7fe-4e30-a2c6-1660bc57b6e3",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta MELO ALVES 1 DORM (FINAL 6) APRX. 48M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/05-planta-melo-alves-1-dorm-final-6-aprx-48m.jpg"
+      },
+      {
+        "id": "09b39b77-dff5-4b66-88ab-910bee7454dd",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta MELO ALVES 2 DORMS (FINAL 3) APROX. 59M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/06-planta-melo-alves-2-dorms-final-3-aprox-59m.jpg"
+      },
+      {
+        "id": "17cba72d-1cdc-4741-b819-16d1102a92a8",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta MELO ALVES 2 DORMS (FINAL 4) APROX. 62M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/07-planta-melo-alves-2-dorms-final-4-aprox-62m.jpg"
+      },
+      {
+        "id": "dea881e8-97c8-4c0a-9a93-f857d7df4630",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta Melo Alves 1 dormitório (finais 1 e 2) Aprox. 40M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/08-planta-melo-alves-1-dormitorio-finais-1-e-2-aprox-40m.jpg"
+      },
+      {
+        "id": "278e918c-3b9d-47dd-bcea-5f27c0eb0b39",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta Melo Alves 1 dormitório (final 7) Aprox. 34M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/09-planta-melo-alves-1-dormitorio-final-7-aprox-34m.jpg"
+      },
+      {
+        "id": "2f1bada9-2217-4a6f-8352-f8d5cd46fab7",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta Melo Alves 1 dormitório Plus (final 5) Aprox. 48M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/10-planta-melo-alves-1-dormitorio-plus-final-5-aprox-48m.jpg"
+      },
+      {
+        "id": "95126c0b-eee9-4e87-addf-7dd9deba7145",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta Melo Alves 1 dormitório Plus (final 6) Aprox. 48M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/11-planta-melo-alves-1-dormitorio-plus-final-6-aprox-48m.jpg"
+      },
+      {
+        "id": "7c535f2c-047d-4266-9c15-4fdc27df107f",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta Melo Alves 2 dormitórios (final 3) Aprox. 59M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/12-planta-melo-alves-2-dormitorios-final-3-aprox-59m.jpg"
+      },
+      {
+        "id": "18154e80-6e70-4b9e-ba03-1436af65f804",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta Melo Alves 2 dormitórios (final 4) Aprox. 62M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/13-planta-melo-alves-2-dormitorios-final-4-aprox-62m.jpg"
+      },
+      {
+        "id": "e8463f87-5956-4b6e-88b2-874d64f31e59",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta Melo Alves 2 dormitórios Duplex (Apto 1601) Aprox. 145M² Pav. Inferior",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/14-planta-melo-alves-2-dormitorios-duplex-apto-1601-aprox-145m-pav-inferior.jpg"
+      },
+      {
+        "id": "a4bdff8d-c279-4985-afc1-29ee0e70fcbf",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "planta Melo Alves 2 dormitórios Duplex (Apto 1601) Aprox. 145M² Pav. Superior",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-melo-alves/plantas/15-planta-melo-alves-2-dormitorios-duplex-apto-1601-aprox-145m-pav-superior.jpg"
+      },
+      {
+        "id": "ad5eeeaf-7101-4b7b-be8a-91ea15e52833",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "ITU 1 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/01-itu-1-dorm.webp"
+      },
+      {
+        "id": "1da5b6d0-58d5-4630-9c27-aba7aac03d9b",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "ITU 2 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/02-itu-2-dorm.webp"
+      },
+      {
+        "id": "0625e2dd-251a-4cb9-9f7e-a95d4e3a40bb",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "ITU Studio",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/03-itu-studio.webp"
+      },
+      {
+        "id": "46461c0d-5222-4a26-9ed4-91021cd392bd",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 06A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/04-planta-06a.webp"
+      },
+      {
+        "id": "a22f8a79-2ac5-42e2-bc73-ed01cbc76778",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "ITA 1 Dorm",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/plantas/01-ita-1-dorm.jpg"
+      },
+      {
+        "id": "4552975c-eafc-431c-81e5-37465341775d",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "ITA 2 Dorms",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/plantas/02-ita-2-dorms.jpg"
+      },
+      {
+        "id": "b52b5d33-791d-4701-97ab-824cca71533b",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "ITA Studio",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/plantas/04-ita-studio.jpg"
+      },
+      {
+        "id": "5bf346ab-ff5e-4879-9580-d46de9e6b9c2",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "planta ITAIM 1 DORM (finais 1, 2, 4, 5 – 1º e 2° andar e finais 1, 2, 5 – 3° ao 7° andar) APROX 33m² com cotas",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/plantas/05-planta-itaim-1-dorm-finais-1-2-4-5-1-e-2-andar-e-finais-1-2-5-3-ao-7-andar-aprox-33m-com-cotas.jpg"
+      },
+      {
+        "id": "d983d5e5-1369-4b4c-9c89-03f8046663c0",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "planta ITAIM 1 DORM (finais 1, 4) APROX 39m² com medidas",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/plantas/06-planta-itaim-1-dorm-finais-1-4-aprox-39m-com-medidas.jpg"
+      },
+      {
+        "id": "c2b7c8ed-f3e6-4c44-90b4-42ca1e5a5a81",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "planta ITAIM 1 DORM (finais 5, 8) APROX 38m² com medidas",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/plantas/07-planta-itaim-1-dorm-finais-5-8-aprox-38m-com-medidas.jpg"
+      },
+      {
+        "id": "6f8297b6-7919-48e8-9f7d-4a4662d768ab",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "planta ITAIM 2 DORM (finais 1, 2, 3, 4) APROX 72m² com cotas",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/plantas/08-planta-itaim-2-dorm-finais-1-2-3-4-aprox-72m-com-cotas.jpg"
+      },
+      {
+        "id": "dc32077b-ed22-4783-9320-a4ae5a5bf3c8",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "planta ITAIM 2 DORM (finais 1, 2, 3, 4) APROX 72m² com medidas",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/plantas/09-planta-itaim-2-dorm-finais-1-2-3-4-aprox-72m-com-medidas.jpg"
+      },
+      {
+        "id": "4f3b1142-376e-41e0-bbce-1680fc579c8d",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "planta ITAIM 2 DORM (finais 3 + 4 – 3o ao 7o pavimento) APROX 68m² com cotas",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/plantas/10-planta-itaim-2-dorm-finais-3-4-3o-ao-7o-pavimento-aprox-68m-com-cotas.jpg"
+      },
+      {
+        "id": "9d5312d5-9fa8-4ef6-97ed-e30046d0568b",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "planta ITAIM 2 DORM (finais 3 + 4 – 3° ao 7° andar) APROX 68m² com medidas",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/plantas/11-planta-itaim-2-dorm-finais-3-4-3-ao-7-andar-aprox-68m-com-medidas.jpg"
+      },
+      {
+        "id": "2f79e374-8b37-4c79-9806-e84829c6f6ee",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "planta ITAIM 2 DORM (finais 6, 7) APROX 59m² com medidas",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/plantas/12-planta-itaim-2-dorm-finais-6-7-aprox-59m-com-medidas.jpg"
+      },
+      {
+        "id": "8bf55f52-5e91-4c41-bd89-b538d6562f93",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "planta ITAIM STUDIO PCD (final 3 – 1° e 2°) APROX 35m² com medidas",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-itaim/plantas/14-planta-itaim-studio-pcd-final-3-1-e-2-aprox-35m-com-medidas.jpg"
+      },
+      {
+        "id": "3a8f758a-f05d-4803-a6d3-97276e1f0bc5",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "planta Capote Valente 1 dormitório (final 2) Aprox. 37m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/plantas/05-planta-capote-valente-1-dormitorio-final-2-aprox-37m.jpg"
+      },
+      {
+        "id": "2b43e8ec-36c1-497f-b97b-8ed3bf380887",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "planta Capote Valente 1 dormitório (final 3) Aprox. 33m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/plantas/06-planta-capote-valente-1-dormitorio-final-3-aprox-33m.jpg"
+      },
+      {
+        "id": "b9a167e9-63e3-4e69-8126-c6e94d893b8d",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "planta Capote Valente 1 dormitório plus (final 5) Aprox. 45M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/plantas/07-planta-capote-valente-1-dormitorio-plus-final-5-aprox-45m.jpg"
+      },
+      {
+        "id": "74534389-9d7e-4798-8977-d1657887c6d2",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "planta Capote Valente 2 dormitórios (final 4) Aprox. 50M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/plantas/08-planta-capote-valente-2-dormitorios-final-4-aprox-50m.jpg"
+      },
+      {
+        "id": "c730e3f5-71fc-4c5f-95df-f50c158434ef",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "planta Capote Valente 2 dormitórios (final 6) Aprox. 60M²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/plantas/09-planta-capote-valente-2-dormitorios-final-6-aprox-60m.jpg"
+      },
+      {
+        "id": "e406739f-7712-4df8-9b67-d4232672d2ea",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "planta Capote Valente Studio adaptado (final 4) Aprox. 50m²",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-capote-valente/plantas/10-planta-capote-valente-studio-adaptado-final-4-aprox-50m.jpg"
+      },
+      {
+        "id": "6ad233cf-a15f-481e-8e75-b87b4982ecdb",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta Garden BER Final 13",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/20-planta-garden-ber-final-13.jpg"
+      },
+      {
+        "id": "6ec02165-22b8-40d2-920c-3d311e4f32a6",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta Garden BER Final 14",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/21-planta-garden-ber-final-14.jpg"
+      },
+      {
+        "id": "6a33848b-1a49-411b-95e3-66f3ead54b3d",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta Garden BER Final 15",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/22-planta-garden-ber-final-15.jpg"
+      },
+      {
+        "id": "ead359d5-f220-4dc2-809e-093343fba517",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "planta Garden BER Final 16",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-brooklin/plantas/23-planta-garden-ber-final-16.jpg"
+      },
+      {
+        "id": "1ce87de9-383e-48c2-81f0-7b0fd8535df6",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "planta Bela Vista 2 domitórios (final 7)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/08-planta-bela-vista-2-domitorios-final-7.png"
+      },
+      {
+        "id": "0c2801d4-1a78-4d6f-a1e3-a0a3a56524a4",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "planta Bela Vista 2 dormitórios (final 5) (13º ao 19º)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/09-planta-bela-vista-2-dormitorios-final-5-13-ao-19.png"
+      },
+      {
+        "id": "83192f9a-368a-43d7-a3ae-5d3f8f1ae7e4",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "planta Bela Vista 2 dorms (final 7) 3º ao 5º andar",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/10-planta-bela-vista-2-dorms-final-7-3-ao-5-andar.jpg"
+      },
+      {
+        "id": "5a1fa321-b0b4-4423-9c30-924dcc7f41cf",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "planta Bela Vista Studio (finais 1, 4, 5 e 6) 3º ao 5º andar",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/11-planta-bela-vista-studio-finais-1-4-5-e-6-3-ao-5-andar.jpg"
+      },
+      {
+        "id": "572ca916-6fa0-406c-87a3-2415d75412e3",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "planta Bela Vista Studio (finais 1, 4,5, 6, 8 e 9)",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/12-planta-bela-vista-studio-finais-1-4-5-6-8-e-9.png"
+      },
+      {
+        "id": "948c32cb-bb47-4f14-b82f-f14be003f474",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "planta Bela Vista Studio (final 8) 3º ao 5º andar",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/13-planta-bela-vista-studio-final-8-3-ao-5-andar.jpg"
+      },
+      {
+        "id": "c239e5c8-cc2a-4f92-b0fa-ffbccf76db76",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "planta Bela Vista Studio Adaptado (final 4) 3º e 4º andar",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-bela-vista/plantas/14-planta-bela-vista-studio-adaptado-final-4-3-e-4-andar.jpg"
+      },
+      {
+        "id": "3de7b446-32ab-4d65-8269-912e921d81f6",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 08A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/06-planta-08a.webp"
+      },
+      {
+        "id": "dc75fd81-b012-445c-b608-ef6325f2e951",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 09A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/07-planta-09a.webp"
+      },
+      {
+        "id": "be609779-a3f4-4b1a-acb3-075aad0be862",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 10A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/08-planta-10a.webp"
+      },
+      {
+        "id": "6ce39703-e079-423f-b6df-a78b5f807e1d",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 11A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/09-planta-11a.webp"
+      },
+      {
+        "id": "7c0871ad-33ee-4790-a462-4088d0b0d7d6",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 12A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/10-planta-12a.webp"
+      },
+      {
+        "id": "93cde7bd-c71a-456d-8000-d711c1120135",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 13A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/11-planta-13a.webp"
+      },
+      {
+        "id": "e3de855a-fb09-4bd2-b481-4337fb2e1b73",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 14A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/12-planta-14a.webp"
+      },
+      {
+        "id": "d62b6c90-2476-4887-9c2f-6706dc40f365",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 15A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/13-planta-15a.webp"
+      },
+      {
+        "id": "55f1115d-b6f4-4798-8fbe-e740eaf733c1",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 16A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/14-planta-16a.webp"
+      },
+      {
+        "id": "24898598-48ec-4204-8d0a-cd9b2167b67a",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 17A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/15-planta-17a.webp"
+      },
+      {
+        "id": "475f9b66-9861-4b47-96a9-30c183a4ce7b",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 18A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/16-planta-18a.webp"
+      },
+      {
+        "id": "932b2b24-6f7f-42d0-beb9-ed99d7d3d959",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 19A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/17-planta-19a.webp"
+      },
+      {
+        "id": "3794ed88-cef1-4090-babd-fff15e14fce0",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "planta 20A",
+        "public_url": "https://parcerias.vila11.com.br/content/vila-11-alameda-itu/plantas/18-planta-20a.webp"
+      }
+    ],
+    "features": [
+      {
+        "id": "b160e4f1-6eef-4ea8-9429-5ea721ca5c1d",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "1 Dormitório · Studio — 33 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "95c2692f-d2b0-45a3-94d0-361af0dbb735",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "1 Dormitório — 35,7 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "5daef8e2-ebd0-4050-83c3-bb6c475aef92",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "Ar Condicionado",
+        "category": "general"
+      },
+      {
+        "id": "786faf16-ad7b-4c5b-806e-54cb047aecb9",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "Cooktop 2 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "8e3b461b-753e-4293-b09a-b3aff56b5af3",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "Geladeira",
+        "category": "general"
+      },
+      {
+        "id": "180089ab-2f3c-4ae3-b2dc-5c5b95ec11e2",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "Microondas",
+        "category": "general"
+      },
+      {
+        "id": "f35af4a8-82c6-4cda-8eb1-50f6dc1e7f9a",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "Depurador",
+        "category": "general"
+      },
+      {
+        "id": "41493c73-d4a7-411a-861a-dad169c60145",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "Contratação digital",
+        "category": "general"
+      },
+      {
+        "id": "6ecdf124-ec9d-48be-9bda-3039e19f5168",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "Locação sem fiador",
+        "category": "general"
+      },
+      {
+        "id": "ca2352dd-3f5a-46f2-860a-26b26fd96b0f",
+        "property_id": "2f434f6d-b723-4a6d-a8f9-80d38ee7c738",
+        "name": "Opções semimobiliadas ou mobiliadas",
+        "category": "general"
+      },
+      {
+        "id": "054ebd20-ec94-4f6a-8510-058d8fca1a93",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "1 Dormitório — 41,8 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "860e7755-af98-4257-b22f-73a2fc9c391d",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "2 Dormitórios — 57,4 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "84cd1bf9-cc54-4247-bede-72281d4da7e0",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "Ar Condicionado",
+        "category": "general"
+      },
+      {
+        "id": "195a3814-4280-45ff-931c-942ed36759c3",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "Cooktop 2 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "57e34907-3752-4ad2-be43-b0a49f30b65c",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "Geladeira",
+        "category": "general"
+      },
+      {
+        "id": "0eca2826-1b41-47b4-a0b3-11358d68e227",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "Microondas",
+        "category": "general"
+      },
+      {
+        "id": "240649d1-4299-4275-bb6c-cd351d694567",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "Depurador",
+        "category": "general"
+      },
+      {
+        "id": "bfa1afda-a590-4c54-9792-cdc439c43176",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "Cooktop 4 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "72894ebc-c299-4644-84c6-4b538498e327",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "Forno",
+        "category": "general"
+      },
+      {
+        "id": "e32799a2-b147-4330-aa0e-01480ddb76d8",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "Contratação digital",
+        "category": "general"
+      },
+      {
+        "id": "eb36beda-2aac-4774-bf75-bd61bd377e5a",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "Locação sem fiador",
+        "category": "general"
+      },
+      {
+        "id": "abb1174c-058f-48c3-87ac-a21376e32a78",
+        "property_id": "10565fb3-4d99-4f84-8776-5413d8eef73a",
+        "name": "Opções semimobiliadas ou mobiliadas",
+        "category": "general"
+      },
+      {
+        "id": "6d1ffc10-d250-413f-a4d5-7f2ce87d312c",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "1 Dormitório · Studio — 33,2 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "a8593eb5-11b5-4512-8c53-cc89aec55eb6",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "1 Dormitório — 32,8 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "ffb0d401-20ce-465f-aa0a-38504921e672",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "Ar Condicionado",
+        "category": "general"
+      },
+      {
+        "id": "bfa018db-809b-4a4a-b016-805aa647f670",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "Cooktop 2 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "473a6e73-4660-42de-8268-ab9d16a7a9c1",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "Geladeira",
+        "category": "general"
+      },
+      {
+        "id": "5631c01e-1128-4f9e-96be-086c5c21bcac",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "Microondas",
+        "category": "general"
+      },
+      {
+        "id": "63363903-91b7-453a-beee-55139d9bdff7",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "Depurador",
+        "category": "general"
+      },
+      {
+        "id": "8bca68b8-dfe1-4fdb-b1c9-8311fe2919c6",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "Contratação digital",
+        "category": "general"
+      },
+      {
+        "id": "7befc6e7-d884-488b-9184-81541641d65b",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "Locação sem fiador",
+        "category": "general"
+      },
+      {
+        "id": "334cb65e-2796-45f4-9c03-c68f7aaa657d",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "1 Dormitório · Studio — 32,1 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "a5c8881e-d705-452e-a18f-d14634e8f924",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "1 Dormitório — 32,7 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "eae7c1bc-b8f7-40e8-b91a-6c2501add775",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "Ar Condicionado",
+        "category": "general"
+      },
+      {
+        "id": "65316b6c-fd0e-4009-90ef-cf365534edef",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "Cooktop 2 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "aec652bd-ac1f-4be4-9d8e-89a184919f18",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "Geladeira",
+        "category": "general"
+      },
+      {
+        "id": "94248608-aec3-404d-9907-c862c58d7453",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "Microondas",
+        "category": "general"
+      },
+      {
+        "id": "c536640d-97e4-4dec-a379-33eb502e8a93",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "Depurador",
+        "category": "general"
+      },
+      {
+        "id": "89a46c43-e478-4ac3-9190-be012e5f2646",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "Contratação digital",
+        "category": "general"
+      },
+      {
+        "id": "01016fe0-2f20-45cf-9ce7-332291094d2c",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "Locação sem fiador",
+        "category": "general"
+      },
+      {
+        "id": "ff14c374-4350-4106-bee8-9611043f8134",
+        "property_id": "85500485-4181-439c-a605-e23d88609483",
+        "name": "Opções semimobiliadas ou mobiliadas",
+        "category": "general"
+      },
+      {
+        "id": "064dd992-a02c-4523-bd16-3621089b9324",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "1 Dormitório — 36,6 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "71ca846d-5dfd-4a4d-b7b4-a273097f7e66",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "2 Dormitórios — 58,6 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "d90a99bd-7e2c-42ff-ac5b-f3d869a5b97b",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "Ar Condicionado",
+        "category": "general"
+      },
+      {
+        "id": "8dee7c7a-1db1-4469-9651-5d5372097945",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "Cooktop 2 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "91bbfc6e-e6d0-4926-9af9-ee320dfdbe74",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "Geladeira",
+        "category": "general"
+      },
+      {
+        "id": "c3a5fbc0-6d79-4cc8-b7c1-dae9f129c83f",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "Microondas",
+        "category": "general"
+      },
+      {
+        "id": "2c203d46-50f8-4602-b865-a3f0fbae00fa",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "Depurador",
+        "category": "general"
+      },
+      {
+        "id": "566ed369-30ef-4363-ab65-63d8a6307a1b",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "Cooktop 4 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "a96528b7-06fc-403e-a1ee-a0da084d629e",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "Forno",
+        "category": "general"
+      },
+      {
+        "id": "79c38839-8ac3-4631-8fc0-cb985c765fd9",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "Contratação digital",
+        "category": "general"
+      },
+      {
+        "id": "40a050bf-a142-4d54-9360-69986af0984d",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "Locação sem fiador",
+        "category": "general"
+      },
+      {
+        "id": "a9a3c4a7-008c-4080-89f5-2cb4b3cfadac",
+        "property_id": "0bc55b1a-e215-4bad-a18f-80514fc03a60",
+        "name": "Opções semimobiliadas ou mobiliadas",
+        "category": "general"
+      },
+      {
+        "id": "f5002f61-9a4a-45c6-b6cb-c2d363d72437",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "1 Dormitório · Studio — 31,78 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "66cc534c-aee7-4615-84f4-ff8bc47cc587",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "1 Dormitório — 41,5 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "52d8be47-4de1-43e7-97a7-21145f330c4c",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "Ar Condicionado",
+        "category": "general"
+      },
+      {
+        "id": "da0573a4-c91f-428b-a691-f1ff08236303",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "Cooktop 2 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "d704adbf-9266-4b42-804b-eb0b0f1c0d87",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "Geladeira",
+        "category": "general"
+      },
+      {
+        "id": "97fa9b10-c0fe-4245-9888-d57ca0cd71fd",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "Microondas",
+        "category": "general"
+      },
+      {
+        "id": "73186931-f914-4b16-8da0-b8bfc2f5c203",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "Depurador",
+        "category": "general"
+      },
+      {
+        "id": "b919adfc-bcc7-4965-9fc6-aac6fa594042",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "Cooktop 2 Bocas (Depende do Final)",
+        "category": "general"
+      },
+      {
+        "id": "259dceb2-0a3b-4b0f-9856-e0c7df25a478",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "Cooktop 4 Bocas (Depende do Final)",
+        "category": "general"
+      },
+      {
+        "id": "7a85cb7f-fa15-4ccb-83b1-617d41895fa4",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "Contratação digital",
+        "category": "general"
+      },
+      {
+        "id": "50810f64-fe98-4ff7-b659-c811432acd5f",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "Locação sem fiador",
+        "category": "general"
+      },
+      {
+        "id": "a05701e2-f98b-4870-bea2-cda472b0a102",
+        "property_id": "e3014592-779a-470a-935c-34756af43e79",
+        "name": "Opções semimobiliadas ou mobiliadas",
+        "category": "general"
+      },
+      {
+        "id": "cda4c4d4-abe0-4656-8dc2-7a557ae3526e",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "1 Dormitório · Studio — 33,3 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "170e3a15-a5fd-40af-a6f9-f921859899d9",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "1 Dormitório — 31,4 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "57e360d9-43eb-496b-8e89-af0a0f71c7f0",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "Ar Condicionado",
+        "category": "general"
+      },
+      {
+        "id": "e316f523-02a3-43fb-abda-c6a513909c82",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "Cooktop 2 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "ba6bc080-73fa-4395-b91d-58460fe3d426",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "Geladeira",
+        "category": "general"
+      },
+      {
+        "id": "6ef06433-89cd-4d1d-b3aa-61e6270ee9bc",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "Microondas",
+        "category": "general"
+      },
+      {
+        "id": "15a791d0-880a-4ef6-8b2c-57b47bd2b5fd",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "Depurador",
+        "category": "general"
+      },
+      {
+        "id": "2bcc7e9c-8ecf-4a78-a614-23874a841e36",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "Contratação digital",
+        "category": "general"
+      },
+      {
+        "id": "ed53cf90-2d5e-45f8-a585-a6021527cf13",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "Locação sem fiador",
+        "category": "general"
+      },
+      {
+        "id": "e4a5dc7c-cb97-4de9-bae2-0251d8fd7797",
+        "property_id": "a70ec2ea-32ed-41dd-a638-c61de49903c1",
+        "name": "Opções semimobiliadas ou mobiliadas",
+        "category": "general"
+      },
+      {
+        "id": "02d39ce1-eda9-4e77-b1e9-877edcf5d47e",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "1 Dormitório · Studio — 35 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "1365fdfb-411b-48f3-9433-0f95659c5fd2",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "1 Dormitório · Plus — 38,6 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "adf7c949-64d9-444a-a0f9-e4c18fb3162e",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "Ar Condicionado",
+        "category": "general"
+      },
+      {
+        "id": "bca81b6a-d4fa-4e44-9834-018c3e1b7843",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "Cooktop 2 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "ae5cc0ad-5801-4877-9940-94d37da637b5",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "Geladeira",
+        "category": "general"
+      },
+      {
+        "id": "963eed8d-2be3-4ae7-b808-978645397362",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "Microondas",
+        "category": "general"
+      },
+      {
+        "id": "7e4b13dd-17f6-4966-aea5-d4c4517ecd92",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "Depurador",
+        "category": "general"
+      },
+      {
+        "id": "201fa033-f617-4fdf-bb64-07d0a6c4eb17",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "Contratação digital",
+        "category": "general"
+      },
+      {
+        "id": "527b325b-4ade-49c2-8a14-a09ea1ca5f45",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "Locação sem fiador",
+        "category": "general"
+      },
+      {
+        "id": "a6635fb3-36fe-46e2-bd8a-49bf88548591",
+        "property_id": "2d04024d-cd4a-4d99-841a-2bf3c3882b08",
+        "name": "Opções semimobiliadas ou mobiliadas",
+        "category": "general"
+      },
+      {
+        "id": "801651b4-e882-40bf-9d1e-cda47da36271",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "1 Dormitório · Studio Garden — 52,1 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "11f9ffdb-41bd-4158-ad92-29f00048fd65",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "1 Dormitório — 35,4 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "52935973-4622-431a-85f6-38ff796c578a",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Ar Condicionado",
+        "category": "general"
+      },
+      {
+        "id": "b3915d81-a803-445b-9651-9d6d4af71e13",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Cooktop 2 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "38ddc16a-fcb0-4cb0-b8fd-334630879830",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Geladeira",
+        "category": "general"
+      },
+      {
+        "id": "5f162734-bb7f-44e0-a2e4-75159e04119f",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Microondas",
+        "category": "general"
+      },
+      {
+        "id": "bb0cf173-570a-4168-9a3d-bee807ba05b1",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Depurador",
+        "category": "general"
+      },
+      {
+        "id": "f77886e2-80ef-4d32-ba45-381107c18e30",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Contratação digital",
+        "category": "general"
+      },
+      {
+        "id": "9d5d4676-fa1e-46f8-aae3-b0d29b7cc173",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Locação sem fiador",
+        "category": "general"
+      },
+      {
+        "id": "b3c8c007-a7e8-4643-aaf7-60a4fac81b61",
+        "property_id": "5c35eb73-780a-4d1b-8b15-e553b488237c",
+        "name": "Opções semimobiliadas ou mobiliadas",
+        "category": "general"
+      },
+      {
+        "id": "bb9e4b9d-6128-471d-988f-b0f6a9d7d881",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "1 Dormitório · Studio — 48,6 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "abd2986f-1c41-45d8-a3db-a1bb74fab424",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "1 Dormitório — 35,5 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "dfe30b83-2ebe-4d88-9c70-adb8aafc8e64",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "Ar Condicionado",
+        "category": "general"
+      },
+      {
+        "id": "80585697-c487-435a-bdbf-cb8d1a26de8c",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "Cooktop 2 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "c7da0646-ff8f-4581-9349-9c211e466ab3",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "Geladeira",
+        "category": "general"
+      },
+      {
+        "id": "b37ed47e-e977-43b9-bc98-f711989dd526",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "Microondas",
+        "category": "general"
+      },
+      {
+        "id": "020e497d-3c56-4631-b002-4e3a5a7132fa",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "Depurador",
+        "category": "general"
+      },
+      {
+        "id": "16f8e971-1af9-4d36-a8a0-8a330ca41402",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "Contratação digital",
+        "category": "general"
+      },
+      {
+        "id": "bb17cad9-7a8d-4289-8168-60c75213d319",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "Locação sem fiador",
+        "category": "general"
+      },
+      {
+        "id": "4e0da0c5-568c-4613-9ddb-35f0662ffa94",
+        "property_id": "3d373dc8-20be-453e-a400-4b808bbd9dc6",
+        "name": "Opções semimobiliadas ou mobiliadas",
+        "category": "general"
+      },
+      {
+        "id": "251d609c-0769-4c34-be00-852398efd9cb",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "1 Dormitório · Studio — 33 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "b6eb44f2-7f67-4531-b42e-ca059fc492cd",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "1 Dormitório — 33,6 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "7c78bbfe-4f5e-4a28-a0f9-3a4df9274f98",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "Ar Condicionado",
+        "category": "general"
+      },
+      {
+        "id": "8b460871-ddd6-4e03-9ef7-edb0113ce7b9",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "Cooktop 2 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "c6c03ffb-dade-405f-ab6c-42905f333055",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "Geladeira",
+        "category": "general"
+      },
+      {
+        "id": "a9e9cfaf-e45a-49bd-b89e-9b8d60c88ba0",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "Microondas",
+        "category": "general"
+      },
+      {
+        "id": "d88470ac-0d45-421e-beb0-9201358500c6",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "Depurador",
+        "category": "general"
+      },
+      {
+        "id": "181f760d-e5d0-40c6-8ee1-442924fbac54",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "Contratação digital",
+        "category": "general"
+      },
+      {
+        "id": "7bacd394-4dcb-462d-a45a-6f8981d68579",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "Locação sem fiador",
+        "category": "general"
+      },
+      {
+        "id": "56757e51-4f72-42d5-8916-d224406bb6b4",
+        "property_id": "373fa3f8-eddc-49ce-816a-9eab43b13bc4",
+        "name": "Opções semimobiliadas ou mobiliadas",
+        "category": "general"
+      },
+      {
+        "id": "c4af60a7-2a7f-403a-9a96-f2ef47242cfd",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "1 Dormitório · Studio — 36 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "1e35909d-c9ca-42be-9965-a47a20e9b270",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "1 Dormitório — 40,3 m²",
+        "category": "tipologia"
+      },
+      {
+        "id": "5489eaf9-a809-4958-84d1-d6ce1d666098",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "Ar Condicionado",
+        "category": "general"
+      },
+      {
+        "id": "a2c40e29-771a-4ebc-986e-809c9a8ca01d",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "Cooktop 2 Bocas",
+        "category": "general"
+      },
+      {
+        "id": "3715c2dc-c236-4b6b-82e1-d209329fc0d4",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "Geladeira",
+        "category": "general"
+      },
+      {
+        "id": "04588d6c-cf95-4773-97f4-c8aac630e2cc",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "Microondas",
+        "category": "general"
+      },
+      {
+        "id": "34bb06f7-cad0-4bbf-9fa8-7d7beb291b0c",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "Depurador",
+        "category": "general"
+      },
+      {
+        "id": "d61cfabb-1796-46ac-add0-fa1ba78316e1",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "Contratação digital",
+        "category": "general"
+      },
+      {
+        "id": "3361d56b-5b65-46bc-895c-a09dcd319f47",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "Locação sem fiador",
+        "category": "general"
+      },
+      {
+        "id": "e3df06e0-46e5-4c1f-9c2c-de3c765a5b0c",
+        "property_id": "eadfed78-cb79-400a-995f-fa713fcc5888",
+        "name": "Opções semimobiliadas ou mobiliadas",
+        "category": "general"
+      },
+      {
+        "id": "ac6588b6-f821-45cd-9830-9b202e202e19",
+        "property_id": "19ea7430-28fc-4b76-9a6e-df356023e00b",
+        "name": "Opções semimobiliadas ou mobiliadas",
+        "category": "general"
+      }
+    ]
+  }
+}

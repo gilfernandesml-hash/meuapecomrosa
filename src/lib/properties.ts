@@ -18,7 +18,7 @@ export type Property = {
   area: string; area_min: number | null; area_max: number | null; bedrooms_min: number | null; bedrooms_max: number | null;
   bathrooms_min: number | null; bathrooms_max: number | null; suites_min: number | null; suites_max: number | null;
   parking_min: number | null; parking_max: number | null; price: number | null; price_label: string;
-  property_type: string; finality?: string; developer: string; mcmv: boolean; fgts: boolean; description: string; features: string[];
+  property_type: string; purpose?: string; finality?: string; developer: string; mcmv: boolean; fgts: boolean; description: string; features: string[];
   total_units?: number | null; stock?: number | null; number_of_floors?: number | null; number_of_towers?: number | null;
   typologies?: PropertyTypology[]; photo_media?: PropertyMedia[]; floorplan_media?: PropertyMedia[];
   is_his2?: boolean; is_hmp?: boolean; is_r2v?: boolean; is_nr?: boolean;
@@ -58,10 +58,17 @@ export const catalogUpdatedAt = catalogs.map((catalog) => catalog.generated_at).
 export const properties = catalogs.flatMap((catalog) => catalog.properties) as Property[];
 export const money = (value: number) => new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 }).format(value);
 
-export function startingPriceLabel(property: Pick<Property, "price" | "price_label">) {
+export function isRentalProperty(property: Pick<Property, "purpose" | "finality" | "source">) {
+  if (property.purpose === "rent" || property.source === "vila11") return true;
+  return /loca[cç][aã]o|aluguel/i.test(property.finality ?? "");
+}
+
+export function startingPriceLabel(property: Pick<Property, "price" | "price_label" | "purpose" | "finality" | "source">) {
   const label = property.price_label.trim();
-  if (/^a partir de\b/i.test(label)) return label.replace(/^a partir de/i, "A partir de");
-  if (property.price !== null && Number.isFinite(property.price)) return `A partir de ${money(property.price)}`;
-  if (/^(?:R\$\s*)?\d/i.test(label)) return `A partir de ${label}`;
-  return label || "Valor sob consulta";
+  let result = label || "Valor sob consulta";
+  if (/^a partir de\b/i.test(label)) result = label.replace(/^a partir de/i, "A partir de");
+  else if (property.price !== null && Number.isFinite(property.price)) result = `A partir de ${money(property.price)}`;
+  else if (/^(?:R\$\s*)?\d/i.test(label)) result = `A partir de ${label}`;
+  if (isRentalProperty(property) && !/\/m[eê]s/i.test(result) && !/sob consulta/i.test(result)) return `${result}/mês`;
+  return result;
 }

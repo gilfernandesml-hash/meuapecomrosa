@@ -82,6 +82,26 @@ h2.display, h3.display, h2.font-serif, h3.font-serif { font-family: var(--font-i
   .section { padding-block: 4rem; }
 }
 
+html[data-cookie-banner="open"] .whatsapp-float {
+  bottom: 20rem;
+}
+
+html[data-cookie-banner="open"] .back-to-top {
+  bottom: 24.6rem;
+}
+
+@media (max-width: 1023px) {
+  body:has([data-property-whatsapp-bar]) .back-to-top {
+    bottom: 6.75rem;
+  }
+}
+
+@media (min-width: 640px) {
+  html[data-cookie-banner="open"] .whatsapp-float {
+    bottom: 1.25rem;
+  }
+}
+
 /* Placa CTA Minha Casa Minha Vida / CAIXA (substitui o botão bege do hero) */
 .mcmv-cta-sign {
   --caixa-blue: #005ca9;

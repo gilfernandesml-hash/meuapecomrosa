@@ -39,6 +39,7 @@ type DatabaseProperty = {
   price: number | string | null;
   price_label: string | null;
   property_type: string;
+  purpose: string;
   developer: string | null;
   is_mcmv: boolean;
   is_his2: boolean;
@@ -135,6 +136,8 @@ function databaseProperty(row: DatabaseProperty): Property {
     price,
     price_label: row.price_label ?? (price === null ? "Consulte" : `A partir de ${money(price)}`),
     property_type: row.property_type,
+    purpose: row.purpose,
+    finality: row.purpose === "rent" ? "Locação residencial" : "Venda residencial",
     developer: row.developer ?? "",
     mcmv: row.is_mcmv,
     fgts: Boolean(row.fgts_possible),
@@ -196,7 +199,7 @@ export const getPublicProperties = cache(async (): Promise<Property[]> => {
     );
     const { data, error } = await supabase
       .from("properties")
-      .select("id,source_id,code,slug,name,description,short_description,neighborhood,city,state,zipcode,address,number,latitude,longitude,phase,area_min,area_max,bedrooms_min,bedrooms_max,bathrooms_min,bathrooms_max,suites_min,suites_max,parking_min,parking_max,price,price_label,property_type,developer,is_mcmv,is_his2,is_hmp,is_r2v,is_nr,fgts_possible,source,source_url,last_synced_at,meta_title,meta_description,keywords,created_at,updated_at,indexable,property_images(public_url,is_cover,sort_order),property_floorplans(public_url,sort_order),property_features(name,sort_order)")
+      .select("id,source_id,code,slug,name,description,short_description,neighborhood,city,state,zipcode,address,number,latitude,longitude,phase,area_min,area_max,bedrooms_min,bedrooms_max,bathrooms_min,bathrooms_max,suites_min,suites_max,parking_min,parking_max,price,price_label,property_type,purpose,developer,is_mcmv,is_his2,is_hmp,is_r2v,is_nr,fgts_possible,source,source_url,last_synced_at,meta_title,meta_description,keywords,created_at,updated_at,indexable,property_images(public_url,is_cover,sort_order),property_floorplans(public_url,sort_order),property_features(name,sort_order)")
       .eq("status", "available");
 
     if (error || !data) return sourceProperties;

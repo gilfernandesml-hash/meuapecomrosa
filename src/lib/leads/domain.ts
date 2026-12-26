@@ -31,8 +31,8 @@ export const leadSchema = z.object({
   has_fgts: optionalBoolean, fgts_amount: amount,
   has_down_payment: optionalBoolean, down_payment_amount: amount, down_payment_range: optionalText(60),
   purchase_mode: z.enum(["alone", "joint"]).optional(),
-  bedrooms: z.preprocess((v) => ({ "1 dormitório": "1", "2 dormitórios": "2", "3 dormitórios": "3+" }[String(v)] ?? emptyToUndefined(v)), z.enum(["studio", "1", "2", "3+"]).optional()),
-  region: optionalText(120), purchase_timeline: optionalText(60),
+  bedrooms: z.preprocess((v) => ({ Studio: "studio", "1 dormitório": "1", "2 dormitórios": "2", "3 dormitórios": "3+" }[String(v)] ?? emptyToUndefined(v)), z.enum(["studio", "1", "2", "3+"]).optional()),
+  region: optionalText(120), purchase_timeline: optionalText(60), interest: optionalText(280),
   property_id: z.uuid().optional(), property_slug: optionalText(150),
   source: z.enum(["pre-analysis", "contact", "simulator"]).default("contact"),
   page_path: z.string().max(250).default("/contato"),
@@ -44,9 +44,7 @@ export const leadSchema = z.object({
   website: z.string().max(0).optional(),
 }).superRefine((v, ctx) => {
   if (v.source === "simulator") {
-    const missing = !v.simulator_id || !v.income_amount || v.has_fgts === undefined ||
-      (v.has_fgts && v.fgts_amount === undefined) || v.down_payment_amount === undefined ||
-      !v.purchase_mode || !v.bedrooms || !v.region;
+    const missing = !v.simulator_id || !v.income_amount || v.has_fgts === undefined || !v.bedrooms || !v.region;
     if (missing) ctx.addIssue({ code: "custom", message: "Complete seu perfil antes de continuar." });
   }
 }).transform((v) => ({ ...v,

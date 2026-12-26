@@ -12,22 +12,26 @@ import {
   HeartHandshake,
   KeyRound,
   MapPin,
-  Search,
+  MessageCircle,
   UsersRound,
 } from "lucide-react";
 
 import { Cormorant_Garamond, Montserrat } from "next/font/google";
 
 import { BuyerProfileSimulator } from "@/components/buyer-profile-simulator";
+import { HomePropertyFilter } from "@/components/home-property-filter";
 import { McmvHangingSign } from "@/components/mcmv-hanging-sign";
 import { PublicShell } from "@/components/public-shell";
 import { PropertyCard } from "@/components/property-card";
+import { SocialProof } from "@/components/social-proof";
 import { StructuredData } from "@/components/structured-data";
 import { getPublicProperties } from "@/lib/property-catalog";
-import { housingClassifications } from "@/lib/properties";
+import { isRental, isSaleListing } from "@/lib/property-display";
 import { site, whatsappUrl } from "@/lib/site";
 import { collectionSchema, pageMetadata } from "@/lib/seo";
 import { NeighborhoodLinks } from "@/components/neighborhood-links";
+
+const heroWhatsappMessage = "Olá, Rosa! Quero simular meu apê com financiamento e FGTS pelo Minha Casa Minha Vida na Zona Sul de São Paulo.";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -98,23 +102,26 @@ const steps = [
 
 export default async function Home() {
   const properties = await getPublicProperties();
-  const residentialProperties = properties
-    .filter((property) => property.property_type !== "commercial")
+  const saleProperties = properties
+    .filter((property) => isSaleListing(property))
     .sort((first, second) => Number(second.mcmv) - Number(first.mcmv) || (first.price ?? Number.MAX_SAFE_INTEGER) - (second.price ?? Number.MAX_SAFE_INTEGER));
+  const rentalProperties = properties
+    .filter((property) => isRental(property) && property.property_type !== "commercial")
+    .sort((first, second) => (first.price ?? Number.MAX_SAFE_INTEGER) - (second.price ?? Number.MAX_SAFE_INTEGER));
 
   return (
     <PublicShell>
       <StructuredData data={collectionSchema(
         "Apartamentos para o primeiro imóvel em São Paulo",
         "/",
-        residentialProperties.slice(0, 24).map((property) => ({ name: property.name, path: `/imoveis/${property.slug}` })),
+        saleProperties.slice(0, 24).map((property) => ({ name: property.name, path: `/imoveis/${property.slug}` })),
       )} />
 
       {/* ===================================================== */}
       {/* HERO PRINCIPAL */}
       {/* ===================================================== */}
 
-      <section className="relative min-h-[760px] overflow-hidden bg-[#0d1913] text-white">
+      <section className="relative min-h-0 overflow-hidden bg-[#0d1913] text-white lg:min-h-[680px]">
 
         {/* Condomínio com perfil Minha Casa Minha Vida, sem pessoas */}
         <div className="absolute inset-0">
@@ -122,7 +129,9 @@ export default async function Home() {
             src="/hero-condominio-mcmv-v2.webp"
             alt="Condomínio residencial com prédios de apartamentos e área de lazer"
             fill
-            priority
+            fetchPriority="high"
+            loading="eager"
+            decoding="async"
             sizes="100vw"
             className="object-cover object-[68%_center] sm:object-[64%_center] lg:object-center"
           />
@@ -146,13 +155,13 @@ export default async function Home() {
         {/* CONTEÚDO DO HERO */}
         {/* ================================================= */}
 
-        <div className="container-site relative z-10 grid min-h-[760px] items-center gap-10 py-16 lg:grid-cols-[58%_42%]">
+        <div className="container-site relative z-10 grid min-h-0 items-center gap-8 py-10 sm:py-14 lg:min-h-[680px] lg:grid-cols-[58%_42%] lg:py-16">
 
           <div className="max-w-[800px] lg:pr-8">
 
             {/* Texto superior */}
             <div
-              className={`${montserrat.className} mb-8 flex items-center gap-5 text-[11px] font-semibold uppercase tracking-[0.34em] text-[#e6b650] sm:mb-10 sm:text-xs`}
+              className={`${montserrat.className} mb-5 flex items-center gap-5 text-[11px] font-semibold uppercase tracking-[0.34em] text-[#e6b650] sm:mb-8 sm:text-xs`}
             >
               <span className="h-px w-14 bg-[#e6b650] sm:w-20" />
 
@@ -161,10 +170,10 @@ export default async function Home() {
 
             {/* TÍTULO PRINCIPAL */}
             <h1
-              className={`${cormorant.className} text-[55px] font-medium leading-[0.92] tracking-[-0.03em] sm:text-[70px] lg:text-[76px] xl:text-[88px]`}
+              className={`${cormorant.className} text-[42px] font-medium leading-[0.94] tracking-[-0.03em] sm:text-[64px] lg:text-[72px] xl:text-[80px]`}
             >
               <span className="block text-white">
-                Seu primeiro apê
+                Simule seu apê
               </span>
 
               <span className="block text-white">
@@ -172,16 +181,16 @@ export default async function Home() {
               </span>
 
               <span className="block italic text-[#e8ba59]">
-                pode estar mais perto.
+                com a Rosa.
               </span>
             </h1>
 
             {/* SUBTÍTULO */}
             <p
-              className={`${montserrat.className} mt-8 max-w-[720px] text-base leading-8 text-white/80 sm:mt-10 sm:text-lg`}
+              className={`${montserrat.className} mt-5 max-w-[720px] text-base leading-7 text-white/80 sm:mt-8 sm:text-lg sm:leading-8`}
             >
-              Encontre o imóvel ideal para você, com orientação da Rosa em cada
-              etapa — da simulação do financiamento à entrega das chaves.
+              Simulação gratuita de financiamento e FGTS pelo Minha Casa Minha Vida
+              na Zona Sul de São Paulo, com atendimento direto da corretora.
             </p>
 
             {/* AUTORIDADE */}
@@ -193,22 +202,35 @@ export default async function Home() {
             </p>
 
             {/* BOTÕES */}
-            <div className="mt-10 flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-8">
-
-              <McmvHangingSign />
-
-              <Link
-                href="#perfil-de-compra"
-                className={`${montserrat.className} group inline-flex min-h-[58px] min-w-0 items-center justify-between gap-8 border-b border-[#d7ac4c]/60 py-4 text-xs font-semibold uppercase tracking-[0.16em] text-[#e7b84f] sm:min-w-[370px]`}
+            <div className="mt-7 flex flex-col gap-4 sm:mt-10">
+              <a
+                href={whatsappUrl(heroWhatsappMessage)}
+                target="_blank"
+                rel="noreferrer"
+                data-tracking-placement="hero"
+                className={`${montserrat.className} btn min-h-14 w-full bg-whatsapp px-6 text-sm text-white sm:w-auto`}
               >
-                Descubra o que você pode comprar
+                <MessageCircle size={20} />
+                Simular meu apê no WhatsApp
+              </a>
 
-                <ArrowRight
-                  size={20}
-                  className="shrink-0 transition-transform duration-300 group-hover:translate-x-2"
-                />
+              <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8">
+                <Link
+                  href="#perfil-de-compra"
+                  className={`${montserrat.className} group inline-flex min-h-[52px] min-w-0 items-center justify-between gap-8 border-b border-[#d7ac4c]/60 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#e7b84f] sm:min-w-[300px]`}
+                >
+                  Descubra o que você pode comprar
+                  <ArrowRight
+                    size={20}
+                    className="shrink-0 transition-transform duration-300 group-hover:translate-x-2"
+                  />
+                </Link>
+                <McmvHangingSign className="max-w-[280px] opacity-95" />
+              </div>
+
+              <Link href="/minha-casa-minha-vida" className={`${montserrat.className} text-xs font-semibold text-white/70 underline decoration-white/30 underline-offset-4`}>
+                Entender o guia do Minha Casa Minha Vida
               </Link>
-
             </div>
 
             {/* CRECI E LOCALIZAÇÃO */}
@@ -248,142 +270,7 @@ export default async function Home() {
       {/* ===================================================== */}
 
       <section className="relative z-10 -mt-3 pb-6">
-
-        <form
-          action="/imoveis"
-          className="container-site card grid gap-3 p-5 md:grid-cols-2 md:p-7 lg:grid-cols-[1.3fr_repeat(4,minmax(0,1fr))_auto]"
-          aria-label="Buscar imóveis"
-        >
-
-          <label className="label">
-            Onde quer morar?
-
-            <span className="relative">
-
-              <MapPin
-                className="absolute left-3 top-3.5 text-rose"
-                size={18}
-              />
-
-              <input
-                className="field pl-10"
-                name="local"
-                placeholder="Bairro ou região"
-              />
-
-            </span>
-          </label>
-
-          <label className="label">
-            Faixa de preço
-
-            <select
-              className="field"
-              name="preco"
-            >
-              <option value="">
-                Qualquer valor
-              </option>
-
-              <option value="300000">
-                Até R$ 300 mil
-              </option>
-
-              <option value="400000">
-                Até R$ 400 mil
-              </option>
-            </select>
-
-          </label>
-
-          <label className="label">
-            Dormitórios
-
-            <select
-              className="field"
-              name="dormitorios"
-            >
-              <option value="">
-                Todos
-              </option>
-
-              <option value="2">
-                2 dormitórios
-              </option>
-
-              <option value="3">
-                3 dormitórios
-              </option>
-
-            </select>
-          </label>
-
-          <label className="label">
-            Fase
-
-            <select
-              className="field"
-              name="fase"
-            >
-              <option value="">
-                Todas
-              </option>
-
-              <option>
-                Lançamento
-              </option>
-
-              <option>
-                Em construção
-              </option>
-
-              <option>
-                Pronto
-              </option>
-            </select>
-          </label>
-
-          <label className="label">
-            Classificação
-
-            <select
-              className="field"
-              name="classificacao"
-            >
-
-              <option value="">
-                Todas
-              </option>
-
-              {housingClassifications.map(
-                ({ value, label }) => (
-                  <option
-                    key={value}
-                    value={value}
-                  >
-                    {label}
-                  </option>
-                )
-              )}
-
-            </select>
-          </label>
-
-          <button
-            className="btn btn-primary self-end md:col-span-2 lg:col-span-1"
-            aria-label="Buscar imóveis"
-          >
-
-            <Search size={19} />
-
-            <span className="lg:hidden">
-              Buscar
-            </span>
-
-          </button>
-
-        </form>
-
+        <HomePropertyFilter />
       </section>
 
       {/* ===================================================== */}
@@ -419,7 +306,7 @@ export default async function Home() {
 
           <div className="property-grid mt-10">
 
-            {residentialProperties
+            {saleProperties
               .slice(0, 12)
               .map((property) => (
 
@@ -441,6 +328,28 @@ export default async function Home() {
         </div>
 
       </section>
+
+      {rentalProperties.length ? (
+        <section className="bg-creme pb-16 pt-6 sm:pb-20">
+          <div className="container-site">
+            <div className="flex flex-wrap items-end justify-between gap-5">
+              <div>
+                <p className="eyebrow">Locação residencial</p>
+                <h2 className="subtitle mt-3 text-4xl text-petroleo sm:text-5xl">Opções para Alugar</h2>
+                <p className="mt-4 max-w-2xl leading-7 text-grafite/65">Estas unidades são de aluguel e ficam separadas da vitrine de compra pelo Minha Casa Minha Vida.</p>
+              </div>
+              <Link href="/imoveis?finalidade=aluguel" className="font-bold text-rose">Ver imóveis para alugar →</Link>
+            </div>
+            <div className="property-grid mt-10">
+              {rentalProperties.slice(0, 6).map((property) => (
+                <PropertyCard key={property.slug} property={property} />
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      <SocialProof />
 
       {/* ===================================================== */}
       {/* COMO A ROSA AJUDA */}
@@ -544,7 +453,7 @@ export default async function Home() {
 
           <div className="property-grid mt-10">
 
-            {residentialProperties
+            {saleProperties
               .slice(12, 24)
               .map((property) => (
 
@@ -577,7 +486,7 @@ export default async function Home() {
       >
 
         <div className="container-site">
-          <BuyerProfileSimulator regions={[...new Set(residentialProperties.map(item => item.neighborhood).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR"))} />
+          <BuyerProfileSimulator regions={[...new Set(saleProperties.map(item => item.neighborhood).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR"))} />
         </div>
 
       </section>

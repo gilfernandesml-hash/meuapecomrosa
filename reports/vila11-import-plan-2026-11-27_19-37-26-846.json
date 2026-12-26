@@ -1,0 +1,458 @@
+{
+  "generated_at": "2026-11-27T19:37:26.845Z",
+  "mode": "apply",
+  "input": "C:\\Projeto\\Gil-corretorsp\\reports\\vila11-empreendimentos-2026-11-27.json",
+  "totals": {
+    "properties": 12,
+    "photos": 310,
+    "floorplans": 177,
+    "features": 126,
+    "typologies": 24
+  },
+  "items": [
+    {
+      "source_id": "vila-11-vila-mariana",
+      "name": "Vila 11 Vila Mariana — studios e apartamentos para alugar",
+      "slug": "vila-11-vila-mariana-studios-e-apartamentos-para-alugar",
+      "neighborhood": "Vila Mariana",
+      "price": 4290,
+      "consumer_url": "https://vila11.com.br/unidade/vila-mariana/",
+      "typologies": [
+        {
+          "title": "1 Dormitório · Studio",
+          "area": 33,
+          "bedrooms": 0,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        },
+        {
+          "title": "1 Dormitório",
+          "area": 35.7,
+          "bedrooms": 1,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        }
+      ],
+      "photos": 26,
+      "floorplans": 18,
+      "features": 10
+    },
+    {
+      "source_id": "vila-11-vila-madalena",
+      "name": "Vila 11 Vila Madalena — studios e apartamentos para alugar",
+      "slug": "vila-11-vila-madalena-studios-e-apartamentos-para-alugar",
+      "neighborhood": "Vila Madalena",
+      "price": 4280,
+      "consumer_url": "https://vila11.com.br/unidade/vila-madalena/",
+      "typologies": [
+        {
+          "title": "1 Dormitório · Studio",
+          "area": 32.1,
+          "bedrooms": 0,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        },
+        {
+          "title": "1 Dormitório",
+          "area": 32.7,
+          "bedrooms": 1,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        }
+      ],
+      "photos": 22,
+      "floorplans": 13,
+      "features": 10
+    },
+    {
+      "source_id": "vila-11-pinheiros",
+      "name": "Vila 11 Pinheiros — studios e apartamentos para alugar",
+      "slug": "vila-11-pinheiros-studios-e-apartamentos-para-alugar",
+      "neighborhood": "Pinheiros",
+      "price": 5170,
+      "consumer_url": "https://vila11.com.br/unidade/pinheiros/",
+      "typologies": [
+        {
+          "title": "1 Dormitório · Studio",
+          "area": 33.3,
+          "bedrooms": 0,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        },
+        {
+          "title": "1 Dormitório",
+          "area": 31.4,
+          "bedrooms": 1,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        }
+      ],
+      "photos": 22,
+      "floorplans": 11,
+      "features": 10
+    },
+    {
+      "source_id": "vila-11-paraiso-paulista",
+      "name": "Vila 11 Paraíso Paulista — studios e apartamentos para alugar",
+      "slug": "vila-11-paraiso-paulista-studios-e-apartamentos-para-alugar",
+      "neighborhood": "Paraíso",
+      "price": 5320,
+      "consumer_url": "https://vila11.com.br/unidade/paraiso-paulista/",
+      "typologies": [
+        {
+          "title": "1 Dormitório · Studio Garden",
+          "area": 52.1,
+          "bedrooms": 0,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        },
+        {
+          "title": "1 Dormitório",
+          "area": 35.4,
+          "bedrooms": 1,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        }
+      ],
+      "photos": 30,
+      "floorplans": 24,
+      "features": 10
+    },
+    {
+      "source_id": "vila-11-paraiso",
+      "name": "Vila 11 Paraíso — studios e apartamentos para alugar",
+      "slug": "vila-11-paraiso-studios-e-apartamentos-para-alugar",
+      "neighborhood": "Paraíso",
+      "price": 4530,
+      "consumer_url": "https://vila11.com.br/unidade/paraiso/",
+      "typologies": [
+        {
+          "title": "1 Dormitório · Studio",
+          "area": 33,
+          "bedrooms": 0,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        },
+        {
+          "title": "1 Dormitório",
+          "area": 33.6,
+          "bedrooms": 1,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        }
+      ],
+      "photos": 25,
+      "floorplans": 6,
+      "features": 10
+    },
+    {
+      "source_id": "vila-11-mourato-coelho",
+      "name": "Vila 11 Mourato Coelho — apartamentos para alugar",
+      "slug": "vila-11-mourato-coelho-apartamentos-para-alugar",
+      "neighborhood": "Pinheiros",
+      "price": 5580,
+      "consumer_url": "https://vila11.com.br/unidade/mourato-coelho/",
+      "typologies": [
+        {
+          "title": "1 Dormitório",
+          "area": 41.8,
+          "bedrooms": 1,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        },
+        {
+          "title": "2 Dormitórios",
+          "area": 57.4,
+          "bedrooms": 2,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 4 Bocas",
+            "Geladeira",
+            "Forno",
+            "Microondas"
+          ]
+        }
+      ],
+      "photos": 22,
+      "floorplans": 13,
+      "features": 12
+    },
+    {
+      "source_id": "vila-11-melo-alves",
+      "name": "Vila 11 Melo Alves — apartamentos para alugar",
+      "slug": "vila-11-melo-alves-apartamentos-para-alugar",
+      "neighborhood": "Jardim Paulista",
+      "price": 5840,
+      "consumer_url": "https://vila11.com.br/unidade/melo-alves/",
+      "typologies": [
+        {
+          "title": "1 Dormitório",
+          "area": 36.6,
+          "bedrooms": 1,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        },
+        {
+          "title": "2 Dormitórios",
+          "area": 58.6,
+          "bedrooms": 2,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 4 Bocas",
+            "Geladeira",
+            "Forno",
+            "Microondas"
+          ]
+        }
+      ],
+      "photos": 26,
+      "floorplans": 15,
+      "features": 12
+    },
+    {
+      "source_id": "vila-11-itaim",
+      "name": "Vila 11 Itaim — studios e apartamentos para alugar",
+      "slug": "vila-11-itaim-studios-e-apartamentos-para-alugar",
+      "neighborhood": "Itaim Bibi",
+      "price": 6960,
+      "consumer_url": "https://vila11.com.br/unidade/itaim/",
+      "typologies": [
+        {
+          "title": "1 Dormitório · Studio",
+          "area": 35,
+          "bedrooms": 0,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        },
+        {
+          "title": "1 Dormitório · Plus",
+          "area": 38.6,
+          "bedrooms": 1,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        }
+      ],
+      "photos": 37,
+      "floorplans": 12,
+      "features": 10
+    },
+    {
+      "source_id": "vila-11-capote-valente",
+      "name": "Vila 11 Capote Valente — studios e apartamentos para alugar",
+      "slug": "vila-11-capote-valente-studios-e-apartamentos-para-alugar",
+      "neighborhood": "Pinheiros",
+      "price": 4760,
+      "consumer_url": "https://vila11.com.br/unidade/capote-valente/",
+      "typologies": [
+        {
+          "title": "1 Dormitório · Studio",
+          "area": 48.6,
+          "bedrooms": 0,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        },
+        {
+          "title": "1 Dormitório",
+          "area": 35.5,
+          "bedrooms": 1,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        }
+      ],
+      "photos": 25,
+      "floorplans": 10,
+      "features": 10
+    },
+    {
+      "source_id": "vila-11-brooklin",
+      "name": "Vila 11 Brooklin — studios e apartamentos para alugar",
+      "slug": "vila-11-brooklin-studios-e-apartamentos-para-alugar",
+      "neighborhood": "Brooklin",
+      "price": 5060,
+      "consumer_url": "https://vila11.com.br/unidade/brooklin/",
+      "typologies": [
+        {
+          "title": "1 Dormitório · Studio",
+          "area": 36,
+          "bedrooms": 0,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        },
+        {
+          "title": "1 Dormitório",
+          "area": 40.3,
+          "bedrooms": 1,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        }
+      ],
+      "photos": 31,
+      "floorplans": 23,
+      "features": 10
+    },
+    {
+      "source_id": "vila-11-bela-vista",
+      "name": "Vila 11 Bela Vista — studios e apartamentos para alugar",
+      "slug": "vila-11-bela-vista-studios-e-apartamentos-para-alugar",
+      "neighborhood": "Bela Vista",
+      "price": 3920,
+      "consumer_url": "https://vila11.com.br/unidade/bela-vista/",
+      "typologies": [
+        {
+          "title": "1 Dormitório · Studio",
+          "area": 33.2,
+          "bedrooms": 0,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        },
+        {
+          "title": "1 Dormitório",
+          "area": 32.8,
+          "bedrooms": 1,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        }
+      ],
+      "photos": 24,
+      "floorplans": 14,
+      "features": 10
+    },
+    {
+      "source_id": "vila-11-alameda-itu",
+      "name": "Vila 11 Alameda Itu — studios e apartamentos para alugar",
+      "slug": "vila-11-alameda-itu-studios-e-apartamentos-para-alugar",
+      "neighborhood": "Jardim Paulista",
+      "price": 6110,
+      "consumer_url": "https://vila11.com.br/unidade/alameda-itu/",
+      "typologies": [
+        {
+          "title": "1 Dormitório · Studio",
+          "area": 31.78,
+          "bedrooms": 0,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas",
+            "Geladeira",
+            "Microondas",
+            "Depurador"
+          ]
+        },
+        {
+          "title": "1 Dormitório",
+          "area": 41.5,
+          "bedrooms": 1,
+          "features": [
+            "Ar Condicionado",
+            "Cooktop 2 Bocas (Depende do Final)",
+            "Cooktop 4 Bocas (Depende do Final)",
+            "Geladeira",
+            "Microondas"
+          ]
+        }
+      ],
+      "photos": 20,
+      "floorplans": 18,
+      "features": 12
+    }
+  ]
+}

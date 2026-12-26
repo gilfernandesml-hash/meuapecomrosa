@@ -16,6 +16,7 @@ export type LeadNotificationData = {
   bedrooms?: string;
   purchaseMode?: string;
   purchaseTimeline?: string;
+  interest?: string;
 };
 
 const sourceLabels: Record<string, string> = {
@@ -79,6 +80,7 @@ export function buildLeadNotification(data: LeadNotificationData) {
       ${row("Dormitórios", data.bedrooms ? bedroomLabels[data.bedrooms] ?? data.bedrooms : undefined)}
       ${row("Forma de compra", data.purchaseMode === "joint" ? "Composição de renda" : data.purchaseMode === "alone" ? "Sozinho" : undefined)}
       ${row("Prazo de compra", data.purchaseTimeline)}
+      ${row("Interesse", data.interest)}
       ${whatsappUrl ? `<p style="margin-top:24px;"><a href="${escapeHtml(whatsappUrl)}" style="display:inline-block;background:#25d366;color:#fff;text-decoration:none;font-weight:bold;padding:12px 18px;border-radius:8px;">Responder pelo WhatsApp</a></p>` : ""}
     </div>
   `;

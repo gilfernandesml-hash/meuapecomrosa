@@ -31,7 +31,7 @@ export function PublicTracking() {
       if (!link || link.dataset.trackingManual==="true") return;
       void trackEvent("whatsapp_click",{property_id:link.dataset.propertyId??marker?.dataset.propertyId,
         property_slug:link.dataset.propertySlug??marker?.dataset.currentProperty,
-        metadata:{view_id:viewId,placement:link.dataset.trackingPlacement==="card"?"card":marker?"property":"content"}});
+        metadata:{view_id:viewId,placement:(["card","property","float","header","hero","simulator","contact"].includes(link.dataset.trackingPlacement??"")?link.dataset.trackingPlacement:marker?"property":"content") as "card"|"property"|"float"|"header"|"hero"|"content"|"simulator"|"contact"}});
     };
     document.addEventListener("click",onClick); document.addEventListener("pointerdown",onActivity,{passive:true}); document.addEventListener("keydown",onActivity);
     return ()=>{disposed=true;unsubscribe();window.clearInterval(timer);document.removeEventListener("click",onClick);document.removeEventListener("pointerdown",onActivity);document.removeEventListener("keydown",onActivity);};

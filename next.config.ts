@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "wjhgkqczmqvwodjdsutq.supabase.co" },
       { protocol: "https", hostname: "static.orulo.com.br" },
+      { protocol: "https", hostname: "parcerias.vila11.com.br" },
     ],
   },
   async headers() {

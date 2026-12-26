@@ -15,7 +15,7 @@ export const eventSchema = z.object({
   property_id: z.uuid().optional(), property_slug: z.string().max(150).optional(), page_path: z.string().max(250),
   metadata: z.object({ view_id: z.uuid().optional(), simulator_id: z.uuid().optional(), form_id: z.uuid().optional(),
     step: z.enum(stepNames).optional(), active_seconds: z.number().min(30).max(3600).optional(),
-    placement: z.enum(["card", "property", "float", "header", "content", "simulator", "contact"]).optional(),
+    placement: z.enum(["card", "property", "float", "header", "hero", "content", "simulator", "contact"]).optional(),
   }).strict().default({}),
 }).strict().superRefine((v, ctx) => {
   if (["lead_created", "simulator_completed", "contact_form_completed"].includes(v.event_name)) ctx.addIssue({ code: "custom", message: "Server-owned event" });

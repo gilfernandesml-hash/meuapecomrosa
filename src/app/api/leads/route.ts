@@ -28,6 +28,7 @@ function notificationData(data: LeadInput, property?: { name?: string | null; co
     bedrooms: data.bedrooms,
     purchaseMode: data.purchase_mode,
     purchaseTimeline: data.purchase_timeline,
+    interest: data.interest,
   };
 }
 

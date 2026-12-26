@@ -6,11 +6,13 @@ import { PublicShell } from "@/components/public-shell";
 import { PropertyGallery } from "@/components/property-gallery";
 import { PropertyRichMedia } from "@/components/property-rich-media";
 import { PropertyCard } from "@/components/property-card";
+import { PropertyWhatsappBar } from "@/components/property-whatsapp-bar";
 import { getPublicProperties } from "@/lib/property-catalog";
 import { getHousingClassifications, properties, startingPriceLabel, type Property } from "@/lib/properties";
+import { bedroomLabel, isRental } from "@/lib/property-display";
 import { site, whatsappUrl } from "@/lib/site";
 import { propertyMessage } from "@/lib/leads/whatsapp";
-import { organizationId, robotsMetadata, websiteId } from "@/lib/seo";
+import { cleanMeta, organizationId, robotsMetadata, websiteId } from "@/lib/seo";
 import { neighborhoodFor } from "@/lib/neighborhoods";
 
 export function generateStaticParams() {
@@ -55,8 +57,8 @@ export async function generateMetadata({ params }: PageProps<"/imoveis/[slug]">)
   const publicProperties = await getPublicProperties();
   const item = publicProperties.find((property) => property.slug === slug);
   if (!item) return {};
-  const title = item.seo_title ?? `${item.name} em ${item.neighborhood}: preços e plantas`;
-  const description = item.seo_description ?? item.short_description ?? item.description.slice(0, 158);
+  const title = cleanMeta(item.seo_title ?? `${item.name} em ${item.neighborhood}: preços e plantas`);
+  const description = cleanMeta(item.seo_description ?? item.short_description ?? item.description.slice(0, 158));
   const canonical = `/imoveis/${slug}`;
   const images = item.photos.slice(0, 4).map((url, index) => ({
     url,
@@ -86,6 +88,8 @@ export default async function PropertyPage({ params }: PageProps<"/imoveis/[slug
   const publicProperties = await getPublicProperties();
   const item = publicProperties.find((property) => property.slug === slug);
   if (!item) notFound();
+  const rental = isRental(item);
+  const priceLabel = startingPriceLabel(item);
   const classifications = getHousingClassifications(item);
   const neighborhood = neighborhoodFor(item.neighborhood);
   const similarProperties = publicProperties
@@ -114,7 +118,7 @@ export default async function PropertyPage({ params }: PageProps<"/imoveis/[slug
         "@id": `${canonicalUrl}#anuncio`,
         url: canonicalUrl,
         name: item.name,
-        headline: item.seo_title ?? `${item.name} em ${item.neighborhood}`,
+        headline: cleanMeta(item.seo_title ?? `${item.name} em ${item.neighborhood}`),
         description: item.description,
         image: item.photos,
         mainEntity: { "@id": residenceId },
@@ -175,6 +179,7 @@ export default async function PropertyPage({ params }: PageProps<"/imoveis/[slug
 
   return (
     <PublicShell>
+      <div className="pb-24 lg:pb-0">
       <span hidden data-current-property={item.slug} data-property-id={item.id} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       <section className="container-site py-8">
@@ -196,7 +201,7 @@ export default async function PropertyPage({ params }: PageProps<"/imoveis/[slug
             <p className="mt-2 flex items-center gap-2 text-sm text-grafite/65"><MapPin size={17} />{item.public_address}</p>
             <div className="my-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
               <div className="card p-4"><Maximize2 className="text-rose" /><strong className="mt-2 block text-petroleo">{item.area}</strong><span className="text-xs">Área privativa</span></div>
-              <div className="card p-4"><BedDouble className="text-rose" /><strong className="mt-2 block text-petroleo">{valueRange(item.bedrooms_min, item.bedrooms_max, "dorm.")}</strong><span className="text-xs">Dormitórios</span></div>
+              <div className="card p-4"><BedDouble className="text-rose" /><strong className="mt-2 block text-petroleo">{bedroomLabel(item)}</strong><span className="text-xs">Dormitórios</span></div>
               <div className="card p-4"><Bath className="text-rose" /><strong className="mt-2 block text-petroleo">{valueRange(item.bathrooms_min, item.bathrooms_max, "banh.")}</strong><span className="text-xs">Banheiros</span></div>
               <div className="card p-4"><Building2 className="text-rose" /><strong className="mt-2 block text-petroleo">{item.source_status}</strong><span className="text-xs">Status informado</span></div>
             </div>
@@ -222,7 +227,9 @@ export default async function PropertyPage({ params }: PageProps<"/imoveis/[slug
 
             <section className="mt-10 rounded-3xl bg-creme p-7">
               <h2 className="subtitle text-3xl text-petroleo">Compare antes de escolher</h2>
-              <p className="mt-4 leading-7 text-grafite/75">Peça à Rosa a confirmação da planta, torre, prazo e valor da unidade disponível. O preço a partir de é uma referência inicial e pode variar conforme a unidade escolhida.</p>
+              <p className="mt-4 leading-7 text-grafite/75">{rental
+                ? "Peça à Rosa a confirmação da planta, mobília, valor mensal e disponibilidade. O aluguel a partir de é uma referência inicial e pode variar conforme a unidade escolhida."
+                : "Peça à Rosa a confirmação da planta, torre, prazo e valor da unidade disponível. O preço a partir de é uma referência inicial e pode variar conforme a unidade escolhida."}</p>
               <nav aria-label="Guias relacionados ao imóvel" className="mt-5 flex flex-wrap gap-5 font-bold text-rose">
                 {neighborhood && <Link href={`/bairros/${neighborhood.slug}`}>Imóveis em {neighborhood.name}</Link>}
                 <Link href="/primeiro-imovel">Como comprar o primeiro imóvel</Link>
@@ -248,10 +255,10 @@ export default async function PropertyPage({ params }: PageProps<"/imoveis/[slug
           <aside className="lg:pt-5">
             <div className="card sticky top-28 p-6">
               <p className="text-xs font-bold uppercase tracking-wider text-rose">Valor indicativo</p>
-              <p className="price mt-2 whitespace-nowrap text-3xl text-petroleo">{startingPriceLabel(item)}</p>
+              <p className="price mt-2 whitespace-nowrap text-3xl text-petroleo">{priceLabel}</p>
               <p className="fine-print mt-2">Consulte disponibilidade e condições atualizadas.</p>
-              <a href={whatsappUrl(message)} target="_blank" rel="noreferrer" className="btn mt-6 w-full bg-whatsapp text-white"><MessageCircle size={19} /> Falar com Rosa</a>
-              <Link href={`/simular?imovel=${encodeURIComponent(item.slug)}`} className="btn btn-secondary mt-3 w-full text-center text-sm">Descubra o que você pode comprar</Link>
+              <a href={whatsappUrl(message)} target="_blank" rel="noreferrer" data-property-id={item.id} data-property-slug={item.slug} data-tracking-placement="property" className="btn mt-6 w-full bg-whatsapp text-white"><MessageCircle size={19} /> Falar com Rosa</a>
+              {!rental ? <Link href={`/simular?imovel=${encodeURIComponent(item.slug)}`} className="btn btn-secondary mt-3 w-full text-center text-sm">Descubra o que você pode comprar</Link> : null}
               <p className="mt-5 text-center text-xs text-grafite/55">Informe o código {item.code} no atendimento.</p>
             </div>
           </aside>
@@ -272,6 +279,8 @@ export default async function PropertyPage({ params }: PageProps<"/imoveis/[slug
           </div>
         </div>
       </section>
+      </div>
+      <PropertyWhatsappBar priceLabel={priceLabel} message={message} propertyId={item.id} propertySlug={item.slug} />
     </PublicShell>
   );
 }

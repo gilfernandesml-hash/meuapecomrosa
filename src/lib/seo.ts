@@ -14,14 +14,24 @@ export function robotsMetadata(index = true): Metadata["robots"] {
   };
 }
 
+export function cleanMeta(value: string) {
+  return value
+    .replace(/\br\$/gi, "R$")
+    .replace(/(?:\s*\|\s*Meu Apê com Rosa)+$/i, "")
+    .replace(/^(?:Meu Apê com Rosa\s*\|\s*)+/i, "")
+    .trim();
+}
+
 export function pageMetadata({ title, description, path, image = "/og.webp", index = true }: {
   title: string; description: string; path: string; image?: string; index?: boolean;
 }): Metadata {
   const url = new URL(path, site.url).href;
+  const cleanTitle = cleanMeta(title);
+  const cleanDescription = cleanMeta(description);
   return {
-    title, description, alternates: { canonical: url }, robots: robotsMetadata(index),
-    openGraph: { title, description, url, siteName: site.name, locale: "pt_BR", type: "website", images: [{ url: image, alt: title }] },
-    twitter: { card: "summary_large_image", title, description, images: [image] },
+    title: cleanTitle, description: cleanDescription, alternates: { canonical: url }, robots: robotsMetadata(index),
+    openGraph: { title: cleanTitle, description: cleanDescription, url, siteName: site.name, locale: "pt_BR", type: "website", images: [{ url: image, alt: cleanTitle }] },
+    twitter: { card: "summary_large_image", title: cleanTitle, description: cleanDescription, images: [image] },
   };
 }
 
