@@ -13,13 +13,13 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
   const feedback = await searchParams;
   const { supabase, role } = await requireAdminCapability("view_dashboard");
   const [totalResult, availableResult, mcmvResult, fourthResult, recentResult] = await Promise.all([
-    supabase.from("properties").select("id", { count: "exact", head: true }),
-    supabase.from("properties").select("id", { count: "exact", head: true }).eq("status", "available"),
-    supabase.from("properties").select("id", { count: "exact", head: true }).eq("is_mcmv", true),
+    supabase.from("properties").select("id", { count: "exact", head: true }).neq("purpose", "rent"),
+    supabase.from("properties").select("id", { count: "exact", head: true }).neq("purpose", "rent").eq("status", "available"),
+    supabase.from("properties").select("id", { count: "exact", head: true }).neq("purpose", "rent").eq("is_mcmv", true),
     role === "admin"
       ? supabase.from("leads").select("id", { count: "exact", head: true }).eq("status", "new")
-      : supabase.from("properties").select("id", { count: "exact", head: true }).eq("status", "draft"),
-    supabase.from("properties").select("id,name,status,updated_at").order("updated_at", { ascending: false }).limit(5),
+      : supabase.from("properties").select("id", { count: "exact", head: true }).neq("purpose", "rent").eq("status", "draft"),
+    supabase.from("properties").select("id,name,status,updated_at").neq("purpose", "rent").order("updated_at", { ascending: false }).limit(5),
   ]);
 
   const queryError = [totalResult, availableResult, mcmvResult, fourthResult, recentResult].find((result) => result.error)?.error;

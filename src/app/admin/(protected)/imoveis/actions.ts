@@ -58,7 +58,7 @@ function propertyValues(formData: FormData) {
     short_description: optionalText(formData, "short_description"),
     property_type: text(formData, "property_type") || "apartment",
     phase: optionalText(formData, "phase"),
-    purpose: text(formData, "purpose") || "sale",
+    purpose: "sale",
     builder: optionalText(formData, "builder"),
     developer: optionalText(formData, "developer"),
     address: optionalText(formData, "address"),

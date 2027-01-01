@@ -9,7 +9,7 @@ import { PropertyCard } from "@/components/property-card";
 import { PropertyWhatsappBar } from "@/components/property-whatsapp-bar";
 import { getPublicProperties } from "@/lib/property-catalog";
 import { getHousingClassifications, properties, startingPriceLabel, type Property } from "@/lib/properties";
-import { bedroomLabel, isRental } from "@/lib/property-display";
+import { bedroomLabel } from "@/lib/property-display";
 import { site, whatsappUrl } from "@/lib/site";
 import { propertyMessage } from "@/lib/leads/whatsapp";
 import { cleanMeta, organizationId, robotsMetadata, websiteId } from "@/lib/seo";
@@ -88,7 +88,6 @@ export default async function PropertyPage({ params }: PageProps<"/imoveis/[slug
   const publicProperties = await getPublicProperties();
   const item = publicProperties.find((property) => property.slug === slug);
   if (!item) notFound();
-  const rental = isRental(item);
   const priceLabel = startingPriceLabel(item);
   const classifications = getHousingClassifications(item);
   const neighborhood = neighborhoodFor(item.neighborhood);
@@ -227,9 +226,7 @@ export default async function PropertyPage({ params }: PageProps<"/imoveis/[slug
 
             <section className="mt-10 rounded-3xl bg-creme p-7">
               <h2 className="subtitle text-3xl text-petroleo">Compare antes de escolher</h2>
-              <p className="mt-4 leading-7 text-grafite/75">{rental
-                ? "Peça à Rosa a confirmação da planta, mobília, valor mensal e disponibilidade. O aluguel a partir de é uma referência inicial e pode variar conforme a unidade escolhida."
-                : "Peça à Rosa a confirmação da planta, torre, prazo e valor da unidade disponível. O preço a partir de é uma referência inicial e pode variar conforme a unidade escolhida."}</p>
+              <p className="mt-4 leading-7 text-grafite/75">Peça à Rosa a confirmação da planta, torre, prazo e valor da unidade disponível. O preço a partir de é uma referência inicial e pode variar conforme a unidade escolhida.</p>
               <nav aria-label="Guias relacionados ao imóvel" className="mt-5 flex flex-wrap gap-5 font-bold text-rose">
                 {neighborhood && <Link href={`/bairros/${neighborhood.slug}`}>Imóveis em {neighborhood.name}</Link>}
                 <Link href="/primeiro-imovel">Como comprar o primeiro imóvel</Link>
@@ -258,7 +255,7 @@ export default async function PropertyPage({ params }: PageProps<"/imoveis/[slug
               <p className="price mt-2 whitespace-nowrap text-3xl text-petroleo">{priceLabel}</p>
               <p className="fine-print mt-2">Consulte disponibilidade e condições atualizadas.</p>
               <a href={whatsappUrl(message)} target="_blank" rel="noreferrer" data-property-id={item.id} data-property-slug={item.slug} data-tracking-placement="property" className="btn mt-6 w-full bg-whatsapp text-white"><MessageCircle size={19} /> Falar com Rosa</a>
-              {!rental ? <Link href={`/simular?imovel=${encodeURIComponent(item.slug)}`} className="btn btn-secondary mt-3 w-full text-center text-sm">Descubra o que você pode comprar</Link> : null}
+              <Link href={`/simular?imovel=${encodeURIComponent(item.slug)}`} className="btn btn-secondary mt-3 w-full text-center text-sm">Descubra o que você pode comprar</Link>
               <p className="mt-5 text-center text-xs text-grafite/55">Informe o código {item.code} no atendimento.</p>
             </div>
           </aside>

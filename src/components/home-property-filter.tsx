@@ -1,28 +1,11 @@
-"use client";
-
-import { useState } from "react";
 import { MapPin, Search } from "lucide-react";
 import { housingClassifications } from "@/lib/properties";
 
 export function HomePropertyFilter() {
-  const [finalidade, setFinalidade] = useState("venda");
-  const salePrices = [
-    ["", "Qualquer valor"],
-    ["300000", "Até R$ 300 mil"],
-    ["400000", "Até R$ 400 mil"],
-  ] as const;
-  const rentPrices = [
-    ["", "Qualquer valor"],
-    ["2500", "Até R$ 2.500/mês"],
-    ["4000", "Até R$ 4.000/mês"],
-    ["6000", "Até R$ 6.000/mês"],
-  ] as const;
-  const prices = finalidade === "aluguel" ? rentPrices : salePrices;
-
   return (
     <form
       action="/imoveis"
-      className="container-site card grid gap-3 p-5 md:grid-cols-2 md:p-7 xl:grid-cols-[1.2fr_repeat(5,minmax(0,1fr))_auto]"
+      className="container-site card grid gap-3 p-5 md:grid-cols-2 md:p-7 xl:grid-cols-[1.2fr_repeat(4,minmax(0,1fr))_auto]"
       aria-label="Buscar imóveis"
     >
       <label className="label">
@@ -34,19 +17,11 @@ export function HomePropertyFilter() {
       </label>
 
       <label className="label">
-        Quero
-        <select className="field" name="finalidade" value={finalidade} onChange={(event) => setFinalidade(event.target.value)}>
-          <option value="venda">Comprar</option>
-          <option value="aluguel">Alugar</option>
-        </select>
-      </label>
-
-      <label className="label">
         Faixa de preço
-        <select className="field" name="preco" key={finalidade} defaultValue="">
-          {prices.map(([value, label]) => (
-            <option key={label} value={value}>{label}</option>
-          ))}
+        <select className="field" name="preco" defaultValue="">
+          <option value="">Qualquer valor</option>
+          <option value="300000">Até R$ 300 mil</option>
+          <option value="400000">Até R$ 400 mil</option>
         </select>
       </label>
 

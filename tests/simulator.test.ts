@@ -5,7 +5,7 @@ import { emptyProfile, parseMoney, profilePayload, simulatorSteps, stepError, ty
 import { propertyMessage, simulatorMessage, type PropertyContact } from "../src/lib/leads/whatsapp";
 import { leadSchema, profileDisclaimer } from "../src/lib/leads/domain";
 import { whatsappUrl, site } from "../src/lib/site";
-import { bedroomLabel, matchesPurposeFilter } from "../src/lib/property-display";
+import { bedroomLabel } from "../src/lib/property-display";
 import { startingPriceLabel } from "../src/lib/properties";
 import { catalogImageUrl } from "../src/lib/image-url";
 import { cleanMeta } from "../src/lib/seo";
@@ -41,16 +41,14 @@ test("WhatsApp por imóvel inclui código/URL e omite dados ausentes",()=>{
   const missing=propertyMessage({...property,price:null,bedrooms_min:null,bedrooms_max:null});
   assert.ok(!missing.includes("Preço anunciado"));assert.ok(!missing.includes("Tipologia"));assert.ok(!missing.includes("null"));
   const noFgts=simulatorMessage({...profile,has_fgts:false});assert.ok(noFgts.includes("FGTS: Não"));assert.ok(!noFgts.includes("FGTS aproximado"));
-  const rental=propertyMessage({...property,price:5060,purpose:"rent",source:"vila11"});
-  assert.ok(rental.includes("/mês"));
+  assert.ok(!propertyMessage(property).includes("/mês"));
   const studio=propertyMessage({...property,bedrooms_min:0,bedrooms_max:0,property_type:"studio"});
   assert.ok(studio.includes("Studio"));
 });
 test("cards, filtros, imagens e SEO usam rótulos corretos",()=>{
   assert.equal(bedroomLabel({property_type:"studio",bedrooms_min:0,bedrooms_max:0}),"Studio");
   assert.equal(bedroomLabel({property_type:"apartment",bedrooms_min:0,bedrooms_max:1}),"Studio e 1 dorm.");
-  assert.equal(startingPriceLabel({price:5060,price_label:"A partir de R$ 5.060",purpose:"rent",source:"vila11"}),"A partir de R$ 5.060/mês");
-  assert.equal(matchesPurposeFilter({purpose:"rent",source:"vila11",property_type:"apartment"},"venda",300000),false);
+  assert.equal(startingPriceLabel({price:234592,price_label:"a partir de R$ 234.592"}),"A partir de R$ 234.592");
   assert.equal(catalogImageUrl("https://static.orulo.com.br/images/properties/xlarge/foto.jpg","card"),"https://static.orulo.com.br/images/properties/large/foto.jpg");
   assert.equal(cleanMeta("a partir de r$ 236.209 | Meu Apê com Rosa | Meu Apê com Rosa"),"a partir de R$ 236.209");
 });

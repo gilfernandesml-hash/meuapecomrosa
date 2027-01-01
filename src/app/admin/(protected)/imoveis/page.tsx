@@ -20,7 +20,7 @@ export default async function AdminPropertiesPage({
   const feedback = await searchParams;
   const supabase = await createSupabaseServerClient();
   const [propertiesResult, coversResult] = await Promise.all([
-    supabase.from("properties").select("id,code,name,slug,neighborhood,phase,price,price_label,status,is_his2,is_hmp,is_r2v,is_nr").order("name"),
+    supabase.from("properties").select("id,code,name,slug,neighborhood,phase,price,price_label,status,is_his2,is_hmp,is_r2v,is_nr").neq("purpose", "rent").order("name"),
     supabase.from("property_images").select("property_id,public_url").eq("is_cover", true),
   ]);
   const error = propertiesResult.error ?? coversResult.error;

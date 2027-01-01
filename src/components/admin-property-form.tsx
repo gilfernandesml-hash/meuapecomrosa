@@ -65,7 +65,6 @@ export function AdminPropertyForm({
         <label className="label">Slug da página<input className="field" name="slug" defaultValue={value("slug")} placeholder="Gerado automaticamente quando vazio" /></label>
         <label className="label">Tipo<select className="field" name="property_type" defaultValue={value("property_type") || "apartment"}><option value="apartment">Apartamento</option><option value="studio">Studio</option><option value="house">Casa</option><option value="commercial">Comercial</option></select></label>
         <label className="label">Fase<select className="field" name="phase" defaultValue={value("phase")}><option value="">Não informado</option>{phases.map((phase) => <option key={phase}>{phase}</option>)}</select></label>
-        <label className="label">Finalidade<select className="field" name="purpose" defaultValue={value("purpose") || "sale"}><option value="sale">Venda</option><option value="rent">Locação</option></select></label>
         <label className="label">Construtora<input className="field" name="builder" list="preferred-developers" defaultValue={value("builder")} placeholder="Selecione ou digite a construtora" /></label>
         <label className="label">Incorporadora<input className="field" name="developer" list="preferred-developers" defaultValue={value("developer")} placeholder="Selecione ou digite a incorporadora" /></label>
         <datalist id="preferred-developers">{preferredDevelopers.map((developer) => <option key={developer} value={developer} />)}</datalist>

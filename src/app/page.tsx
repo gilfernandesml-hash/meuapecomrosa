@@ -26,7 +26,7 @@ import { PropertyCard } from "@/components/property-card";
 import { SocialProof } from "@/components/social-proof";
 import { StructuredData } from "@/components/structured-data";
 import { getPublicProperties } from "@/lib/property-catalog";
-import { isRental, isSaleListing } from "@/lib/property-display";
+import { isResidentialListing } from "@/lib/property-display";
 import { site, whatsappUrl } from "@/lib/site";
 import { collectionSchema, pageMetadata } from "@/lib/seo";
 import { NeighborhoodLinks } from "@/components/neighborhood-links";
@@ -103,11 +103,8 @@ const steps = [
 export default async function Home() {
   const properties = await getPublicProperties();
   const saleProperties = properties
-    .filter((property) => isSaleListing(property))
+    .filter((property) => isResidentialListing(property))
     .sort((first, second) => Number(second.mcmv) - Number(first.mcmv) || (first.price ?? Number.MAX_SAFE_INTEGER) - (second.price ?? Number.MAX_SAFE_INTEGER));
-  const rentalProperties = properties
-    .filter((property) => isRental(property) && property.property_type !== "commercial")
-    .sort((first, second) => (first.price ?? Number.MAX_SAFE_INTEGER) - (second.price ?? Number.MAX_SAFE_INTEGER));
 
   return (
     <PublicShell>
@@ -328,26 +325,6 @@ export default async function Home() {
         </div>
 
       </section>
-
-      {rentalProperties.length ? (
-        <section className="bg-creme pb-16 pt-6 sm:pb-20">
-          <div className="container-site">
-            <div className="flex flex-wrap items-end justify-between gap-5">
-              <div>
-                <p className="eyebrow">Locação residencial</p>
-                <h2 className="subtitle mt-3 text-4xl text-petroleo sm:text-5xl">Opções para Alugar</h2>
-                <p className="mt-4 max-w-2xl leading-7 text-grafite/65">Estas unidades são de aluguel e ficam separadas da vitrine de compra pelo Minha Casa Minha Vida.</p>
-              </div>
-              <Link href="/imoveis?finalidade=aluguel" className="font-bold text-rose">Ver imóveis para alugar →</Link>
-            </div>
-            <div className="property-grid mt-10">
-              {rentalProperties.slice(0, 6).map((property) => (
-                <PropertyCard key={property.slug} property={property} />
-              ))}
-            </div>
-          </div>
-        </section>
-      ) : null}
 
       <SocialProof />
 

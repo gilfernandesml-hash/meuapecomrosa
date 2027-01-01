@@ -4,7 +4,7 @@ import { PublicShell } from "@/components/public-shell";
 import { PropertyCard } from "@/components/property-card";
 import { StructuredData } from "@/components/structured-data";
 import { neighborhoods, propertiesInNeighborhood } from "@/lib/neighborhoods";
-import { isSaleListing } from "@/lib/property-display";
+import { isResidentialListing } from "@/lib/property-display";
 import { getPublicProperties } from "@/lib/property-catalog";
 import { breadcrumbSchema, collectionSchema, pageMetadata } from "@/lib/seo";
 import { whatsappUrl } from "@/lib/site";
@@ -25,7 +25,7 @@ export default async function NeighborhoodPage({ params }: PageProps<"/bairros/[
   const all = await getPublicProperties();
   const properties = propertiesInNeighborhood(all, neighborhood.name);
   const commercial = properties.filter((item) => item.property_type === "commercial");
-  const apartments = properties.filter((item) => isSaleListing(item));
+  const apartments = properties.filter((item) => isResidentialListing(item));
   const message = `Olá, Rosa! Estou pesquisando imóveis em ${neighborhood.name} pelo Meu Apê com Rosa e gostaria de comparar as opções.`;
   return <PublicShell>
     <StructuredData data={collectionSchema(`Imóveis em ${neighborhood.name}`, `/bairros/${slug}`, properties.map((item) => ({ name: item.name, path: `/imoveis/${item.slug}` })))} />

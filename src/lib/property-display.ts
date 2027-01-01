@@ -1,17 +1,5 @@
 import { startingPriceLabel, type Property } from "@/lib/properties";
 
-type DisplayProperty = Pick<Property, "purpose" | "finality" | "source" | "property_type" | "bedrooms_min" | "bedrooms_max" | "price" | "price_label">;
-
-export function isRental(property: Pick<Property, "purpose" | "finality" | "source">) {
-  if (property.purpose === "rent") return true;
-  if (property.source === "vila11") return true;
-  return /loca[cç][aã]o|aluguel/i.test(property.finality ?? "");
-}
-
-export function isSaleListing(property: Pick<Property, "purpose" | "finality" | "source" | "property_type">) {
-  return property.property_type !== "commercial" && !isRental(property);
-}
-
 export function isResidentialListing(property: Pick<Property, "property_type">) {
   return property.property_type !== "commercial";
 }
@@ -29,7 +17,7 @@ export function bedroomLabel(property: Pick<Property, "property_type" | "bedroom
   return "Sob consulta";
 }
 
-export function propertyPriceLabel(property: DisplayProperty) {
+export function propertyPriceLabel(property: Pick<Property, "price" | "price_label">) {
   return startingPriceLabel(property);
 }
 
@@ -43,15 +31,6 @@ export function matchesBedroomFilter(property: Pick<Property, "property_type" | 
   const bedrooms = Number(value);
   if (!Number.isFinite(bedrooms) || bedrooms <= 0) return true;
   return property.bedrooms_min === bedrooms || property.bedrooms_max === bedrooms || (property.bedrooms_min !== null && property.bedrooms_max !== null && property.bedrooms_min <= bedrooms && property.bedrooms_max >= bedrooms);
-}
-
-export function matchesPurposeFilter(property: Pick<Property, "purpose" | "finality" | "source" | "property_type">, finalidade: string, maxPrice = 0) {
-  const rental = isRental(property);
-  if (finalidade === "aluguel") return rental;
-  if (finalidade === "venda") return !rental;
-  if (maxPrice >= 100_000 && rental) return false;
-  if (maxPrice > 0 && maxPrice < 20_000 && !rental) return false;
-  return true;
 }
 
 export function normalizeSeoText(value: string) {

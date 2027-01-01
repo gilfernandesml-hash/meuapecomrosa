@@ -4,19 +4,15 @@ import type { Property } from "../properties";
 import type { BuyerProfile } from "./simulator";
 import { parseMoney } from "./simulator";
 
-export type PropertyContact = Pick<Property,"slug"|"code"|"name"|"price"|"bedrooms_min"|"bedrooms_max"|"property_type"> & Partial<Pick<Property,"purpose"|"finality"|"source">> & {id?:string};
+export type PropertyContact = Pick<Property,"slug"|"code"|"name"|"price"|"bedrooms_min"|"bedrooms_max"|"property_type"> & {id?:string};
 const money=(n:number)=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 export function propertyContact(property:Property):PropertyContact {
   return {id:property.id,slug:property.slug,code:property.code,name:property.name,price:property.price,
-    bedrooms_min:property.bedrooms_min,bedrooms_max:property.bedrooms_max,property_type:property.property_type,
-    purpose:property.purpose,finality:property.finality,source:property.source};
+    bedrooms_min:property.bedrooms_min,bedrooms_max:property.bedrooms_max,property_type:property.property_type};
 }
 export function propertyMessage(property:PropertyContact, origin?:string) {
   const lines=[`Olá Rosa! Vi o ${property.name} no site Meu Apê com Rosa.`,"",`Código: ${property.code}`];
-  if(property.price!==null){
-    const rental=property.purpose==="rent"||property.source==="vila11"||/loca[cç][aã]o|aluguel/i.test(property.finality??"");
-    lines.push(`Preço anunciado: a partir de ${money(property.price)}${rental?"/mês":""}`);
-  }
+  if(property.price!==null)lines.push(`Preço anunciado: a partir de ${money(property.price)}`);
   if(property.property_type==="studio"||property.bedrooms_min===0){
     lines.push((property.bedrooms_max??0)>=1?"Tipologia: Studio e 1 dormitório":"Tipologia: Studio");
   } else if(property.bedrooms_min!==null)lines.push(`Tipologia: ${property.bedrooms_min}${property.bedrooms_max!==null && property.bedrooms_max!==property.bedrooms_min?` a ${property.bedrooms_max}`:""} dormitório(s)`);
